@@ -155,7 +155,7 @@ thead th {
   background: var(--reach-bg);
 }
 
-.worker-table tr.reaches td:nth-child(6) {
+.worker-table tr.reaches td:nth-child(5) {
   color: var(--reach);
   font-weight: 600;
 }

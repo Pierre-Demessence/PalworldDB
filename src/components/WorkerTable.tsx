@@ -30,7 +30,6 @@ export function WorkerTable({ pals, work, buff, onlyReachers }: Props): ReactEle
         <tr>
           <th scope="col" className="num">#</th>
           <th scope="col">Pal</th>
-          <th scope="col">Element</th>
           <th scope="col" className="num">Base</th>
           <th scope="col" className="num">4★</th>
           <th scope="col" className="num">Reach</th>
@@ -46,7 +45,6 @@ export function WorkerTable({ pals, work, buff, onlyReachers }: Props): ReactEle
                 {ranking.pal.name}
               </a>
             </td>
-            <td>{ranking.pal.elements.join(' / ') || '—'}</td>
             <td className="num">{ranking.baseLevel}</td>
             <td className="num">{ranking.condensedLevel}</td>
             <td className="num">
@@ -58,7 +56,7 @@ export function WorkerTable({ pals, work, buff, onlyReachers }: Props): ReactEle
         ))}
         {rows.length === 0 && (
           <tr>
-            <td colSpan={7} className="empty">No pals reach level 10 for this job.</td>
+            <td colSpan={6} className="empty">No pals reach level 10 for this job.</td>
           </tr>
         )}
       </tbody>
