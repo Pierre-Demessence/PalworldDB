@@ -1,0 +1,77 @@
+import type { Pal } from './types';
+
+import type { WorkMap } from './works';
+
+import { describe, expect, it } from 'vitest';
+import { bestWorker, rankWorkers } from './bestWorker';
+import { WORK_NAMES } from './works';
+
+function work(partial: Partial<WorkMap>): WorkMap {
+  const full = {} as WorkMap;
+  for (const name of WORK_NAMES)
+    full[name] = partial[name] ?? 0;
+  return full;
+}
+
+function pal(name: string, food: number, w: Partial<WorkMap>): Pal {
+  return { slug: name, name, dex: '0', elements: [], work: work(w), food, foodBars: 0 };
+}
+
+// Single-skill condensation adds +4: base5 -> 9, base8 -> 12, base9 -> 13.
+const miners: Pal[] = [
+  pal('LowMiner', 200, { Mining: 5 }),
+  pal('MidMiner', 500, { Mining: 8 }),
+  pal('TopMiner', 100, { Mining: 9 }),
+  pal('NonMiner', 50, { Handiwork: 5 }),
+];
+
+describe('rankWorkers', () => {
+  it('excludes pals that cannot do the job (base 0)', () => {
+    const ranked = rankWorkers(miners, 'Mining', false);
+    expect(ranked.map(r => r.pal.name)).not.toContain('NonMiner');
+    expect(ranked).toHaveLength(3);
+  });
+
+  it('sorts reachers-of-10 first, then by lowest Food', () => {
+    const ranked = rankWorkers(miners, 'Mining', false);
+    expect(ranked.map(r => r.pal.name)).toEqual(['TopMiner', 'MidMiner', 'LowMiner']);
+    expect(ranked[0].reachesTen).toBe(true);
+    expect(ranked[2].reachesTen).toBe(false); // LowMiner tops out at 9
+  });
+
+  it('the +1 buff lets a base-5 miner reach 10', () => {
+    const low = rankWorkers(miners, 'Mining', true).find(r => r.pal.name === 'LowMiner');
+    expect(low?.condensedLevel).toBe(9);
+    expect(low?.reachableLevel).toBe(10);
+    expect(low?.reachesTen).toBe(true);
+  });
+
+  it('sorts non-reachers by highest reach, then lowest food', () => {
+    const shortfall = [
+      pal('Close', 500, { Mining: 5 }), // 9
+      pal('Far', 50, { Mining: 3 }), //    7
+      pal('Mid', 900, { Mining: 4 }), //   8
+    ];
+    const ranked = rankWorkers(shortfall, 'Mining', false);
+    expect(ranked.map(r => r.pal.name)).toEqual(['Close', 'Mid', 'Far']);
+  });
+
+  it('breaks non-reacher reach ties on lowest food', () => {
+    const shortfall = [
+      pal('Hungry', 500, { Mining: 5 }), // 9
+      pal('Light', 100, { Mining: 5 }), //  9
+    ];
+    expect(rankWorkers(shortfall, 'Mining', false).map(r => r.pal.name)).toEqual(['Light', 'Hungry']);
+  });
+});
+
+describe('bestWorker', () => {
+  it('returns the lowest-Food pal that reaches 10', () => {
+    expect(bestWorker(miners, 'Mining', false)?.pal.name).toBe('TopMiner');
+  });
+
+  it('returns null when nobody reaches 10', () => {
+    const weak = [pal('Weak', 100, { Mining: 3 })]; // 3 + 4 = 7
+    expect(bestWorker(weak, 'Mining', false)).toBeNull();
+  });
+});

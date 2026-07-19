@@ -1,0 +1,7263 @@
+[
+  {
+    "slug": "Lamball",
+    "name": "Lamball",
+    "dex": "1",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 1
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Cattiva",
+    "name": "Cattiva",
+    "dex": "2",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 1,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Chikipi",
+    "name": "Chikipi",
+    "dex": "3",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 1
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Lifmunk",
+    "name": "Lifmunk",
+    "dex": "4",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 1,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 1,
+      "Lumbering": 1,
+      "Mining": 0,
+      "Medicine": 1,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Fuack",
+    "name": "Fuack",
+    "dex": "5",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 1,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Fuack_Ignis",
+    "name": "Fuack Ignis",
+    "dex": "5B",
+    "elements": [
+      "Water",
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 2,
+      "Watering": 2,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Vixy",
+    "name": "Vixy",
+    "dex": "6",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 1
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Celaray",
+    "name": "Celaray",
+    "dex": "7",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 1,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Celaray_Lux",
+    "name": "Celaray Lux",
+    "dex": "7B",
+    "elements": [
+      "Water",
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 1,
+      "Planting": 0,
+      "GeneratingElectricity": 2,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Cremis",
+    "name": "Cremis",
+    "dex": "8",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 2
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Croajiro",
+    "name": "Croajiro",
+    "dex": "9",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 1,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Croajiro_Noct",
+    "name": "Croajiro Noct",
+    "dex": "9B",
+    "elements": [
+      "Water",
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 1,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Herbil",
+    "name": "Herbil",
+    "dex": "10",
+    "elements": [
+      "Grass",
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 1,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Teafant",
+    "name": "Teafant",
+    "dex": "11",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 1,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Gumoss",
+    "name": "Gumoss",
+    "dex": "12",
+    "elements": [
+      "Grass",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 1,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Pupperai",
+    "name": "Pupperai",
+    "dex": "13",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 1,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Clovee",
+    "name": "Clovee",
+    "dex": "14",
+    "elements": [
+      "Grass",
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 1,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Jolthog",
+    "name": "Jolthog",
+    "dex": "15",
+    "elements": [
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 1,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Jolthog_Cryst",
+    "name": "Jolthog Cryst",
+    "dex": "15B",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 1,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Depresso",
+    "name": "Depresso",
+    "dex": "16",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 1,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 1
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Pengullet",
+    "name": "Pengullet",
+    "dex": "17",
+    "elements": [
+      "Water",
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 1,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 1,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Pengullet_Lux",
+    "name": "Pengullet Lux",
+    "dex": "17B",
+    "elements": [
+      "Water",
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 1,
+      "Planting": 0,
+      "GeneratingElectricity": 2,
+      "Handiwork": 1,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Penking",
+    "name": "Penking",
+    "dex": "18",
+    "elements": [
+      "Water",
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 2,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 3,
+      "Medicine": 0,
+      "Cooling": 2,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 270,
+    "foodBars": 4
+  },
+  {
+    "slug": "Penking_Lux",
+    "name": "Penking Lux",
+    "dex": "18B",
+    "elements": [
+      "Water",
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 2,
+      "Planting": 0,
+      "GeneratingElectricity": 3,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 3,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 270,
+    "foodBars": 4
+  },
+  {
+    "slug": "Hoocrates",
+    "name": "Hoocrates",
+    "dex": "19",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Melpaca",
+    "name": "Melpaca",
+    "dex": "20",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 2
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Kingpaca",
+    "name": "Kingpaca",
+    "dex": "21",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 4
+  },
+  {
+    "slug": "Kingpaca_Cryst",
+    "name": "Kingpaca Cryst",
+    "dex": "21B",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 4,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 4
+  },
+  {
+    "slug": "Daedream",
+    "name": "Daedream",
+    "dex": "22",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Tanzee",
+    "name": "Tanzee",
+    "dex": "23",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 1,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 1,
+      "Lumbering": 1,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Tanzee_Ignis",
+    "name": "Tanzee Ignis",
+    "dex": "23B",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 1,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 0,
+      "Lumbering": 1,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Nox",
+    "name": "Nox",
+    "dex": "24",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Flambelle",
+    "name": "Flambelle",
+    "dex": "25",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 1,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 1
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Rooby",
+    "name": "Rooby",
+    "dex": "26",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 1,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 1
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Mau",
+    "name": "Mau",
+    "dex": "27",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 1
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Mau_Cryst",
+    "name": "Mau Cryst",
+    "dex": "27B",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 1,
+      "Transporting": 0,
+      "Farming": 1
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Rushoar",
+    "name": "Rushoar",
+    "dex": "28",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 1,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Foxparks",
+    "name": "Foxparks",
+    "dex": "29",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 1,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Foxparks_Cryst",
+    "name": "Foxparks Cryst",
+    "dex": "29B",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 2,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Killamari",
+    "name": "Killamari",
+    "dex": "30",
+    "elements": [
+      "Dark",
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 1,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Killamari_Primo",
+    "name": "Killamari Primo",
+    "dex": "30B",
+    "elements": [
+      "Neutral",
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 1,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Fuddler",
+    "name": "Fuddler",
+    "dex": "31",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 1,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Eikthyrdeer",
+    "name": "Eikthyrdeer",
+    "dex": "32",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 2,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 140,
+    "foodBars": 2
+  },
+  {
+    "slug": "Eikthyrdeer_Terra",
+    "name": "Eikthyrdeer Terra",
+    "dex": "32B",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 2,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 140,
+    "foodBars": 2
+  },
+  {
+    "slug": "Direhowl",
+    "name": "Direhowl",
+    "dex": "33",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Caprity",
+    "name": "Caprity",
+    "dex": "34",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 2,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 1
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Caprity_Noct",
+    "name": "Caprity Noct",
+    "dex": "34B",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 2,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 1
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Swee",
+    "name": "Swee",
+    "dex": "35",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 1,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Sweepa",
+    "name": "Sweepa",
+    "dex": "36",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 3,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 300,
+    "foodBars": 4
+  },
+  {
+    "slug": "Turtacle",
+    "name": "Turtacle",
+    "dex": "37",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 2,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 1,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 3
+  },
+  {
+    "slug": "Turtacle_Terra",
+    "name": "Turtacle Terra",
+    "dex": "37B",
+    "elements": [
+      "Water",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 2,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 3,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 3
+  },
+  {
+    "slug": "Hangyu",
+    "name": "Hangyu",
+    "dex": "38",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Hangyu_Cryst",
+    "name": "Hangyu Cryst",
+    "dex": "38B",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 2,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Woolipop",
+    "name": "Woolipop",
+    "dex": "39",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 1
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Woolipop_Terra",
+    "name": "Woolipop Terra",
+    "dex": "39B",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 1
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Mozzarina",
+    "name": "Mozzarina",
+    "dex": "40",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 2
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Azurobe",
+    "name": "Azurobe",
+    "dex": "41",
+    "elements": [
+      "Water",
+      "Dragon"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 4,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 340,
+    "foodBars": 5
+  },
+  {
+    "slug": "Azurobe_Cryst",
+    "name": "Azurobe Cryst",
+    "dex": "41B",
+    "elements": [
+      "Ice",
+      "Dragon"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 4,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 340,
+    "foodBars": 5
+  },
+  {
+    "slug": "Sparkit",
+    "name": "Sparkit",
+    "dex": "42",
+    "elements": [
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 1,
+      "Handiwork": 1,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 1
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Kelpsea",
+    "name": "Kelpsea",
+    "dex": "43",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 1,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 1
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Kelpsea_Ignis",
+    "name": "Kelpsea Ignis",
+    "dex": "43B",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 1,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 1
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Ribbuny",
+    "name": "Ribbuny",
+    "dex": "44",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Ribbuny_Botan",
+    "name": "Ribbuny Botan",
+    "dex": "44B",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 2,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 100,
+    "foodBars": 1
+  },
+  {
+    "slug": "Jelliette",
+    "name": "Jelliette",
+    "dex": "45",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 2,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 220,
+    "foodBars": 3
+  },
+  {
+    "slug": "Jellroy",
+    "name": "Jellroy",
+    "dex": "46",
+    "elements": [
+      "Water",
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 2,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 1,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 220,
+    "foodBars": 3
+  },
+  {
+    "slug": "Amione",
+    "name": "Amione",
+    "dex": "47",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 1,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 230,
+    "foodBars": 3
+  },
+  {
+    "slug": "Gloopie",
+    "name": "Gloopie",
+    "dex": "48",
+    "elements": [
+      "Water",
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 2,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 3
+  },
+  {
+    "slug": "Gloopie_Primo",
+    "name": "Gloopie Primo",
+    "dex": "48B",
+    "elements": [
+      "Water",
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 2,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 3
+  },
+  {
+    "slug": "Galeclaw",
+    "name": "Galeclaw",
+    "dex": "49",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Wispaw",
+    "name": "Wispaw",
+    "dex": "50",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 1,
+      "Mining": 0,
+      "Medicine": 1,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 450,
+    "foodBars": 6
+  },
+  {
+    "slug": "Nitewing",
+    "name": "Nitewing",
+    "dex": "51",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 140,
+    "foodBars": 2
+  },
+  {
+    "slug": "Tombat",
+    "name": "Tombat",
+    "dex": "52",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 3,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 140,
+    "foodBars": 2
+  },
+  {
+    "slug": "Tocotoco",
+    "name": "Tocotoco",
+    "dex": "53",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Univolt",
+    "name": "Univolt",
+    "dex": "54",
+    "elements": [
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 3,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 1,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 210,
+    "foodBars": 3
+  },
+  {
+    "slug": "Univolt_Cryst",
+    "name": "Univolt Cryst",
+    "dex": "54B",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 6,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 210,
+    "foodBars": 3
+  },
+  {
+    "slug": "Gobfin",
+    "name": "Gobfin",
+    "dex": "55",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 2,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Gobfin_Ignis",
+    "name": "Gobfin Ignis",
+    "dex": "55B",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 2,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Loupmoon",
+    "name": "Loupmoon",
+    "dex": "56",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 210,
+    "foodBars": 3
+  },
+  {
+    "slug": "Loupmoon_Cryst",
+    "name": "Loupmoon Cryst",
+    "dex": "56B",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 4,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 4,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 210,
+    "foodBars": 3
+  },
+  {
+    "slug": "Cawgnito",
+    "name": "Cawgnito",
+    "dex": "57",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 2,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 1
+    },
+    "food": 210,
+    "foodBars": 3
+  },
+  {
+    "slug": "Arsox",
+    "name": "Arsox",
+    "dex": "58",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 3,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 2,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 210,
+    "foodBars": 3
+  },
+  {
+    "slug": "Muffly",
+    "name": "Muffly",
+    "dex": "59",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 2,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 230,
+    "foodBars": 3
+  },
+  {
+    "slug": "Bristla",
+    "name": "Bristla",
+    "dex": "60",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 2,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 2,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 140,
+    "foodBars": 2
+  },
+  {
+    "slug": "Cinnamoth",
+    "name": "Cinnamoth",
+    "dex": "61",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 2,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 2,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Puffolt",
+    "name": "Puffolt",
+    "dex": "62",
+    "elements": [
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 2,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 170,
+    "foodBars": 3
+  },
+  {
+    "slug": "Elphidran",
+    "name": "Elphidran",
+    "dex": "63",
+    "elements": [
+      "Dragon"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 200,
+    "foodBars": 3
+  },
+  {
+    "slug": "Elphidran_Aqua",
+    "name": "Elphidran Aqua",
+    "dex": "63B",
+    "elements": [
+      "Dragon",
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 4,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 200,
+    "foodBars": 3
+  },
+  {
+    "slug": "Vanwyrm",
+    "name": "Vanwyrm",
+    "dex": "64",
+    "elements": [
+      "Fire",
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 2,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 340,
+    "foodBars": 5
+  },
+  {
+    "slug": "Vanwyrm_Cryst",
+    "name": "Vanwyrm Cryst",
+    "dex": "64B",
+    "elements": [
+      "Ice",
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 2,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 340,
+    "foodBars": 5
+  },
+  {
+    "slug": "Felbat",
+    "name": "Felbat",
+    "dex": "65",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 3,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 490,
+    "foodBars": 7
+  },
+  {
+    "slug": "Vaelet",
+    "name": "Vaelet",
+    "dex": "66",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 3,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 3,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 3,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 2
+    },
+    "food": 380,
+    "foodBars": 5
+  },
+  {
+    "slug": "Beegarde",
+    "name": "Beegarde",
+    "dex": "67",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 2,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 3,
+      "Lumbering": 2,
+      "Mining": 0,
+      "Medicine": 2,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 3
+    },
+    "food": 230,
+    "foodBars": 3
+  },
+  {
+    "slug": "Elizabee",
+    "name": "Elizabee",
+    "dex": "68",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 4,
+      "GeneratingElectricity": 0,
+      "Handiwork": 4,
+      "Gathering": 4,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 4,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 340,
+    "foodBars": 5
+  },
+  {
+    "slug": "Lovander",
+    "name": "Lovander",
+    "dex": "69",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 2,
+      "Medicine": 3,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 4
+  },
+  {
+    "slug": "Grintale",
+    "name": "Grintale",
+    "dex": "70",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 3,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 300,
+    "foodBars": 4
+  },
+  {
+    "slug": "Tarantriss",
+    "name": "Tarantriss",
+    "dex": "71",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 3,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 2,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 320,
+    "foodBars": 4
+  },
+  {
+    "slug": "Polapup",
+    "name": "Polapup",
+    "dex": "72",
+    "elements": [
+      "Ice",
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 3,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 4,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 220,
+    "foodBars": 4
+  },
+  {
+    "slug": "Polapup_Terra",
+    "name": "Polapup Terra",
+    "dex": "72B",
+    "elements": [
+      "Ice",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 4,
+      "Medicine": 0,
+      "Cooling": 4,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 220,
+    "foodBars": 4
+  },
+  {
+    "slug": "Leezpunk",
+    "name": "Leezpunk",
+    "dex": "73",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Leezpunk_Ignis",
+    "name": "Leezpunk Ignis",
+    "dex": "73B",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 2,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Gorirat",
+    "name": "Gorirat",
+    "dex": "74",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 230,
+    "foodBars": 3
+  },
+  {
+    "slug": "Gorirat_Terra",
+    "name": "Gorirat Terra",
+    "dex": "74B",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 3,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 230,
+    "foodBars": 3
+  },
+  {
+    "slug": "Surfent",
+    "name": "Surfent",
+    "dex": "75",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 3,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 2
+    },
+    "food": 210,
+    "foodBars": 3
+  },
+  {
+    "slug": "Surfent_Terra",
+    "name": "Surfent Terra",
+    "dex": "75B",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 3,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 210,
+    "foodBars": 3
+  },
+  {
+    "slug": "Robinquill",
+    "name": "Robinquill",
+    "dex": "76",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 2,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 3,
+      "Lumbering": 2,
+      "Mining": 0,
+      "Medicine": 1,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 230,
+    "foodBars": 3
+  },
+  {
+    "slug": "Robinquill_Terra",
+    "name": "Robinquill Terra",
+    "dex": "76B",
+    "elements": [
+      "Grass",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 3,
+      "Lumbering": 2,
+      "Mining": 0,
+      "Medicine": 2,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 230,
+    "foodBars": 3
+  },
+  {
+    "slug": "Flopie",
+    "name": "Flopie",
+    "dex": "77",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 2,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 1,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Wixen",
+    "name": "Wixen",
+    "dex": "78",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 3,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 4
+  },
+  {
+    "slug": "Wixen_Noct",
+    "name": "Wixen Noct",
+    "dex": "78B",
+    "elements": [
+      "Fire",
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 4,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 4,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 4
+  },
+  {
+    "slug": "Katress",
+    "name": "Katress",
+    "dex": "79",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 3,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 4
+  },
+  {
+    "slug": "Katress_Ignis",
+    "name": "Katress Ignis",
+    "dex": "79B",
+    "elements": [
+      "Dark",
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 3,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 3,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 4
+  },
+  {
+    "slug": "Helzephyr",
+    "name": "Helzephyr",
+    "dex": "80",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 4,
+      "Farming": 0
+    },
+    "food": 460,
+    "foodBars": 7
+  },
+  {
+    "slug": "Helzephyr_Lux",
+    "name": "Helzephyr Lux",
+    "dex": "80B",
+    "elements": [
+      "Dark",
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 4,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 5,
+      "Farming": 0
+    },
+    "food": 460,
+    "foodBars": 7
+  },
+  {
+    "slug": "Elgrove",
+    "name": "Elgrove",
+    "dex": "81",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 3,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 3,
+      "Mining": 2,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 560,
+    "foodBars": 8
+  },
+  {
+    "slug": "Elgrove_Cryst",
+    "name": "Elgrove Cryst",
+    "dex": "81B",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 3,
+      "Mining": 3,
+      "Medicine": 0,
+      "Cooling": 5,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 560,
+    "foodBars": 8
+  },
+  {
+    "slug": "Lunaris",
+    "name": "Lunaris",
+    "dex": "82",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 4,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 300,
+    "foodBars": 4
+  },
+  {
+    "slug": "Fenglope",
+    "name": "Fenglope",
+    "dex": "83",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 340,
+    "foodBars": 5
+  },
+  {
+    "slug": "Fenglope_Lux",
+    "name": "Fenglope Lux",
+    "dex": "83B",
+    "elements": [
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 5,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 4,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 340,
+    "foodBars": 5
+  },
+  {
+    "slug": "Dinossom",
+    "name": "Dinossom",
+    "dex": "84",
+    "elements": [
+      "Grass",
+      "Dragon"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 3,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 270,
+    "foodBars": 4
+  },
+  {
+    "slug": "Dinossom_Lux",
+    "name": "Dinossom Lux",
+    "dex": "84B",
+    "elements": [
+      "Electric",
+      "Dragon"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 3,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 4,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 270,
+    "foodBars": 4
+  },
+  {
+    "slug": "Bushi",
+    "name": "Bushi",
+    "dex": "85",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 2,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 1,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 380,
+    "foodBars": 5
+  },
+  {
+    "slug": "Bushi_Noct",
+    "name": "Bushi Noct",
+    "dex": "85B",
+    "elements": [
+      "Fire",
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 2,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 1,
+      "Lumbering": 5,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 380,
+    "foodBars": 5
+  },
+  {
+    "slug": "Munchill",
+    "name": "Munchill",
+    "dex": "86",
+    "elements": [
+      "Ice",
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 2,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 3,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 310,
+    "foodBars": 3
+  },
+  {
+    "slug": "Mammorest",
+    "name": "Mammorest",
+    "dex": "87",
+    "elements": [
+      "Grass",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 4,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 4,
+      "Mining": 4,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 400,
+    "foodBars": 6
+  },
+  {
+    "slug": "Mammorest_Cryst",
+    "name": "Mammorest Cryst",
+    "dex": "87B",
+    "elements": [
+      "Ice",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 5,
+      "Mining": 4,
+      "Medicine": 0,
+      "Cooling": 5,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 400,
+    "foodBars": 6
+  },
+  {
+    "slug": "Finsider",
+    "name": "Finsider",
+    "dex": "88",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 2,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 140,
+    "foodBars": 2
+  },
+  {
+    "slug": "Finsider_Ignis",
+    "name": "Finsider Ignis",
+    "dex": "88B",
+    "elements": [
+      "Water",
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 2,
+      "Watering": 2,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 140,
+    "foodBars": 2
+  },
+  {
+    "slug": "Petallia",
+    "name": "Petallia",
+    "dex": "89",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 4,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 3,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 4,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 450,
+    "foodBars": 6
+  },
+  {
+    "slug": "Petallia_Ignis",
+    "name": "Petallia Ignis",
+    "dex": "89B",
+    "elements": [
+      "Grass",
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 4,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 3,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 4,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 450,
+    "foodBars": 6
+  },
+  {
+    "slug": "Leafan",
+    "name": "Leafan",
+    "dex": "90",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 3,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 3,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 530,
+    "foodBars": 7
+  },
+  {
+    "slug": "Incineram",
+    "name": "Incineram",
+    "dex": "91",
+    "elements": [
+      "Fire",
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 3,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 3,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 380,
+    "foodBars": 5
+  },
+  {
+    "slug": "Incineram_Noct",
+    "name": "Incineram Noct",
+    "dex": "91B",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 4,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 380,
+    "foodBars": 5
+  },
+  {
+    "slug": "Dazzi",
+    "name": "Dazzi",
+    "dex": "92",
+    "elements": [
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 3,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Dazzi_Noct",
+    "name": "Dazzi Noct",
+    "dex": "92B",
+    "elements": [
+      "Dark",
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 1,
+      "Handiwork": 1,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 1,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Pyrin",
+    "name": "Pyrin",
+    "dex": "93",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 4,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 2,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 4
+  },
+  {
+    "slug": "Pyrin_Noct",
+    "name": "Pyrin Noct",
+    "dex": "93B",
+    "elements": [
+      "Fire",
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 4,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 4
+  },
+  {
+    "slug": "Relaxaurus",
+    "name": "Relaxaurus",
+    "dex": "94",
+    "elements": [
+      "Dragon",
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 3,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 480,
+    "foodBars": 7
+  },
+  {
+    "slug": "Relaxaurus_Lux",
+    "name": "Relaxaurus Lux",
+    "dex": "94B",
+    "elements": [
+      "Dragon",
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 4,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 480,
+    "foodBars": 7
+  },
+  {
+    "slug": "Foxcicle",
+    "name": "Foxcicle",
+    "dex": "95",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 4,
+      "Transporting": 0,
+      "Farming": 3
+    },
+    "food": 300,
+    "foodBars": 4
+  },
+  {
+    "slug": "Beakon",
+    "name": "Beakon",
+    "dex": "96",
+    "elements": [
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 4,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 5,
+      "Farming": 0
+    },
+    "food": 340,
+    "foodBars": 5
+  },
+  {
+    "slug": "Beakon_Cryst",
+    "name": "Beakon Cryst",
+    "dex": "96B",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 5,
+      "Transporting": 5,
+      "Farming": 0
+    },
+    "food": 340,
+    "foodBars": 5
+  },
+  {
+    "slug": "Ghangler",
+    "name": "Ghangler",
+    "dex": "97",
+    "elements": [
+      "Dark",
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 5,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 480,
+    "foodBars": 7
+  },
+  {
+    "slug": "Ghangler_Ignis",
+    "name": "Ghangler Ignis",
+    "dex": "97B",
+    "elements": [
+      "Fire",
+      "Water"
+    ],
+    "work": {
+      "Kindling": 5,
+      "Watering": 5,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 480,
+    "foodBars": 7
+  },
+  {
+    "slug": "Rayhound",
+    "name": "Rayhound",
+    "dex": "98",
+    "elements": [
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 4,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 4
+  },
+  {
+    "slug": "Rayhound_Cryst",
+    "name": "Rayhound Cryst",
+    "dex": "98B",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 3,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 4
+  },
+  {
+    "slug": "Menasting",
+    "name": "Menasting",
+    "dex": "99",
+    "elements": [
+      "Dark",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 3,
+      "Mining": 5,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 410,
+    "foodBars": 6
+  },
+  {
+    "slug": "Menasting_Terra",
+    "name": "Menasting Terra",
+    "dex": "99B",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 3,
+      "Mining": 6,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 410,
+    "foodBars": 6
+  },
+  {
+    "slug": "Needoll",
+    "name": "Needoll",
+    "dex": "100",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 3,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 3,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Needoll_Noct",
+    "name": "Needoll Noct",
+    "dex": "100B",
+    "elements": [
+      "Dark",
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 3,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 3,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 150,
+    "foodBars": 2
+  },
+  {
+    "slug": "Reindrix",
+    "name": "Reindrix",
+    "dex": "101",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 3,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 4
+  },
+  {
+    "slug": "Mossanda",
+    "name": "Mossanda",
+    "dex": "102",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 3,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 4,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 4,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 4
+  },
+  {
+    "slug": "Mossanda_Lux",
+    "name": "Mossanda Lux",
+    "dex": "102B",
+    "elements": [
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 4,
+      "Handiwork": 3,
+      "Gathering": 0,
+      "Lumbering": 4,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 4,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 4
+  },
+  {
+    "slug": "Chillet",
+    "name": "Chillet",
+    "dex": "103",
+    "elements": [
+      "Ice",
+      "Dragon"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 2,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 230,
+    "foodBars": 3
+  },
+  {
+    "slug": "Chillet_Ignis",
+    "name": "Chillet Ignis",
+    "dex": "103B",
+    "elements": [
+      "Fire",
+      "Dragon"
+    ],
+    "work": {
+      "Kindling": 4,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 3,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 230,
+    "foodBars": 3
+  },
+  {
+    "slug": "Ragnahawk",
+    "name": "Ragnahawk",
+    "dex": "104",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 4,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 5,
+      "Farming": 0
+    },
+    "food": 480,
+    "foodBars": 7
+  },
+  {
+    "slug": "Moldron",
+    "name": "Moldron",
+    "dex": "105",
+    "elements": [
+      "Fire",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 5,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 5,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 530,
+    "foodBars": 8
+  },
+  {
+    "slug": "Moldron_Cryst",
+    "name": "Moldron Cryst",
+    "dex": "105B",
+    "elements": [
+      "Ice",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 5,
+      "Medicine": 0,
+      "Cooling": 5,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 530,
+    "foodBars": 8
+  },
+  {
+    "slug": "Palumba",
+    "name": "Palumba",
+    "dex": "106",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 4,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 4,
+      "Lumbering": 0,
+      "Mining": 5,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 410,
+    "foodBars": 6
+  },
+  {
+    "slug": "Digtoise",
+    "name": "Digtoise",
+    "dex": "107",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 4,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 350,
+    "foodBars": 5
+  },
+  {
+    "slug": "Broncherry",
+    "name": "Broncherry",
+    "dex": "108",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 5,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 410,
+    "foodBars": 6
+  },
+  {
+    "slug": "Broncherry_Aqua",
+    "name": "Broncherry Aqua",
+    "dex": "108B",
+    "elements": [
+      "Grass",
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 5,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 410,
+    "foodBars": 6
+  },
+  {
+    "slug": "Dumud",
+    "name": "Dumud",
+    "dex": "109",
+    "elements": [
+      "Ground",
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 2,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 2,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 1
+    },
+    "food": 230,
+    "foodBars": 3
+  },
+  {
+    "slug": "Dumud_Gild",
+    "name": "Dumud Gild",
+    "dex": "109B",
+    "elements": [
+      "Ground",
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 2,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 2,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 4
+    },
+    "food": 230,
+    "foodBars": 3
+  },
+  {
+    "slug": "Braloha",
+    "name": "Braloha",
+    "dex": "110",
+    "elements": [
+      "Grass",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 5,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 5,
+      "Lumbering": 0,
+      "Mining": 3,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 460,
+    "foodBars": 7
+  },
+  {
+    "slug": "Kitsun",
+    "name": "Kitsun",
+    "dex": "111",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 3,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 380,
+    "foodBars": 5
+  },
+  {
+    "slug": "Kitsun_Noct",
+    "name": "Kitsun Noct",
+    "dex": "111B",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 4,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 380,
+    "foodBars": 5
+  },
+  {
+    "slug": "Blazehowl",
+    "name": "Blazehowl",
+    "dex": "112",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 5,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 410,
+    "foodBars": 6
+  },
+  {
+    "slug": "Blazehowl_Noct",
+    "name": "Blazehowl Noct",
+    "dex": "112B",
+    "elements": [
+      "Fire",
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 5,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 410,
+    "foodBars": 6
+  },
+  {
+    "slug": "Warsect",
+    "name": "Warsect",
+    "dex": "113",
+    "elements": [
+      "Ground",
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 3,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 0,
+      "Lumbering": 4,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 5,
+      "Farming": 0
+    },
+    "food": 400,
+    "foodBars": 6
+  },
+  {
+    "slug": "Warsect_Terra",
+    "name": "Warsect Terra",
+    "dex": "113B",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 5,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 5,
+      "Farming": 0
+    },
+    "food": 400,
+    "foodBars": 6
+  },
+  {
+    "slug": "Frostplume",
+    "name": "Frostplume",
+    "dex": "114",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 4,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 300,
+    "foodBars": 5
+  },
+  {
+    "slug": "Majex",
+    "name": "Majex",
+    "dex": "115",
+    "elements": [
+      "Dark",
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 4,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 5,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 3,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 600,
+    "foodBars": 8
+  },
+  {
+    "slug": "Sibelyx",
+    "name": "Sibelyx",
+    "dex": "116",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 3,
+      "Cooling": 3,
+      "Transporting": 0,
+      "Farming": 3
+    },
+    "food": 350,
+    "foodBars": 5
+  },
+  {
+    "slug": "Sibelyx_Primo",
+    "name": "Sibelyx Primo",
+    "dex": "116B",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 3,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 4
+    },
+    "food": 350,
+    "foodBars": 5
+  },
+  {
+    "slug": "Maraith",
+    "name": "Maraith",
+    "dex": "117",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 4,
+      "Lumbering": 0,
+      "Mining": 4,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 380,
+    "foodBars": 5
+  },
+  {
+    "slug": "Shroomer",
+    "name": "Shroomer",
+    "dex": "118",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 3,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 3,
+      "Lumbering": 2,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 3
+    },
+    "food": 450,
+    "foodBars": 5
+  },
+  {
+    "slug": "Shroomer_Noct",
+    "name": "Shroomer Noct",
+    "dex": "118B",
+    "elements": [
+      "Grass",
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 3,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 3,
+      "Lumbering": 2,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 450,
+    "foodBars": 5
+  },
+  {
+    "slug": "Icelyn",
+    "name": "Icelyn",
+    "dex": "119",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 5,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 4,
+      "Cooling": 5,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 270,
+    "foodBars": 5
+  },
+  {
+    "slug": "Gildra",
+    "name": "Gildra",
+    "dex": "120",
+    "elements": [
+      "Dark",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 5,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 4,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 450,
+    "foodBars": 6
+  },
+  {
+    "slug": "Jormuntide",
+    "name": "Jormuntide",
+    "dex": "121",
+    "elements": [
+      "Dragon",
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 7,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 550,
+    "foodBars": 8
+  },
+  {
+    "slug": "Jormuntide_Ignis",
+    "name": "Jormuntide Ignis",
+    "dex": "121B",
+    "elements": [
+      "Dragon",
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 7,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 550,
+    "foodBars": 8
+  },
+  {
+    "slug": "Suzaku",
+    "name": "Suzaku",
+    "dex": "122",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 5,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 460,
+    "foodBars": 7
+  },
+  {
+    "slug": "Suzaku_Aqua",
+    "name": "Suzaku Aqua",
+    "dex": "122B",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 6,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 460,
+    "foodBars": 7
+  },
+  {
+    "slug": "Dazemu",
+    "name": "Dazemu",
+    "dex": "123",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 230,
+    "foodBars": 3
+  },
+  {
+    "slug": "Quivern",
+    "name": "Quivern",
+    "dex": "124",
+    "elements": [
+      "Dragon"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 3,
+      "Lumbering": 0,
+      "Mining": 4,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 5,
+      "Farming": 0
+    },
+    "food": 450,
+    "foodBars": 6
+  },
+  {
+    "slug": "Quivern_Botan",
+    "name": "Quivern Botan",
+    "dex": "124B",
+    "elements": [
+      "Dragon",
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 5,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 4,
+      "Lumbering": 0,
+      "Mining": 3,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 4,
+      "Farming": 0
+    },
+    "food": 450,
+    "foodBars": 6
+  },
+  {
+    "slug": "Lullu",
+    "name": "Lullu",
+    "dex": "125",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 3,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 3,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 300,
+    "foodBars": 4
+  },
+  {
+    "slug": "Kikit",
+    "name": "Kikit",
+    "dex": "126",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 1,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 340,
+    "foodBars": 3
+  },
+  {
+    "slug": "Yakumo",
+    "name": "Yakumo",
+    "dex": "127",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 270,
+    "foodBars": 3
+  },
+  {
+    "slug": "Skutlass",
+    "name": "Skutlass",
+    "dex": "128",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 4,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 4,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 340,
+    "foodBars": 5
+  },
+  {
+    "slug": "Skutlass_Ignis",
+    "name": "Skutlass Ignis",
+    "dex": "128B",
+    "elements": [
+      "Water",
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 3,
+      "Watering": 2,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 340,
+    "foodBars": 5
+  },
+  {
+    "slug": "Reptyro",
+    "name": "Reptyro",
+    "dex": "129",
+    "elements": [
+      "Fire",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 5,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 5,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 490,
+    "foodBars": 7
+  },
+  {
+    "slug": "Reptyro_Cryst",
+    "name": "Reptyro Cryst",
+    "dex": "129B",
+    "elements": [
+      "Ice",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 5,
+      "Medicine": 0,
+      "Cooling": 5,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 490,
+    "foodBars": 7
+  },
+  {
+    "slug": "Starryon",
+    "name": "Starryon",
+    "dex": "130",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 5,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 440,
+    "foodBars": 6
+  },
+  {
+    "slug": "Starryon_Primo",
+    "name": "Starryon Primo",
+    "dex": "130B",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 7,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 440,
+    "foodBars": 6
+  },
+  {
+    "slug": "Pierdon",
+    "name": "Pierdon",
+    "dex": "131",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 5,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 580,
+    "foodBars": 8
+  },
+  {
+    "slug": "Pierdon_Cryst",
+    "name": "Pierdon Cryst",
+    "dex": "131B",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 5,
+      "Medicine": 0,
+      "Cooling": 6,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 580,
+    "foodBars": 8
+  },
+  {
+    "slug": "Cryolinx",
+    "name": "Cryolinx",
+    "dex": "132",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 0,
+      "Lumbering": 4,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 4,
+      "Transporting": 4,
+      "Farming": 0
+    },
+    "food": 480,
+    "foodBars": 7
+  },
+  {
+    "slug": "Cryolinx_Terra",
+    "name": "Cryolinx Terra",
+    "dex": "132B",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 6,
+      "Mining": 5,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 4,
+      "Farming": 0
+    },
+    "food": 480,
+    "foodBars": 7
+  },
+  {
+    "slug": "Snugloo",
+    "name": "Snugloo",
+    "dex": "133",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 2,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 3,
+      "Medicine": 0,
+      "Cooling": 3,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 380,
+    "foodBars": 5
+  },
+  {
+    "slug": "Wumpo",
+    "name": "Wumpo",
+    "dex": "134",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 0,
+      "Lumbering": 5,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 5,
+      "Transporting": 6,
+      "Farming": 0
+    },
+    "food": 460,
+    "foodBars": 7
+  },
+  {
+    "slug": "Wumpo_Botan",
+    "name": "Wumpo Botan",
+    "dex": "134B",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 3,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 0,
+      "Lumbering": 5,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 6,
+      "Farming": 0
+    },
+    "food": 460,
+    "foodBars": 7
+  },
+  {
+    "slug": "Sootseer",
+    "name": "Sootseer",
+    "dex": "135",
+    "elements": [
+      "Dark",
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 3,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 3,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 2
+    },
+    "food": 480,
+    "foodBars": 7
+  },
+  {
+    "slug": "Carnibora",
+    "name": "Carnibora",
+    "dex": "136",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 6,
+      "GeneratingElectricity": 0,
+      "Handiwork": 4,
+      "Gathering": 4,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 530,
+    "foodBars": 7
+  },
+  {
+    "slug": "Blazamut",
+    "name": "Blazamut",
+    "dex": "137",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 6,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 7,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 600,
+    "foodBars": 9
+  },
+  {
+    "slug": "Blazamut_Ryu",
+    "name": "Blazamut Ryu",
+    "dex": "137B",
+    "elements": [
+      "Dragon",
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 6,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 7,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 600,
+    "foodBars": 9
+  },
+  {
+    "slug": "Dualith",
+    "name": "Dualith",
+    "dex": "138",
+    "elements": [
+      "Ground",
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 3,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 3,
+      "Lumbering": 5,
+      "Mining": 6,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 6,
+      "Farming": 0
+    },
+    "food": 550,
+    "foodBars": 8
+  },
+  {
+    "slug": "Dualith_Noct",
+    "name": "Dualith Noct",
+    "dex": "138B",
+    "elements": [
+      "Ground",
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 3,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 3,
+      "Lumbering": 5,
+      "Mining": 6,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 6,
+      "Farming": 0
+    },
+    "food": 550,
+    "foodBars": 8
+  },
+  {
+    "slug": "Anubis",
+    "name": "Anubis",
+    "dex": "139",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 6,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 6,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 4,
+      "Farming": 0
+    },
+    "food": 540,
+    "foodBars": 8
+  },
+  {
+    "slug": "Sekhmet",
+    "name": "Sekhmet",
+    "dex": "140",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 6,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 3,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 530,
+    "foodBars": 7
+  },
+  {
+    "slug": "Prixter",
+    "name": "Prixter",
+    "dex": "141",
+    "elements": [
+      "Dark",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 4,
+      "Mining": 0,
+      "Medicine": 2,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 380,
+    "foodBars": 5
+  },
+  {
+    "slug": "Prixter_Lux",
+    "name": "Prixter Lux",
+    "dex": "141B",
+    "elements": [
+      "Electric",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 3,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 4,
+      "Mining": 0,
+      "Medicine": 2,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 380,
+    "foodBars": 5
+  },
+  {
+    "slug": "Tetroise",
+    "name": "Tetroise",
+    "dex": "142",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 4,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 580,
+    "foodBars": 8
+  },
+  {
+    "slug": "Tetroise_Primo",
+    "name": "Tetroise Primo",
+    "dex": "142B",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 6,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 550,
+    "foodBars": 8
+  },
+  {
+    "slug": "Nyafia",
+    "name": "Nyafia",
+    "dex": "143",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 4,
+      "Gathering": 4,
+      "Lumbering": 2,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 560,
+    "foodBars": 6
+  },
+  {
+    "slug": "Mimog",
+    "name": "Mimog",
+    "dex": "144",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 230,
+    "foodBars": 3
+  },
+  {
+    "slug": "Xenovader",
+    "name": "Xenovader",
+    "dex": "145",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 280,
+    "foodBars": 4
+  },
+  {
+    "slug": "Xenogard",
+    "name": "Xenogard",
+    "dex": "146",
+    "elements": [
+      "Dragon"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 4,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 470,
+    "foodBars": 7
+  },
+  {
+    "slug": "Prunelia",
+    "name": "Prunelia",
+    "dex": "147",
+    "elements": [
+      "Grass",
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 3,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 3,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 380,
+    "foodBars": 5
+  },
+  {
+    "slug": "Nitemary",
+    "name": "Nitemary",
+    "dex": "148",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 4,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 510,
+    "foodBars": 6
+  },
+  {
+    "slug": "Nitemary_Botan",
+    "name": "Nitemary Botan",
+    "dex": "148B",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 3,
+      "GeneratingElectricity": 0,
+      "Handiwork": 4,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 510,
+    "foodBars": 6
+  },
+  {
+    "slug": "Smokie",
+    "name": "Smokie",
+    "dex": "149",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 170,
+    "foodBars": 3
+  },
+  {
+    "slug": "Smokie_Cryst",
+    "name": "Smokie Cryst",
+    "dex": "149B",
+    "elements": [
+      "Dark",
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 2,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 170,
+    "foodBars": 3
+  },
+  {
+    "slug": "Omascul",
+    "name": "Omascul",
+    "dex": "150",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 5,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 400,
+    "foodBars": 5
+  },
+  {
+    "slug": "Whalaska",
+    "name": "Whalaska",
+    "dex": "151",
+    "elements": [
+      "Ice",
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 5,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 6,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 560,
+    "foodBars": 8
+  },
+  {
+    "slug": "Whalaska_Ignis",
+    "name": "Whalaska Ignis",
+    "dex": "151B",
+    "elements": [
+      "Ice",
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 5,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 6,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 560,
+    "foodBars": 8
+  },
+  {
+    "slug": "Verdash",
+    "name": "Verdash",
+    "dex": "152",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 4,
+      "GeneratingElectricity": 0,
+      "Handiwork": 5,
+      "Gathering": 5,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 450,
+    "foodBars": 6
+  },
+  {
+    "slug": "Splatterina",
+    "name": "Splatterina",
+    "dex": "153",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 6,
+      "Gathering": 0,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 5,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 530,
+    "foodBars": 7
+  },
+  {
+    "slug": "Gildane",
+    "name": "Gildane",
+    "dex": "154",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 5,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 550,
+    "foodBars": 8
+  },
+  {
+    "slug": "Dogen",
+    "name": "Dogen",
+    "dex": "155",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 4,
+      "Gathering": 3,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 2,
+      "Cooling": 0,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 380,
+    "foodBars": 5
+  },
+  {
+    "slug": "Bulldosu",
+    "name": "Bulldosu",
+    "dex": "156",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 4,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 420,
+    "foodBars": 6
+  },
+  {
+    "slug": "Celesdir",
+    "name": "Celesdir",
+    "dex": "157",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 4,
+      "Lumbering": 7,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 550,
+    "foodBars": 8
+  },
+  {
+    "slug": "Celesdir_Noct",
+    "name": "Celesdir Noct",
+    "dex": "157B",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 4,
+      "Lumbering": 8,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 550,
+    "foodBars": 8
+  },
+  {
+    "slug": "Astegon",
+    "name": "Astegon",
+    "dex": "158",
+    "elements": [
+      "Dragon",
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 7,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 470,
+    "foodBars": 7
+  },
+  {
+    "slug": "Knocklem",
+    "name": "Knocklem",
+    "dex": "159",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 4,
+      "Lumbering": 0,
+      "Mining": 7,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 7,
+      "Farming": 0
+    },
+    "food": 600,
+    "foodBars": 9
+  },
+  {
+    "slug": "Knocklem_Ignis",
+    "name": "Knocklem Ignis",
+    "dex": "159B",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 5,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 7,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 7,
+      "Farming": 0
+    },
+    "food": 600,
+    "foodBars": 9
+  },
+  {
+    "slug": "Silvegis",
+    "name": "Silvegis",
+    "dex": "160",
+    "elements": [
+      "Dragon"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 6,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 600,
+    "foodBars": 8
+  },
+  {
+    "slug": "Azurmane",
+    "name": "Azurmane",
+    "dex": "161",
+    "elements": [
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 5,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 550,
+    "foodBars": 8
+  },
+  {
+    "slug": "Valentail",
+    "name": "Valentail",
+    "dex": "162",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 230,
+    "foodBars": 4
+  },
+  {
+    "slug": "Snock",
+    "name": "Snock",
+    "dex": "163",
+    "elements": [
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 4,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 300,
+    "foodBars": 4
+  },
+  {
+    "slug": "Snock_Lux",
+    "name": "Snock Lux",
+    "dex": "163B",
+    "elements": [
+      "Electric",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 4,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 300,
+    "foodBars": 4
+  },
+  {
+    "slug": "Souffline",
+    "name": "Souffline",
+    "dex": "164",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 2,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 230,
+    "foodBars": 3
+  },
+  {
+    "slug": "Lapiron",
+    "name": "Lapiron",
+    "dex": "165",
+    "elements": [
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 4,
+      "Lumbering": 0,
+      "Mining": 2,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 300,
+    "foodBars": 4
+  },
+  {
+    "slug": "Hoodle",
+    "name": "Hoodle",
+    "dex": "166",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 1,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 230,
+    "foodBars": 3
+  },
+  {
+    "slug": "Slowatt",
+    "name": "Slowatt",
+    "dex": "167",
+    "elements": [
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 3,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 300,
+    "foodBars": 4
+  },
+  {
+    "slug": "Bakemi",
+    "name": "Bakemi",
+    "dex": "168",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 3,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 4,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 290,
+    "foodBars": 5
+  },
+  {
+    "slug": "Solmora",
+    "name": "Solmora",
+    "dex": "169",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 4,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 450,
+    "foodBars": 6
+  },
+  {
+    "slug": "Solmora_Lux",
+    "name": "Solmora Lux",
+    "dex": "169B",
+    "elements": [
+      "Water",
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 4,
+      "Planting": 0,
+      "GeneratingElectricity": 6,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 450,
+    "foodBars": 6
+  },
+  {
+    "slug": "Lapure",
+    "name": "Lapure",
+    "dex": "170",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 6,
+      "Gathering": 5,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 400,
+    "foodBars": 7
+  },
+  {
+    "slug": "Eidrolon",
+    "name": "Eidrolon",
+    "dex": "171",
+    "elements": [
+      "Dragon",
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 6,
+      "Farming": 0
+    },
+    "food": 620,
+    "foodBars": 9
+  },
+  {
+    "slug": "Eidrolon_Ignis",
+    "name": "Eidrolon Ignis",
+    "dex": "171B",
+    "elements": [
+      "Dragon",
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 6,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 6,
+      "Farming": 0
+    },
+    "food": 620,
+    "foodBars": 9
+  },
+  {
+    "slug": "Dynamoff",
+    "name": "Dynamoff",
+    "dex": "172",
+    "elements": [
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 6,
+      "Handiwork": 0,
+      "Gathering": 3,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 450,
+    "foodBars": 6
+  },
+  {
+    "slug": "Tropicaw",
+    "name": "Tropicaw",
+    "dex": "173",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 5,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 5,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 450,
+    "foodBars": 6
+  },
+  {
+    "slug": "Flaracle",
+    "name": "Flaracle",
+    "dex": "174",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 7,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 6,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 600,
+    "foodBars": 8
+  },
+  {
+    "slug": "Ophydia",
+    "name": "Ophydia",
+    "dex": "175",
+    "elements": [
+      "Grass",
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 5,
+      "Planting": 7,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 620,
+    "foodBars": 9
+  },
+  {
+    "slug": "Dupin",
+    "name": "Dupin",
+    "dex": "176",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 7,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 5,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 4,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 600,
+    "foodBars": 8
+  },
+  {
+    "slug": "Roujay",
+    "name": "Roujay",
+    "dex": "177",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 5,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 5,
+      "Farming": 0
+    },
+    "food": 560,
+    "foodBars": 8
+  },
+  {
+    "slug": "Venusa",
+    "name": "Venusa",
+    "dex": "178",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 6,
+      "Gathering": 6,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 5,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 340,
+    "foodBars": 6
+  },
+  {
+    "slug": "Mycora",
+    "name": "Mycora",
+    "dex": "179",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 6,
+      "GeneratingElectricity": 0,
+      "Handiwork": 4,
+      "Gathering": 4,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 6,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 530,
+    "foodBars": 7
+  },
+  {
+    "slug": "Loomen",
+    "name": "Loomen",
+    "dex": "180",
+    "elements": [
+      "Dark",
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 4,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 4,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 4,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 530,
+    "foodBars": 7
+  },
+  {
+    "slug": "Wistella",
+    "name": "Wistella",
+    "dex": "181",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 6,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 6,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 380,
+    "foodBars": 5
+  },
+  {
+    "slug": "Solenne",
+    "name": "Solenne",
+    "dex": "182",
+    "elements": [
+      "Dark",
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 8,
+      "Gathering": 4,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 680,
+    "foodBars": 9
+  },
+  {
+    "slug": "Renjishi",
+    "name": "Renjishi",
+    "dex": "183",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 8,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 6,
+      "Gathering": 5,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 5,
+      "Farming": 0
+    },
+    "food": 560,
+    "foodBars": 8
+  },
+  {
+    "slug": "Aegidron",
+    "name": "Aegidron",
+    "dex": "184",
+    "elements": [
+      "Dragon",
+      "Ground"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 8,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 600,
+    "foodBars": 9
+  },
+  {
+    "slug": "Grizzbolt",
+    "name": "Grizzbolt",
+    "dex": "185",
+    "elements": [
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 5,
+      "Handiwork": 4,
+      "Gathering": 0,
+      "Lumbering": 3,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 5,
+      "Farming": 0
+    },
+    "food": 410,
+    "foodBars": 6
+  },
+  {
+    "slug": "Lyleen",
+    "name": "Lyleen",
+    "dex": "186",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 7,
+      "GeneratingElectricity": 0,
+      "Handiwork": 5,
+      "Gathering": 6,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 5,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 540,
+    "foodBars": 8
+  },
+  {
+    "slug": "Lyleen_Noct",
+    "name": "Lyleen Noct",
+    "dex": "186B",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 5,
+      "Gathering": 6,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 7,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 540,
+    "foodBars": 8
+  },
+  {
+    "slug": "Orserk",
+    "name": "Orserk",
+    "dex": "187",
+    "elements": [
+      "Dragon",
+      "Electric"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 8,
+      "Handiwork": 3,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 4,
+      "Farming": 0
+    },
+    "food": 620,
+    "foodBars": 9
+  },
+  {
+    "slug": "Faleris",
+    "name": "Faleris",
+    "dex": "188",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 6,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 600,
+    "foodBars": 9
+  },
+  {
+    "slug": "Faleris_Aqua",
+    "name": "Faleris Aqua",
+    "dex": "188B",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 6,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 5,
+      "Farming": 0
+    },
+    "food": 600,
+    "foodBars": 9
+  },
+  {
+    "slug": "Shadowbeak",
+    "name": "Shadowbeak",
+    "dex": "189",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 530,
+    "foodBars": 8
+  },
+  {
+    "slug": "Selyne",
+    "name": "Selyne",
+    "dex": "190",
+    "elements": [
+      "Dark",
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 7,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 6,
+      "Cooling": 0,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 680,
+    "foodBars": 9
+  },
+  {
+    "slug": "Bastigor",
+    "name": "Bastigor",
+    "dex": "191",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 6,
+      "Mining": 5,
+      "Medicine": 0,
+      "Cooling": 8,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 730,
+    "foodBars": 9
+  },
+  {
+    "slug": "Shaolong",
+    "name": "Shaolong",
+    "dex": "192",
+    "elements": [
+      "Dragon",
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 8,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 5,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 620,
+    "foodBars": 9
+  },
+  {
+    "slug": "Silvance",
+    "name": "Silvance",
+    "dex": "193",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 6,
+      "GeneratingElectricity": 0,
+      "Handiwork": 6,
+      "Gathering": 4,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 8,
+      "Cooling": 0,
+      "Transporting": 2,
+      "Farming": 0
+    },
+    "food": 630,
+    "foodBars": 9
+  },
+  {
+    "slug": "Dandilord",
+    "name": "Dandilord",
+    "dex": "194",
+    "elements": [
+      "Grass",
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 8,
+      "GeneratingElectricity": 0,
+      "Handiwork": 6,
+      "Gathering": 5,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 6,
+      "Cooling": 0,
+      "Transporting": 3,
+      "Farming": 0
+    },
+    "food": 630,
+    "foodBars": 9
+  },
+  {
+    "slug": "Bellanoir",
+    "name": "Bellanoir",
+    "dex": "195",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 5,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 5,
+      "Cooling": 0,
+      "Transporting": 4,
+      "Farming": 0
+    },
+    "food": 530,
+    "foodBars": 7
+  },
+  {
+    "slug": "Bellanoir_Libero",
+    "name": "Bellanoir Libero",
+    "dex": "195B",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 6,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 7,
+      "Cooling": 0,
+      "Transporting": 4,
+      "Farming": 0
+    },
+    "food": 530,
+    "foodBars": 7
+  },
+  {
+    "slug": "Xenolord",
+    "name": "Xenolord",
+    "dex": "196",
+    "elements": [
+      "Dark",
+      "Dragon"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 2,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 570,
+    "foodBars": 8
+  },
+  {
+    "slug": "Hartalis",
+    "name": "Hartalis",
+    "dex": "197",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 7,
+      "Lumbering": 7,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 710,
+    "foodBars": 9
+  },
+  {
+    "slug": "Paladius",
+    "name": "Paladius",
+    "dex": "198",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 6,
+      "Mining": 6,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 600,
+    "foodBars": 9
+  },
+  {
+    "slug": "Necromus",
+    "name": "Necromus",
+    "dex": "199",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 6,
+      "Mining": 6,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 600,
+    "foodBars": 9
+  },
+  {
+    "slug": "Frostallion",
+    "name": "Frostallion",
+    "dex": "200",
+    "elements": [
+      "Ice"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 7,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 620,
+    "foodBars": 9
+  },
+  {
+    "slug": "Frostallion_Noct",
+    "name": "Frostallion Noct",
+    "dex": "200B",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 7,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 620,
+    "foodBars": 9
+  },
+  {
+    "slug": "Neptilius",
+    "name": "Neptilius",
+    "dex": "201",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 7,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 620,
+    "foodBars": 9
+  },
+  {
+    "slug": "Jetragon",
+    "name": "Jetragon",
+    "dex": "202",
+    "elements": [
+      "Dragon"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 8,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 600,
+    "foodBars": 9
+  },
+  {
+    "slug": "Panthalus",
+    "name": "Panthalus",
+    "dex": "203",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 600,
+    "foodBars": 9
+  },
+  {
+    "slug": "Astralym",
+    "name": "Astralym",
+    "dex": "204",
+    "elements": [],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 600,
+    "foodBars": 9
+  },
+  {
+    "slug": "Green_Slime",
+    "name": "Green Slime",
+    "dex": "",
+    "elements": [
+      "Grass"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 180,
+    "foodBars": 2
+  },
+  {
+    "slug": "Blue_Slime",
+    "name": "Blue Slime",
+    "dex": "",
+    "elements": [
+      "Water"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 210,
+    "foodBars": 2
+  },
+  {
+    "slug": "Red_Slime",
+    "name": "Red Slime",
+    "dex": "",
+    "elements": [
+      "Fire"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 240,
+    "foodBars": 3
+  },
+  {
+    "slug": "Purple_Slime",
+    "name": "Purple Slime",
+    "dex": "",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 270,
+    "foodBars": 3
+  },
+  {
+    "slug": "Illuminant_Slime",
+    "name": "Illuminant Slime",
+    "dex": "",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 300,
+    "foodBars": 3
+  },
+  {
+    "slug": "Rainbow_Slime",
+    "name": "Rainbow Slime",
+    "dex": "",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 330,
+    "foodBars": 3
+  },
+  {
+    "slug": "Enchanted_Sword",
+    "name": "Enchanted Sword",
+    "dex": "",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 1,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 180,
+    "foodBars": 2
+  },
+  {
+    "slug": "Cave_Bat",
+    "name": "Cave Bat",
+    "dex": "",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 220,
+    "foodBars": 2
+  },
+  {
+    "slug": "Illuminant_Bat",
+    "name": "Illuminant Bat",
+    "dex": "",
+    "elements": [
+      "Neutral"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 1,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 0,
+      "Farming": 0
+    },
+    "food": 220,
+    "foodBars": 2
+  },
+  {
+    "slug": "Eye_of_Cthulhu",
+    "name": "Eye of Cthulhu",
+    "dex": "",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 4,
+      "Farming": 0
+    },
+    "food": 240,
+    "foodBars": 2
+  },
+  {
+    "slug": "Demon_Eye",
+    "name": "Demon Eye",
+    "dex": "",
+    "elements": [
+      "Dark"
+    ],
+    "work": {
+      "Kindling": 0,
+      "Watering": 0,
+      "Planting": 0,
+      "GeneratingElectricity": 0,
+      "Handiwork": 0,
+      "Gathering": 0,
+      "Lumbering": 0,
+      "Mining": 0,
+      "Medicine": 0,
+      "Cooling": 0,
+      "Transporting": 1,
+      "Farming": 0
+    },
+    "food": 220,
+    "foodBars": 2
+  }
+]
