@@ -1,3 +1,4 @@
+import type { PartnerSkill, PartnerSkillEffect } from '../src/domain/types';
 /**
  * One-off scraper for paldb.cc.
  *
@@ -11,6 +12,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import process from 'node:process';
+
 import { fileURLToPath } from 'node:url';
 
 import { load } from 'cheerio';
@@ -64,6 +66,7 @@ interface Pal {
   work: Record<string, number>;
   food: number;
   foodBars: number;
+  partnerSkill?: PartnerSkill;
 }
 
 function delay(ms: number): Promise<void> {
@@ -116,7 +119,7 @@ function elementFromAlt(alt: string): string {
   return ELEMENT_BY_CODE[alt.replace('TIconelements', '')] ?? '';
 }
 
-type PalBase = Omit<Pal, 'food' | 'foodBars'>;
+type PalBase = Omit<Pal, 'food' | 'foodBars' | 'partnerSkill'>;
 
 function parseList(html: string): PalBase[] {
   const $ = load(html);
@@ -194,6 +197,63 @@ function parseFood(html: string): { food: number; foodBars: number } {
   return { food, foodBars };
 }
 
+/**
+ * Parse the pal's Partner Skill card: the name, its collapsed description, and the
+ * machine-readable effect keys with their per-level values (levels 1..5 = 0★..4★).
+ * Effects are captured verbatim (base + party); the app's domain layer decides
+ * which keys are base-relevant.
+ */
+function parsePartnerSkill(html: string): PartnerSkill | undefined {
+  const $ = load(html);
+  const $title = $('h5.card-title')
+    .filter((_, el) => $(el).text().includes('Partner Skill'))
+    .first();
+  if ($title.length === 0)
+    return undefined;
+
+  const name = $title.text().replace(/.*Partner Skill\s*:?\s*/s, '').trim();
+  const $body = $title.closest('.card-body');
+  const description = $body.find('.d-flex .flex-grow-1').first().text().replace(/\s+/g, ' ').trim();
+
+  const $table = $body
+    .find('table.table')
+    .filter((_, t) => $(t).find('th').first().text().trim().toLowerCase() === 'level')
+    .first();
+
+  const byKey = new Map<string, number[]>();
+  let maxLevel = 0;
+  $table.find('tr').each((_, tr) => {
+    const $cells = $(tr).children('td');
+    if ($cells.length < 2)
+      return;
+    const level = Number.parseInt($($cells[0]).text().trim(), 10);
+    if (!Number.isFinite(level))
+      return;
+    maxLevel = Math.max(maxLevel, level);
+    $($cells[1]).children('div').each((__, div) => {
+      const raw = $(div).text().replace(/\s+/g, ' ').trim();
+      const match = raw.match(/^(\S+)\s+(-?\d+(?:\.\d+)?)$/);
+      if (!match)
+        return;
+      const list = byKey.get(match[1]) ?? [];
+      list[level - 1] = Number(match[2]);
+      byKey.set(match[1], list);
+    });
+  });
+
+  const effects: PartnerSkillEffect[] = [...byKey].map(([key, values]) => {
+    const filled: number[] = [];
+    let last = 0;
+    for (let i = 0; i < maxLevel; i += 1) {
+      last = values[i] ?? last;
+      filled.push(last);
+    }
+    return { key, values: filled };
+  });
+
+  return { name, description, effects };
+}
+
 async function main(): Promise<void> {
   const listHtml = await fetchCached(LIST_URL, join(CACHE_DIR, 'pals.html'));
   const base = parseList(listHtml);
@@ -202,11 +262,12 @@ async function main(): Promise<void> {
   const pals = await mapPool(base, CONCURRENCY, async (pal, index) => {
     const html = await fetchCached(`${BASE}${pal.slug}`, join(CACHE_DIR, 'pal', `${pal.slug}.html`));
     const { food, foodBars } = parseFood(html);
+    const partnerSkill = parsePartnerSkill(html);
     if (food === 0)
       console.warn(`  ! no Food stat parsed for ${pal.slug}`);
     if ((index + 1) % 25 === 0)
       console.log(`  fetched ${index + 1}/${base.length}`);
-    return { ...pal, food, foodBars } satisfies Pal;
+    return { ...pal, food, foodBars, partnerSkill } satisfies Pal;
   });
 
   mkdirSync(dirname(OUT), { recursive: true });

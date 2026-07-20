@@ -449,3 +449,157 @@ thead th {
 .calc-result .muted {
   margin: 0.25rem 0 0;
 }
+
+/* Base Planner */
+.job-mins {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.job-min {
+  display: inline-flex;
+  gap: 0.4rem;
+  align-items: center;
+  padding: 0.3rem 0.6rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.job-min-label {
+  color: var(--muted);
+}
+
+.stepper {
+  display: inline-flex;
+  gap: 0.3rem;
+  align-items: center;
+}
+
+.stepper button {
+  width: 1.4rem;
+  height: 1.4rem;
+  color: var(--text);
+  cursor: pointer;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+}
+
+.stepper button:hover {
+  border-color: var(--accent);
+}
+
+.roster-panel {
+  margin-top: 1rem;
+  padding: 1rem 1.25rem;
+}
+
+.roster-pickers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.slots {
+  margin-left: auto;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.slots.over {
+  color: #f87171;
+  font-weight: 600;
+}
+
+.roster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.roster-item {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.35rem 0.6rem;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.roster-food {
+  color: var(--muted);
+}
+
+.remove {
+  padding: 0 0.2rem;
+  color: var(--muted);
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.remove:hover {
+  color: #f87171;
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.summary .calc-result {
+  flex: 1 1 220px;
+}
+
+.big.ok {
+  color: var(--reach);
+}
+
+.badge {
+  margin-left: 0.4rem;
+  padding: 0.05rem 0.35rem;
+  color: var(--reach);
+  background: var(--reach-bg);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+td.bad {
+  color: #f87171;
+  font-weight: 600;
+}
+
+.warnings {
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem 0.75rem 2rem;
+  color: #fca5a5;
+  background: #2a1414;
+  border: 1px solid #522;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.utilities h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+}
+
+.utilities ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.88rem;
+}

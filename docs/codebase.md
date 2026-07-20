@@ -2,7 +2,7 @@
 
 - `src/`
   - `main.tsx` — React entry; mounts `<App/>` into `#root`; imports `index.css`.
-  - `App.tsx` — hash-routed shell + top nav (`#/` Best Worker, `#/cakes` Cake Calculator).
+  - `App.tsx` — hash-routed shell + top nav (`#/` Best Worker, `#/multi` Multi-Job, `#/overall` Overall, `#/planner` Base Planner, `#/cakes` Cake Calculator).
   - `index.css` — global dark theme.
   - `components/`
     - `WorkerCalculator.tsx` — the best-worker page (job selector, toggles, both tables, detail modal).
@@ -12,13 +12,16 @@
     - `WorkerTable.tsx` — ranked pals for the selected job (base / 4★ / reach / To-10 / food).
     - `PalDetail.tsx` — modal: a pal's suitabilities across ranks 0★–4★ + condensation path.
     - `CakeCalculator.tsx` — breeding "cakes needed to rank up" page.
+    - `BasePlanner.tsx` — manual base planner: pick jobs + min counts, place pals into slots, see food / per-job coverage / active partner-skill buffs.
     - `WorkIcon.tsx` — the paldb work-suitability icon for a work (from `src/assets/works/`).
     - `WorkSelect.tsx` — custom icon dropdown for picking a job.
   - `domain/` — pure, unit-tested logic (no React):
     - `works.ts` — the 12 works, key order, tie-break priority, display labels.
-    - `types.ts` — the `Pal` interface.
+    - `types.ts` — the `Pal` interface (incl. its optional `partnerSkill`).
     - `condensation.ts` — Pal Condensation rules → per-rank suitabilities (`suitabilitiesByRank`, `maxSuitability`, `condensationPath`).
     - `bestWorker.ts` — `rankWorkers` / `bestWorker` (reach-10 filter, lowest-Food + fewest-stars sort, min-stars/fuse-cost); `rankMultiWorkers` (pals reaching 10 in all selected jobs); `rankOverall` (total capped suitability).
+    - `partnerSkills.ts` — curated map from paldb effect keys to typed base effects (`SKILL_EFFECTS`), plus `baseEffects` / `workBuff` helpers.
+    - `basePlanner.ts` — manual base-planner math: `effectiveSuitability` (4★ + precise buff), `planBase` (food, per-job coverage, distinct-pal assignment matching, non-stacking duplicate + hunger folding).
     - `breeding.ts` — `estimateCakes` (cakes needed to breed enough pals to condense).
     - `*.test.ts` — Vitest specs.
   - `data/`
