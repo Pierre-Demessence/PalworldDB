@@ -62,7 +62,7 @@ export function WorkerTable({ pals, work, buff, onlyReachers, onSelectPal }: Pro
             </td>
             <td className="num">{ranking.baseLevel}</td>
             <td className="num">{ranking.condensedLevel}</td>
-            <td className="num">
+            <td className="num reach-cell">
               {ranking.reachableLevel}
               {ranking.reachesTen ? ' ✓' : ''}
             </td>

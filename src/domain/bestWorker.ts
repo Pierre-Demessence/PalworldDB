@@ -74,3 +74,91 @@ export function bestWorker(pals: Pal[], work: WorkName, buff: boolean): WorkerRa
   const reachers = rankWorkers(pals, work, buff).filter(ranking => ranking.reachesTen);
   return reachers[0] ?? null;
 }
+
+export interface MultiJobCell {
+  work: WorkName;
+  base: number;
+  condensed: number;
+  reachable: number;
+  reachesTen: boolean;
+}
+
+export interface MultiRanking {
+  pal: Pal;
+  cells: MultiJobCell[];
+  /** How many of the selected jobs reach Lv 10. */
+  reachedCount: number;
+  reachesAll: boolean;
+  /** Max stars needed across jobs when the pal reaches all; null otherwise. */
+  minStars: number | null;
+  fuseCost: number | null;
+}
+
+/**
+ * Rank pals compatible with the selected jobs (base >= 1 in every job).
+ * Does NOT filter by reaching 10 — every compatible pal is returned with its
+ * per-job reachable level; `reachesAll` marks those that hit Lv 10 everywhere.
+ * Sorted: reaches-all first, then most jobs reached, then lowest Food, then stars.
+ */
+export function rankMultiWorkers(pals: Pal[], works: WorkName[], buff: boolean): MultiRanking[] {
+  if (works.length === 0)
+    return [];
+  const bonus = buff ? 1 : 0;
+  const result: MultiRanking[] = [];
+
+  for (const pal of pals) {
+    if (!works.every(work => pal.work[work] >= 1))
+      continue;
+
+    const ranks = suitabilitiesByRank(pal.work);
+    const last = ranks[ranks.length - 1];
+    const cells: MultiJobCell[] = [];
+    let reachedCount = 0;
+    let maxStars = 0;
+    let reachesAll = true;
+
+    for (const work of works) {
+      const condensed = last[work];
+      const reachable = condensed + bonus;
+      const reachesTen = reachable >= 10;
+
+      if (reachesTen) {
+        reachedCount += 1;
+        let stars = ranks.length - 1;
+        for (let star = 0; star < ranks.length; star += 1) {
+          if (ranks[star][work] + bonus >= 10) {
+            stars = star;
+            break;
+          }
+        }
+        maxStars = Math.max(maxStars, stars);
+      }
+      else {
+        reachesAll = false;
+      }
+
+      cells.push({ work, base: pal.work[work], condensed, reachable, reachesTen });
+    }
+
+    result.push({
+      pal,
+      cells,
+      reachedCount,
+      reachesAll,
+      minStars: reachesAll ? maxStars : null,
+      fuseCost: reachesAll ? FUSE_COST[maxStars] : null,
+    });
+  }
+
+  return result.sort((a, b) => {
+    if (a.reachesAll !== b.reachesAll)
+      return a.reachesAll ? -1 : 1;
+    if (a.reachedCount !== b.reachedCount)
+      return b.reachedCount - a.reachedCount;
+    if (a.pal.food !== b.pal.food)
+      return a.pal.food - b.pal.food;
+    if (a.minStars !== null && b.minStars !== null && a.minStars !== b.minStars)
+      return a.minStars - b.minStars;
+    return a.pal.name.localeCompare(b.pal.name);
+  });
+}

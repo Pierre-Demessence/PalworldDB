@@ -182,7 +182,7 @@ thead th {
   background: var(--reach-bg);
 }
 
-.worker-table tr.reaches td:nth-child(5) {
+.worker-table tr.reaches .reach-cell {
   color: var(--reach);
   font-weight: 600;
 }
@@ -401,6 +401,34 @@ thead th {
 }
 
 .preset.active {
+  color: #fff;
+  background: #22303f;
+  border-color: var(--accent);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.5rem 0 0.75rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.6rem;
+  color: var(--text);
+  cursor: pointer;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+
+.chip:hover {
+  border-color: var(--accent);
+}
+
+.chip.active {
   color: #fff;
   background: #22303f;
   border-color: var(--accent);

@@ -6,6 +6,7 @@
   - `index.css` — global dark theme.
   - `components/`
     - `WorkerCalculator.tsx` — the best-worker page (job selector, toggles, both tables, detail modal).
+    - `MultiJobCalculator.tsx` — the multi-job page: pals reaching Lv 10 in all selected jobs.
     - `OverviewTable.tsx` — best worker per job (click a row to select that job).
     - `WorkerTable.tsx` — ranked pals for the selected job (base / 4★ / reach / To-10 / food).
     - `PalDetail.tsx` — modal: a pal's suitabilities across ranks 0★–4★ + condensation path.
@@ -16,7 +17,7 @@
     - `works.ts` — the 12 works, key order, tie-break priority, display labels.
     - `types.ts` — the `Pal` interface.
     - `condensation.ts` — Pal Condensation rules → per-rank suitabilities (`suitabilitiesByRank`, `maxSuitability`, `condensationPath`).
-    - `bestWorker.ts` — `rankWorkers` / `bestWorker` (reach-10 filter, lowest-Food + fewest-stars sort, min-stars/fuse-cost).
+    - `bestWorker.ts` — `rankWorkers` / `bestWorker` (reach-10 filter, lowest-Food + fewest-stars sort, min-stars/fuse-cost); `rankMultiWorkers` (pals reaching 10 in all selected jobs).
     - `breeding.ts` — `estimateCakes` (cakes needed to breed enough pals to condense).
     - `*.test.ts` — Vitest specs.
   - `data/`

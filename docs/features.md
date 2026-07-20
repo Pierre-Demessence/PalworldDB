@@ -8,4 +8,5 @@ Product-level feature list.
 - **Minimum stars + fuse cost** — fewest condensation stars (and pals to fuse, 4/8/12/24) to reach Lv 10; also a ranking tie-breaker. — criticality: core — owner: Pierre
 - **Per-pal detail view** — modal with a pal's suitabilities across ranks 0★–4★ and its condensation path. — criticality: nice-to-have — owner: Pierre
 - **Cake calculator** — estimate cakes needed to breed enough pals to condense one (own page). — criticality: nice-to-have — owner: Pierre
+- **Multi-Job best pal** — pick several jobs; find pals that reach Lv 10 in all of them at once (own page). — criticality: nice-to-have — owner: Pierre
 - **Pal dataset** — ~299 pals scraped from paldb.cc (base work suitabilities, elements, Food stat, food-meter bars). — criticality: core — owner: Pierre

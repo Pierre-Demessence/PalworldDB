@@ -3,7 +3,7 @@ import type { Pal } from './types';
 import type { WorkMap } from './works';
 
 import { describe, expect, it } from 'vitest';
-import { bestWorker, rankWorkers } from './bestWorker';
+import { bestWorker, rankMultiWorkers, rankWorkers } from './bestWorker';
 import { WORK_NAMES } from './works';
 
 function work(partial: Partial<WorkMap>): WorkMap {
@@ -102,5 +102,43 @@ describe('minStars & fuseCost', () => {
   it('breaks equal-Food reacher ties by fewest stars to reach 10', () => {
     const tie = [pal('TwoStar', 300, { Mining: 8 }), pal('OneStar', 300, { Mining: 9 })];
     expect(rankWorkers(tie, 'Mining', false).map(r => r.pal.name)).toEqual(['OneStar', 'TwoStar']);
+  });
+});
+
+describe('rankMultiWorkers', () => {
+  const set = [
+    pal('Both', 200, { Mining: 9, Handiwork: 9 }),
+    pal('MiningOnly', 100, { Mining: 9 }),
+  ];
+
+  it('keeps only pals compatible with every selected job', () => {
+    const ranked = rankMultiWorkers(set, ['Mining', 'Handiwork'], true);
+    expect(ranked.map(r => r.pal.name)).toEqual(['Both']); // MiningOnly lacks Handiwork
+    expect(ranked[0].reachesAll).toBe(true);
+    expect(ranked[0].minStars).toBe(0);
+  });
+
+  it('includes compatible pals that cannot reach 10 (not filtered out)', () => {
+    const weak = [pal('WeakDual', 100, { Mining: 3, Handiwork: 3 })];
+    const [row] = rankMultiWorkers(weak, ['Mining', 'Handiwork'], false);
+    expect(row.reachesAll).toBe(false);
+    expect(row.minStars).toBeNull();
+    expect(row.cells).toHaveLength(2);
+  });
+
+  it('ranks by lowest Food among reachers', () => {
+    const ranked = rankMultiWorkers(set, ['Mining'], true);
+    expect(ranked.map(r => r.pal.name)).toEqual(['MiningOnly', 'Both']);
+  });
+
+  it('returns nothing when no jobs are selected', () => {
+    expect(rankMultiWorkers(set, [], true)).toEqual([]);
+  });
+
+  it('minStars is the hardest job when the pal reaches all', () => {
+    const one = [pal('Mixed', 300, { Mining: 9, Handiwork: 8 })];
+    const [row] = rankMultiWorkers(one, ['Mining', 'Handiwork'], false);
+    expect(row.reachesAll).toBe(true);
+    expect(row.minStars).toBe(3);
   });
 });

@@ -18,8 +18,11 @@ design into `docs/plans/`.
 - [x] **Minimum stars to reach 10** — instead of always assuming full 4★, compute the
   fewest stars needed, and therefore the fuse-pal cost (4 / 8 / 12 / 24). Also used as a
   tie-breaker after Food in the worker ranking.
-- [ ] **Multi-job selection** — pick several jobs and find the best low-food pal per
-  job, or pals that hit Lv10 across multiple chosen jobs at once.
+- [x] **Multi-job selection** — pick several jobs and find pals that hit Lv 10 across
+  all of them at once (own page), ranked by lowest Food then fewest stars.
+- [ ] **Best overall pal** — rank all pals by the sum of their work suitabilities
+  (each capped at 10), using the same tie-breaks as the worker ranking (lowest Food,
+  then fewest stars). A "jack of all trades" ranking.
 - [ ] **Search / filter** — by name or element, plus "reaches 10 in any job"; and
   **sortable columns** (click a header to sort by base / reach / food).
 - [ ] **Both buff states at once** — no-buff vs +buff "Reach" columns side by side.
