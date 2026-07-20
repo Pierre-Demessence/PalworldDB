@@ -6,4 +6,5 @@
 - [scraping.md](scraping.md) — how the paldb.cc scraper works.
 - [rankup_rules.md](rankup_rules.md) — Pal Condensation work-suitability rules.
 - [agent/README.md](agent/README.md) — agent operational notes.
+- [backlog.md](backlog.md) — future upgrade ideas / TODO list.
 - [plans/](plans/) — feature plans (`done/` holds completed ones).
