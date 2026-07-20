@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from 'react';
 import { WORK_LABELS, WORK_NAMES } from '@/domain/works';
 
 import { WorkIcon } from './WorkIcon';
+import styles from './WorkSelect.module.css';
 
 interface Props {
   value: WorkName;
@@ -36,25 +37,25 @@ export function WorkSelect({ value, onChange }: Props): ReactElement {
   }, [open]);
 
   return (
-    <div className="work-select" ref={ref}>
+    <div className={styles.workSelect} ref={ref}>
       <button
         type="button"
-        className="work-select-btn"
+        className={styles.workSelectBtn}
         aria-haspopup="listbox"
         aria-expanded={open}
         onClick={() => setOpen(isOpen => !isOpen)}
       >
         <WorkIcon work={value} />
         {WORK_LABELS[value]}
-        <span className="caret">▾</span>
+        <span className={styles.caret}>▾</span>
       </button>
       {open && (
-        <ul className="work-select-list" role="listbox">
+        <ul className={styles.workSelectList} role="listbox">
           {WORK_NAMES.map(work => (
             <li key={work} role="option" aria-selected={work === value}>
               <button
                 type="button"
-                className={work === value ? 'active' : undefined}
+                className={work === value ? styles.active : undefined}
                 onClick={() => {
                   onChange(work);
                   setOpen(false);

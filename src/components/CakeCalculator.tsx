@@ -5,6 +5,8 @@ import { useMemo, useState } from 'react';
 
 import { estimateCakes, GRINTALE_DOUBLE_CHANCE, RANKUP_PALS } from '@/domain/breeding';
 
+import styles from './CakeCalculator.module.css';
+
 const STAR_PRESETS = [1, 2, 3, 4];
 
 export function CakeCalculator(): ReactElement {
@@ -20,13 +22,13 @@ export function CakeCalculator(): ReactElement {
   const approximate = estimate.doubleChance > 0;
 
   return (
-    <section className="panel calculator">
+    <section className={`panel ${styles.calculator}`}>
       <h2>Rank-up cake calculator</h2>
       <p className="subtitle">
         Estimate how many cakes you need to breed enough same-species pals to condense a pal.
       </p>
 
-      <div className="calc-controls">
+      <div className={styles.calcControls}>
         <label className="control">
           <span>Pals needed</span>
           <input
@@ -37,12 +39,12 @@ export function CakeCalculator(): ReactElement {
           />
         </label>
 
-        <div className="presets">
+        <div className={styles.presets}>
           {STAR_PRESETS.map(star => (
             <button
               key={star}
               type="button"
-              className={palsNeeded === RANKUP_PALS[star] ? 'preset active' : 'preset'}
+              className={palsNeeded === RANKUP_PALS[star] ? `${styles.preset} ${styles.active}` : styles.preset}
               onClick={() => setPalsNeeded(RANKUP_PALS[star])}
             >
               {`${star}★ · ${RANKUP_PALS[star]}`}

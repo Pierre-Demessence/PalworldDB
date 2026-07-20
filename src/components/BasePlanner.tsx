@@ -14,6 +14,8 @@ import { maxSuitability } from '@/domain/condensation';
 import { baseEffects, workBuff } from '@/domain/partnerSkills';
 import { WORK_LABELS, WORK_NAMES } from '@/domain/works';
 
+import styles from './BasePlanner.module.css';
+
 const CATEGORY_LABELS: Record<string, string> = {
   'hunger': 'Hunger',
   'sanity': 'Sanity',
@@ -161,10 +163,10 @@ export function BasePlanner(): ReactElement {
     const tag = skillTag(pal);
     const title = atCapacity ? 'Base is full' : (tag ? `${pal.name} — ${tag}` : `Add ${pal.name}`);
     return (
-      <div key={pal.slug} className="pal-row" style={{ gridTemplateColumns: gridCols }}>
+      <div key={pal.slug} className={styles.palRow} style={{ gridTemplateColumns: gridCols }}>
         <button
           type="button"
-          className="pal-grab"
+          className={styles.palGrab}
           draggable={!atCapacity}
           onDragStart={event => event.dataTransfer.setData('text/plain', pal.slug)}
           onClick={() => addPal(pal)}
@@ -172,19 +174,19 @@ export function BasePlanner(): ReactElement {
           title={title}
           aria-label={tag ? `${pal.name}, ${tag}` : pal.name}
         >
-          <span className="pal-portrait">
+          <span className={styles.palPortrait}>
             <PalIcon pal={pal} size={36} alt="" />
-            {buffJob && <span className="pal-badge"><WorkIcon work={buffJob} /></span>}
+            {buffJob && <span className={styles.palBadge}><WorkIcon work={buffJob} /></span>}
           </span>
         </button>
-        <span className="tag-cell" />
+        <span className={styles.tagCell} />
         {selectedJobs.map((work) => {
           const value = levelOf(pal, work);
           return (
-            <span key={work} className={value >= 10 ? 'lvl hit' : 'lvl'}>{value > 0 ? value : '·'}</span>
+            <span key={work} className={value >= 10 ? `${styles.lvl} ${styles.hit}` : styles.lvl}>{value > 0 ? value : '·'}</span>
           );
         })}
-        <span className="food">{pal.food}</span>
+        <span className={styles.food}>{pal.food}</span>
       </div>
     );
   };
@@ -207,25 +209,25 @@ export function BasePlanner(): ReactElement {
         </p>
       </header>
 
-      <div className="planner-layout">
-        <section className="panel pal-list">
-          <div className="pal-head" style={{ gridTemplateColumns: gridCols }}>
+      <div className={styles.plannerLayout}>
+        <section className={`panel ${styles.palList}`}>
+          <div className={styles.palHead} style={{ gridTemplateColumns: gridCols }}>
             <span aria-hidden="true" />
             <span aria-hidden="true" />
             {selectedJobs.map(work => (
-              <button key={work} type="button" className="sort-btn" onClick={() => clickSort(work)} aria-label={`Sort by ${WORK_LABELS[work]}`} title={`Sort by ${WORK_LABELS[work]}`}>
+              <button key={work} type="button" className={styles.sortBtn} onClick={() => clickSort(work)} aria-label={`Sort by ${WORK_LABELS[work]}`} title={`Sort by ${WORK_LABELS[work]}`}>
                 <WorkIcon work={work} />
                 {sortArrow(work)}
               </button>
             ))}
-            <button type="button" className="sort-btn" onClick={() => clickSort('food')} title="Sort by Food">
+            <button type="button" className={styles.sortBtn} onClick={() => clickSort('food')} title="Sort by Food">
               Food
               {sortArrow('food')}
             </button>
           </div>
           {groups.map(group => (
             <div className="pal-group" key={group.id}>
-              <button type="button" className="group-head" onClick={() => setCollapsed(prev => ({ ...prev, [group.id]: !prev[group.id] }))}>
+              <button type="button" className={styles.groupHead} onClick={() => setCollapsed(prev => ({ ...prev, [group.id]: !prev[group.id] }))}>
                 {collapsed[group.id] ? '▸' : '▾'}
                 {' '}
                 {group.title}
@@ -239,21 +241,21 @@ export function BasePlanner(): ReactElement {
               {!collapsed[group.id] && (
                 group.id === 'workers' && selectedJobs.length === 0
                   ? <p className="empty">Set a job amount to list workers.</p>
-                  : <div className="pal-rows">{rowsByGroup[group.id]}</div>
+                  : <div className={styles.palRows}>{rowsByGroup[group.id]}</div>
               )}
             </div>
           ))}
         </section>
 
         <aside className="planner-side">
-          <div className="work-needed">
+          <div className={styles.workNeeded}>
             {WORK_NAMES.map((work) => {
               const amount = jobMins[work] ?? 0;
               return (
-                <div key={work} className={amount > 0 ? 'wn-cell active' : 'wn-cell'}>
+                <div key={work} className={amount > 0 ? `${styles.wnCell} ${styles.active}` : styles.wnCell}>
                   <WorkIcon work={work} />
-                  <span className="wn-label">{WORK_LABELS[work]}</span>
-                  <div className="stepper">
+                  <span className={styles.wnLabel}>{WORK_LABELS[work]}</span>
+                  <div className={styles.stepper}>
                     <button type="button" onClick={() => setAmount(work, amount - 1)} aria-label={`Fewer ${WORK_LABELS[work]}`}>−</button>
                     <span className="num">{amount}</span>
                     <button type="button" onClick={() => setAmount(work, amount + 1)} aria-label={`More ${WORK_LABELS[work]}`}>+</button>
@@ -263,11 +265,11 @@ export function BasePlanner(): ReactElement {
             })}
           </div>
 
-          <div className="slots-head">
+          <div className={styles.slotsHead}>
             <span>Slots</span>
-            <div className="stepper">
+            <div className={styles.stepper}>
               <button type="button" onClick={() => setMaxPals(prev => Math.max(1, prev - 1))} aria-label="Fewer slots">−</button>
-              <span className={result.overCapacity ? 'num over' : 'num'}>
+              <span className={result.overCapacity ? `num ${styles.over}` : 'num'}>
                 {result.slotsUsed}
                 {' / '}
                 {maxPals}
@@ -276,23 +278,23 @@ export function BasePlanner(): ReactElement {
             </div>
           </div>
 
-          <div className="slots" onDragOver={event => event.preventDefault()} onDrop={onSlotDrop}>
+          <div className={styles.slots} onDragOver={event => event.preventDefault()} onDrop={onSlotDrop}>
             {Array.from({ length: slotCount }, (_, index) => {
               const pal = placed[index];
               if (!pal)
-                return <div key={`empty-${index}`} className="slot slot-empty"><span aria-hidden="true">+</span></div>;
+                return <div key={`empty-${index}`} className={`${styles.slot} ${styles.slotEmpty}`}><span aria-hidden="true">+</span></div>;
               return (
-                <div key={`${pal.slug}-${index}`} className={index >= maxPals ? 'slot filled over' : 'slot filled'}>
-                  <button type="button" className="slot-pal" onClick={() => setDetail(pal)} title={pal.name}>
+                <div key={`${pal.slug}-${index}`} className={index >= maxPals ? `${styles.slot} ${styles.slotOver}` : styles.slot}>
+                  <button type="button" className={styles.slotPal} onClick={() => setDetail(pal)} title={pal.name}>
                     <PalIcon pal={pal} size={64} />
                   </button>
-                  <button type="button" className="slot-remove" onClick={() => removeAt(index)} aria-label={`Remove ${pal.name}`}>✕</button>
+                  <button type="button" className={styles.slotRemove} onClick={() => removeAt(index)} aria-label={`Remove ${pal.name}`}>✕</button>
                 </div>
               );
             })}
           </div>
 
-          <div className="summary">
+          <div className={styles.summary}>
             <div className="calc-result">
               <div className="muted">Food (raw → adjusted)</div>
               <div className="big">
@@ -312,7 +314,7 @@ export function BasePlanner(): ReactElement {
             </div>
             <div className="calc-result">
               <div className="muted">Coverage</div>
-              <div className={result.feasible && selectedJobs.length > 0 ? 'big ok' : 'big'}>
+              <div className={result.feasible && selectedJobs.length > 0 ? `big ${styles.ok}` : 'big'}>
                 {selectedJobs.length === 0
                   ? 'No jobs'
                   : result.feasible ? 'All covered' : `${result.unmetJobs.length} short`}
@@ -323,7 +325,7 @@ export function BasePlanner(): ReactElement {
       </div>
 
       {selectedJobs.length > 0 && (
-        <section className="panel results">
+        <section className={`panel ${styles.results}`}>
           <table className="worker-table">
             <caption>Per-job coverage at Lv 10 (4★ + active buffs)</caption>
             <thead>
@@ -343,7 +345,7 @@ export function BasePlanner(): ReactElement {
                   <td>
                     <WorkIcon work={job.work} />
                     {WORK_LABELS[job.work]}
-                    {job.buffed && <span className="badge">+1</span>}
+                    {job.buffed && <span className={styles.badge}>+1</span>}
                   </td>
                   <td className="num">{job.min}</td>
                   <td className="num">{job.reachers}</td>
@@ -362,7 +364,7 @@ export function BasePlanner(): ReactElement {
           </table>
 
           {(result.overCapacity || result.unmetJobs.length > 0 || result.duplicates.length > 0) && (
-            <ul className="warnings">
+            <ul className={styles.warnings}>
               {result.overCapacity && (
                 <li>
                   Roster has
@@ -397,7 +399,7 @@ export function BasePlanner(): ReactElement {
           )}
 
           {result.utilities.length > 0 && (
-            <div className="utilities">
+            <div className={styles.utilities}>
               <h3>Active utility buffs</h3>
               <ul>
                 {result.utilities.map((util, index) => (

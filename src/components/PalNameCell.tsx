@@ -2,6 +2,7 @@ import type { ReactElement } from 'react';
 import type { Pal } from '@/domain/types';
 
 import { PalIcon } from './PalIcon';
+import styles from './PalNameCell.module.css';
 
 interface Props {
   pal: Pal;
@@ -13,7 +14,7 @@ interface Props {
 /** A pal's icon + name (opens its detail) + optional paldb link, for table cells. */
 export function PalNameCell({ pal, onSelect, ext = true }: Props): ReactElement {
   return (
-    <span className="pal-name">
+    <span className={styles.palName}>
       <PalIcon pal={pal} size={24} alt="" />
       <button
         type="button"

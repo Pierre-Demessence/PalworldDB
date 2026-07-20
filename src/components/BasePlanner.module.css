@@ -1,0 +1,326 @@
+.stepper {
+  display: inline-flex;
+  gap: 0.3rem;
+  align-items: center;
+}
+
+.stepper button {
+  width: 1.4rem;
+  height: 1.4rem;
+  color: var(--text);
+  cursor: pointer;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+}
+
+.stepper button:hover {
+  border-color: var(--accent);
+}
+
+.plannerLayout {
+  display: grid;
+  grid-template-columns: 1fr 500px;
+  gap: 1rem;
+  align-items: start;
+  margin-top: 1rem;
+}
+
+@media (max-width: 860px) {
+  .plannerLayout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Left pal list (CSS-grid rows so content-visibility can skip off-screen layout) */
+.palList {
+  max-height: 78vh;
+  padding: 0.5rem;
+  overflow-y: auto;
+}
+
+.palHead {
+  position: sticky;
+  top: -0.5rem;
+  z-index: 2;
+  display: grid;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.35rem 0.5rem;
+  background: var(--panel-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.palHead > button {
+  justify-self: end;
+}
+
+.sortBtn {
+  display: inline-flex;
+  gap: 0.15rem;
+  align-items: center;
+  color: var(--muted);
+  cursor: pointer;
+  background: none;
+  border: none;
+  font: inherit;
+}
+
+.sortBtn:hover {
+  color: var(--text);
+}
+
+.groupHead {
+  width: 100%;
+  margin-top: 0.35rem;
+  padding: 0.4rem 0.5rem;
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  background: var(--panel-2);
+  border: none;
+  border-radius: 6px;
+}
+
+.groupHead:hover {
+  color: var(--accent);
+}
+
+.palRows {
+  display: flex;
+  flex-direction: column;
+}
+
+.palRow {
+  display: grid;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.15rem 0.5rem;
+  border-bottom: 1px solid var(--border);
+  content-visibility: auto;
+  contain-intrinsic-size: 0 42px;
+}
+
+.palRow:hover {
+  background: var(--panel-2);
+}
+
+.palGrab {
+  justify-self: start;
+  padding: 0;
+  cursor: grab;
+  background: none;
+  border: none;
+}
+
+.palGrab:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.tagCell {
+  overflow: hidden;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.lvl,
+.food {
+  justify-self: end;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.lvl.hit {
+  color: var(--reach);
+  font-weight: 600;
+}
+
+.palPortrait {
+  position: relative;
+  display: inline-flex;
+}
+
+.palBadge {
+  position: absolute;
+  right: -3px;
+  bottom: -3px;
+  display: inline-flex;
+  padding: 1px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+}
+
+.palBadge :global(.work-icon) {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+}
+
+/* Right column: work-needed table */
+.workNeeded {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem;
+  padding: 0.75rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.wnCell {
+  display: flex;
+  gap: 0.35rem;
+  align-items: center;
+  padding: 0.3rem 0.4rem;
+  border: 1px solid transparent;
+  border-radius: 8px;
+}
+
+.wnCell.active {
+  background: #22303f;
+  border-color: var(--accent);
+}
+
+.wnLabel {
+  flex: 1 1 auto;
+  overflow: hidden;
+  font-size: 0.76rem;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.slotsHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 1rem 0 0.5rem;
+  font-weight: 600;
+}
+
+.over {
+  color: #f87171;
+}
+
+/* Slot grid */
+.slots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 64px);
+  gap: 0.5rem;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.slot {
+  position: relative;
+  width: 64px;
+  height: 64px;
+}
+
+.slotEmpty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 1.5rem;
+  border: 1px dashed var(--border);
+  border-radius: 50%;
+}
+
+.slotOver :global(.pal-icon) {
+  border-color: #f87171;
+}
+
+.slotPal {
+  padding: 0;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.slotRemove {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 18px;
+  height: 18px;
+  color: #fff;
+  font-size: 0.7rem;
+  line-height: 1;
+  cursor: pointer;
+  background: #b91c1c;
+  border: none;
+  border-radius: 50%;
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.summary :global(.calc-result) {
+  flex: 1 1 130px;
+}
+
+.ok {
+  color: var(--reach);
+}
+
+/* Results */
+.results {
+  margin-top: 1rem;
+}
+
+.results .warnings,
+.results .utilities {
+  margin: 1rem 1rem 0;
+}
+
+.badge {
+  margin-left: 0.4rem;
+  padding: 0.05rem 0.35rem;
+  color: var(--reach);
+  background: var(--reach-bg);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.bad {
+  color: #f87171;
+  font-weight: 600;
+}
+
+.warnings {
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem 0.75rem 2rem;
+  color: #fca5a5;
+  background: #2a1414;
+  border: 1px solid #522;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.utilities {
+  padding-bottom: 1rem;
+}
+
+.utilities h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+}
+
+.utilities ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: 0.88rem;
+}

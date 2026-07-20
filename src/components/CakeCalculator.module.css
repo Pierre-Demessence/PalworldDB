@@ -1,0 +1,51 @@
+.calculator {
+  margin-top: 1rem;
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+.calculator h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.25rem;
+}
+
+.calcControls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  margin: 0.75rem 0;
+}
+
+.calcControls input[type='number'] {
+  width: 5rem;
+  padding: 0.35rem 0.5rem;
+  color: var(--text);
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.preset {
+  padding: 0.35rem 0.6rem;
+  color: var(--text);
+  cursor: pointer;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.preset:hover {
+  border-color: var(--accent);
+}
+
+.preset.active {
+  color: #fff;
+  background: #22303f;
+  border-color: var(--accent);
+}

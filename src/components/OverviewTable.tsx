@@ -7,6 +7,7 @@ import { useMemo } from 'react';
 import { bestWorker } from '@/domain/bestWorker';
 import { WORK_LABELS, WORK_NAMES } from '@/domain/works';
 
+import styles from './OverviewTable.module.css';
 import { PalNameCell } from './PalNameCell';
 import { WorkIcon } from './WorkIcon';
 
@@ -25,7 +26,7 @@ export function OverviewTable({ pals, buff, selectedWork, onSelect, onSelectPal 
   );
 
   return (
-    <table className="overview-table">
+    <table className={styles.overviewTable}>
       <caption>Best worker per job (lowest Food that reaches level 10)</caption>
       <thead>
         <tr>
@@ -39,7 +40,7 @@ export function OverviewTable({ pals, buff, selectedWork, onSelect, onSelectPal 
         {bestByWork.map(({ work, best }) => (
           <tr
             key={work}
-            className={work === selectedWork ? 'selected' : undefined}
+            className={work === selectedWork ? styles.selected : undefined}
             onClick={() => onSelect(work)}
           >
             <th scope="row">

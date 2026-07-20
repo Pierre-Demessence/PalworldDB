@@ -6,6 +6,7 @@ import { useEffect, useMemo } from 'react';
 import { condensationPath, suitabilitiesByRank } from '@/domain/condensation';
 import { WORK_LABELS, WORK_NAMES } from '@/domain/works';
 
+import styles from './PalDetail.module.css';
 import { PalIcon } from './PalIcon';
 import { WorkIcon } from './WorkIcon';
 
@@ -31,26 +32,26 @@ export function PalDetail({ pal, onClose }: Props): ReactElement {
   }, [onClose]);
 
   return (
-    <div className="modal-overlay" onClick={onClose}>
+    <div className={styles.modalOverlay} onClick={onClose}>
       <div
-        className="modal"
+        className={styles.modal}
         role="dialog"
         aria-modal="true"
         aria-label={`${pal.name} details`}
         onClick={event => event.stopPropagation()}
       >
-        <header className="modal-header">
-          <div className="modal-title">
+        <header className={styles.modalHeader}>
+          <div className={styles.modalTitle}>
             <PalIcon pal={pal} size={48} alt="" />
             <h2>
               {pal.name}
               {pal.dex ? <span className="muted">{` #${pal.dex}`}</span> : null}
             </h2>
           </div>
-          <button type="button" className="close" aria-label="Close" onClick={onClose}>×</button>
+          <button type="button" className={styles.close} aria-label="Close" onClick={onClose}>×</button>
         </header>
 
-        <p className="modal-meta">
+        <p className={styles.modalMeta}>
           {pal.elements.join(' / ') || 'No element'}
           {' · Food '}
           {pal.food}
@@ -63,7 +64,7 @@ export function PalDetail({ pal, onClose }: Props): ReactElement {
         {ownedWorks.length === 0
           ? <p className="empty">This pal has no work suitabilities.</p>
           : (
-              <table className="rank-table">
+              <table className={styles.rankTable}>
                 <caption>Work suitability by condensation rank</caption>
                 <thead>
                   <tr>
@@ -81,7 +82,7 @@ export function PalDetail({ pal, onClose }: Props): ReactElement {
                         {WORK_LABELS[work]}
                       </th>
                       {ranks.map((rank, star) => (
-                        <td key={STAR_LABELS[star]} className={rank[work] >= 10 ? 'num hit' : 'num'}>
+                        <td key={STAR_LABELS[star]} className={rank[work] >= 10 ? `num ${styles.hit}` : 'num'}>
                           {rank[work]}
                         </td>
                       ))}
@@ -92,7 +93,7 @@ export function PalDetail({ pal, onClose }: Props): ReactElement {
             )}
 
         {path.length > 0 && (
-          <div className="path">
+          <div className={styles.path}>
             <h3>Condensation path</h3>
             <ul>
               {path.map(gain => (
@@ -101,7 +102,7 @@ export function PalDetail({ pal, onClose }: Props): ReactElement {
                   {' '}
                   {gain.star === 4 ? '+1 to all: ' : ''}
                   {gain.works.map((work, index) => (
-                    <span key={work} className="path-work">
+                    <span key={work} className={styles.pathWork}>
                       {index > 0 ? ', ' : ''}
                       <WorkIcon work={work} />
                       {WORK_LABELS[work]}

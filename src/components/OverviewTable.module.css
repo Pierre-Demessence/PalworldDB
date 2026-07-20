@@ -1,0 +1,11 @@
+.overviewTable tbody tr {
+  cursor: pointer;
+}
+
+.overviewTable tbody tr:hover {
+  background: var(--panel-2);
+}
+
+.overviewTable tr.selected {
+  background: #22303f;
+}

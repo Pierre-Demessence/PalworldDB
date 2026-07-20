@@ -39,3 +39,7 @@
 - 2-space indent, single quotes, semicolons (enforced by ESLint).
 - No enums / constructor param-properties (`erasableSyntaxOnly`); type-only imports use `import type`.
 - Keep `src/domain/` pure and React-free so it stays easy to unit-test.
+- **Styling:** component-specific styles live in a co-located `Component.module.css`
+  (CSS Modules, imported as `styles`); `src/index.css` holds only the global
+  foundation — theme variables (`:root`), reset, base element styles, and shared
+  UI-kit classes (`.panel`, `.worker-table`, `.num`, `.calc-result`, `.pal-icon`, …).
