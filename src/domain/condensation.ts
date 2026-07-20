@@ -77,3 +77,21 @@ export function maxSuitability(base: WorkMap): WorkMap {
   const ranks = suitabilitiesByRank(base);
   return ranks[ranks.length - 1];
 }
+
+export interface StarGain {
+  /** Star level 1..4. */
+  star: number;
+  /** Works that gained +1 at this star (1 for stars 1-3, all owned for star 4). */
+  works: WorkName[];
+}
+
+/** Which work(s) each condensation star adds a point to. */
+export function condensationPath(base: WorkMap): StarGain[] {
+  const ranks = suitabilitiesByRank(base);
+  const path: StarGain[] = [];
+  for (let star = 1; star < ranks.length; star += 1) {
+    const works = WORK_NAMES.filter(work => ranks[star][work] > ranks[star - 1][work]);
+    path.push({ star, works });
+  }
+  return path;
+}

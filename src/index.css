@@ -174,3 +174,89 @@ thead th {
   color: var(--muted);
   font-size: 0.82em;
 }
+
+.ext {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.ext:hover {
+  color: var(--accent);
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgb(0 0 0 / 60%);
+}
+
+.modal {
+  width: 100%;
+  max-width: 560px;
+  max-height: 90vh;
+  overflow: auto;
+  padding: 1.25rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.close {
+  padding: 0 0.4rem;
+  color: var(--muted);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.close:hover {
+  color: var(--text);
+}
+
+.modal-meta {
+  margin: 0.25rem 0 1rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.rank-table td.hit,
+.worker-table td.hit {
+  color: var(--reach);
+  font-weight: 600;
+}
+
+.path {
+  margin-top: 1rem;
+}
+
+.path h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.path ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.path li {
+  margin: 0.15rem 0;
+}

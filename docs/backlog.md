@@ -11,9 +11,9 @@ design into `docs/plans/`.
 
 ## Calculator features
 
-- [ ] **Per-pal detail view** — click a pal to see all 12 works across ranks 0★–4★,
+- [x] **Per-pal detail view** — click a pal to see all 12 works across ranks 0★–4★,
   plus food, food bars, and a paldb link. (Natural home for the 5-rank table.)
-- [ ] **Condensation path** — show which star adds each point (e.g. "★1 Farming,
+- [x] **Condensation path** — show which star adds each point (e.g. "★1 Farming,
   ★2 Handiwork, ★3 Lumbering, ★4 all"), so it's clear *why* a pal reaches 10.
 - [x] **Minimum stars to reach 10** — instead of always assuming full 4★, compute the
   fewest stars needed, and therefore the fuse-pal cost (4 / 8 / 12 / 24). Also used as a

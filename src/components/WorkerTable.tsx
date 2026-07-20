@@ -12,9 +12,10 @@ interface Props {
   work: WorkName;
   buff: boolean;
   onlyReachers: boolean;
+  onSelectPal: (pal: Pal) => void;
 }
 
-export function WorkerTable({ pals, work, buff, onlyReachers }: Props): ReactElement {
+export function WorkerTable({ pals, work, buff, onlyReachers, onSelectPal }: Props): ReactElement {
   const rankings = useMemo(() => rankWorkers(pals, work, buff), [pals, work, buff]);
   const rows = onlyReachers ? rankings.filter(r => r.reachesTen) : rankings;
 
@@ -42,8 +43,18 @@ export function WorkerTable({ pals, work, buff, onlyReachers }: Props): ReactEle
           <tr key={ranking.pal.slug} className={ranking.reachesTen ? 'reaches' : 'short'}>
             <td className="num">{index + 1}</td>
             <td>
-              <a href={`https://paldb.cc/en/${ranking.pal.slug}`} target="_blank" rel="noreferrer">
+              <button type="button" className="link-button" onClick={() => onSelectPal(ranking.pal)}>
                 {ranking.pal.name}
+              </button>
+              {' '}
+              <a
+                className="ext"
+                href={`https://paldb.cc/en/${ranking.pal.slug}`}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`${ranking.pal.name} on paldb`}
+              >
+                ↗
               </a>
             </td>
             <td className="num">{ranking.baseLevel}</td>

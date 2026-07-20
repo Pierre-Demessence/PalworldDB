@@ -12,9 +12,10 @@ interface Props {
   buff: boolean;
   selectedWork: WorkName;
   onSelect: (work: WorkName) => void;
+  onSelectPal: (pal: Pal) => void;
 }
 
-export function OverviewTable({ pals, buff, selectedWork, onSelect }: Props): ReactElement {
+export function OverviewTable({ pals, buff, selectedWork, onSelect, onSelectPal }: Props): ReactElement {
   const bestByWork = useMemo(
     () => WORK_NAMES.map(work => ({ work, best: bestWorker(pals, work, buff) })),
     [pals, buff],
@@ -41,7 +42,22 @@ export function OverviewTable({ pals, buff, selectedWork, onSelect }: Props): Re
             <th scope="row">
               <button type="button" className="link-button">{WORK_LABELS[work]}</button>
             </th>
-            <td>{best ? best.pal.name : '—'}</td>
+            <td>
+              {best
+                ? (
+                    <button
+                      type="button"
+                      className="link-button"
+                      onClick={(event) => {
+                        event.stopPropagation();
+                        onSelectPal(best.pal);
+                      }}
+                    >
+                      {best.pal.name}
+                    </button>
+                  )
+                : '—'}
+            </td>
             <td className="num">{best ? best.reachableLevel : '—'}</td>
             <td className="num">{best ? best.pal.food : '—'}</td>
           </tr>

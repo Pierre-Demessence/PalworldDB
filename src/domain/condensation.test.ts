@@ -1,7 +1,7 @@
 import type { WorkMap } from './works';
 
 import { describe, expect, it } from 'vitest';
-import { maxSuitability, suitabilitiesByRank } from './condensation';
+import { condensationPath, maxSuitability, suitabilitiesByRank } from './condensation';
 import { WORK_NAMES } from './works';
 
 function work(partial: Partial<WorkMap>): WorkMap {
@@ -49,5 +49,24 @@ describe('maxSuitability (4-star condensation)', () => {
   it('single-skill pal funnels all points into that skill (+4 total)', () => {
     const base = work({ Mining: 5 });
     expect(maxSuitability(base)).toEqual(work({ Mining: 9 }));
+  });
+});
+
+describe('condensationPath', () => {
+  it('reports which work each star adds a point to (Lamball)', () => {
+    const base = work({ Handiwork: 1, Transporting: 1, Farming: 1 });
+    expect(condensationPath(base)).toEqual([
+      { star: 1, works: ['Farming'] },
+      { star: 2, works: ['Handiwork'] },
+      { star: 3, works: ['Transporting'] },
+      { star: 4, works: ['Handiwork', 'Transporting', 'Farming'] },
+    ]);
+  });
+
+  it('star 3 goes to the lowest base skill (Elizabee)', () => {
+    const base = work({ Planting: 4, Handiwork: 4, Gathering: 4, Lumbering: 3, Medicine: 4 });
+    const path = condensationPath(base);
+    expect(path[2]).toEqual({ star: 3, works: ['Lumbering'] });
+    expect(path[3].works).toHaveLength(5); // star 4 bumps every owned skill
   });
 });

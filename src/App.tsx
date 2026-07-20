@@ -1,9 +1,11 @@
 import type { ReactElement } from 'react';
+import type { Pal } from '@/domain/types';
 import type { WorkName } from '@/domain/works';
 
 import { useState } from 'react';
 
 import { OverviewTable } from '@/components/OverviewTable';
+import { PalDetail } from '@/components/PalDetail';
 import { WorkerTable } from '@/components/WorkerTable';
 import { pals } from '@/data/pals';
 import { WORK_LABELS, WORK_NAMES } from '@/domain/works';
@@ -12,6 +14,7 @@ export function App(): ReactElement {
   const [selectedWork, setSelectedWork] = useState<WorkName>('Mining');
   const [buff, setBuff] = useState(true);
   const [onlyReachers, setOnlyReachers] = useState(false);
+  const [selectedPal, setSelectedPal] = useState<Pal | null>(null);
 
   return (
     <main className="app">
@@ -70,6 +73,7 @@ export function App(): ReactElement {
             buff={buff}
             selectedWork={selectedWork}
             onSelect={setSelectedWork}
+            onSelectPal={setSelectedPal}
           />
         </section>
 
@@ -79,9 +83,14 @@ export function App(): ReactElement {
             work={selectedWork}
             buff={buff}
             onlyReachers={onlyReachers}
+            onSelectPal={setSelectedPal}
           />
         </section>
       </div>
+
+      {selectedPal && (
+        <PalDetail pal={selectedPal} onClose={() => setSelectedPal(null)} />
+      )}
     </main>
   );
 }
