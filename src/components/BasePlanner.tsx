@@ -3,7 +3,7 @@ import type { PlannerConfig } from '@/domain/basePlanner';
 import type { Pal } from '@/domain/types';
 import type { WorkName } from '@/domain/works';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 
 import { PalDetail } from '@/components/PalDetail';
 import { PalIcon } from '@/components/PalIcon';
@@ -58,6 +58,12 @@ export function BasePlanner(): ReactElement {
   const [sort, setSort] = useState<{ key: SortKey; dir: 'asc' | 'desc' } | null>(null);
   const [collapsed, setCollapsed] = useState<Record<string, boolean>>({ buffs: true, utility: true, workers: false });
 
+  // Kept current so addPal's capacity guard is correct without forcing row rebuilds on maxPals change.
+  const maxPalsRef = useRef(maxPals);
+  useEffect(() => {
+    maxPalsRef.current = maxPals;
+  }, [maxPals]);
+
   const selectedJobs = useMemo(() => WORK_NAMES.filter(work => jobMins[work] !== undefined), [jobMins]);
 
   const config = useMemo<PlannerConfig>(
@@ -84,6 +90,8 @@ export function BasePlanner(): ReactElement {
   }, [selectedJobs]);
 
   const buffedSet = new Set(result.buffedJobs);
+  /** Stable dep: which jobs currently have an active +1 aura (changes only on placement). */
+  const buffedKey = result.buffedJobs.join('|');
   /** 4★ level including the base's active +1 (from placed buff pals), capped at 10. */
   const levelOf = (pal: Pal, work: WorkName): number => {
     const base = displayLevel(pal, work);
@@ -124,7 +132,7 @@ export function BasePlanner(): ReactElement {
   };
 
   const addPal = (pal: Pal): void => {
-    setPlaced(prev => (prev.length < maxPals ? [...prev, pal] : prev));
+    setPlaced(prev => (prev.length < maxPalsRef.current ? [...prev, pal] : prev));
   };
 
   const removeAt = (index: number): void => {
@@ -140,7 +148,7 @@ export function BasePlanner(): ReactElement {
 
   const slotCount = Math.max(maxPals, placed.length);
   const atCapacity = placed.length >= maxPals;
-  const colSpan = 2 + selectedJobs.length + 1;
+  const gridCols = `44px minmax(80px, 1fr) repeat(${selectedJobs.length}, 40px) 64px`;
 
   const groups: { id: string; title: string; pals: Pal[]; tag: boolean }[] = [
     { id: 'buffs', title: '+1 Job buffs', pals: buffPals, tag: true },
@@ -149,31 +157,37 @@ export function BasePlanner(): ReactElement {
   ];
 
   const renderPalRow = (pal: Pal, tag: boolean): ReactElement => (
-    <tr key={pal.slug}>
-      <td className="pal-cell">
-        <button
-          type="button"
-          className="pal-grab"
-          draggable={!atCapacity}
-          onDragStart={event => event.dataTransfer.setData('text/plain', pal.slug)}
-          onClick={() => addPal(pal)}
-          disabled={atCapacity}
-          title={atCapacity ? 'Base is full' : `Add ${pal.name}`}
-          aria-label={pal.name}
-        >
-          <PalIcon pal={pal} size={36} alt="" />
-        </button>
-      </td>
-      <td className="tag-cell muted">{tag ? skillTag(pal) : ''}</td>
+    <div key={pal.slug} className="pal-row" style={{ gridTemplateColumns: gridCols }}>
+      <button
+        type="button"
+        className="pal-grab"
+        draggable={!atCapacity}
+        onDragStart={event => event.dataTransfer.setData('text/plain', pal.slug)}
+        onClick={() => addPal(pal)}
+        disabled={atCapacity}
+        title={atCapacity ? 'Base is full' : `Add ${pal.name}`}
+        aria-label={pal.name}
+      >
+        <PalIcon pal={pal} size={36} alt="" />
+      </button>
+      <span className="tag-cell muted">{tag ? skillTag(pal) : ''}</span>
       {selectedJobs.map((work) => {
         const value = levelOf(pal, work);
         return (
-          <td key={work} className={value >= 10 ? 'num hit' : 'num'}>{value > 0 ? value : '·'}</td>
+          <span key={work} className={value >= 10 ? 'lvl hit' : 'lvl'}>{value > 0 ? value : '·'}</span>
         );
       })}
-      <td className="num">{pal.food}</td>
-    </tr>
+      <span className="food">{pal.food}</span>
+    </div>
   );
+
+  // Row elements are memoized so collapsing/expanding one group does not force React
+  // to re-reconcile the other groups' rows (the Workers group can hold ~77 rows).
+  const rowsByGroup = useMemo<Record<string, ReactElement[]>>(() => ({
+    buffs: sortGroup(buffPals, 'buffs').map(pal => renderPalRow(pal, true)),
+    utility: sortGroup(utilityPalsAll, 'utility').map(pal => renderPalRow(pal, true)),
+    workers: sortGroup(workerPals, 'workers').map(pal => renderPalRow(pal, false)),
+  }), [buffPals, workerPals, sort, buffedKey, atCapacity, selectedJobs]);
 
   return (
     <>
@@ -187,56 +201,40 @@ export function BasePlanner(): ReactElement {
 
       <div className="planner-layout">
         <section className="panel pal-list">
-          <table className="pal-table">
-            <thead>
-              <tr>
-                <th aria-label="Pal" />
-                <th aria-label="Partner skill" />
-                {selectedJobs.map(work => (
-                  <th key={work} className="num sortable">
-                    <button type="button" onClick={() => clickSort(work)} aria-label={`Sort by ${WORK_LABELS[work]}`} title={`Sort by ${WORK_LABELS[work]}`}>
-                      <WorkIcon work={work} />
-                      {sortArrow(work)}
-                    </button>
-                  </th>
-                ))}
-                <th className="num sortable">
-                  <button type="button" onClick={() => clickSort('food')} title="Sort by Food">
-                    Food
-                    {sortArrow('food')}
-                  </button>
-                </th>
-              </tr>
-            </thead>
-            {groups.map(group => (
-              <tbody key={group.id}>
-                <tr className="group-head">
-                  <th colSpan={colSpan}>
-                    <button type="button" onClick={() => setCollapsed(prev => ({ ...prev, [group.id]: !prev[group.id] }))}>
-                      {collapsed[group.id] ? '▸' : '▾'}
-                      {' '}
-                      {group.title}
-                      {' '}
-                      <span className="muted">
-                        (
-                        {group.pals.length}
-                        )
-                      </span>
-                    </button>
-                  </th>
-                </tr>
-                {!collapsed[group.id] && (
-                  group.id === 'workers' && selectedJobs.length === 0
-                    ? (
-                        <tr>
-                          <td colSpan={colSpan} className="empty">Set a job amount to list workers.</td>
-                        </tr>
-                      )
-                    : sortGroup(group.pals, group.id).map(pal => renderPalRow(pal, group.tag))
-                )}
-              </tbody>
+          <div className="pal-head" style={{ gridTemplateColumns: gridCols }}>
+            <span aria-hidden="true" />
+            <span aria-hidden="true" />
+            {selectedJobs.map(work => (
+              <button key={work} type="button" className="sort-btn" onClick={() => clickSort(work)} aria-label={`Sort by ${WORK_LABELS[work]}`} title={`Sort by ${WORK_LABELS[work]}`}>
+                <WorkIcon work={work} />
+                {sortArrow(work)}
+              </button>
             ))}
-          </table>
+            <button type="button" className="sort-btn" onClick={() => clickSort('food')} title="Sort by Food">
+              Food
+              {sortArrow('food')}
+            </button>
+          </div>
+          {groups.map(group => (
+            <div className="pal-group" key={group.id}>
+              <button type="button" className="group-head" onClick={() => setCollapsed(prev => ({ ...prev, [group.id]: !prev[group.id] }))}>
+                {collapsed[group.id] ? '▸' : '▾'}
+                {' '}
+                {group.title}
+                {' '}
+                <span className="muted">
+                  (
+                  {group.pals.length}
+                  )
+                </span>
+              </button>
+              {!collapsed[group.id] && (
+                group.id === 'workers' && selectedJobs.length === 0
+                  ? <p className="empty">Set a job amount to list workers.</p>
+                  : <div className="pal-rows">{rowsByGroup[group.id]}</div>
+              )}
+            </div>
+          ))}
         </section>
 
         <aside className="planner-side">

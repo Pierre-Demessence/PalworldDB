@@ -215,6 +215,12 @@ shows naive counts plus this feasibility flag; auto planner optimizes over it.
   first and collapsible (collapsed by default), Workers expanded.
 - [x] Left table reflects placed +1 buff pals (levels rise live) and colors job
   levels green at ≥10; planner page widened (`app-wide` 1400px). E2E-verified.
+- [x] Perf: memoize per-group pal rows so collapse/expand and the slot/job-amount
+  steppers don't rebuild the ~226 worker rows (row deps narrowed to columns,
+  levels, sort, capacity; add-capacity via a ref). Converted the pal list from a
+  `<table>` to CSS-grid rows with `content-visibility: auto` so the browser skips
+  off-screen row layout — adding a 6th job column with 231 rows now blocks the
+  main thread for <50ms (was ~293ms). Verified via in-page long-task observer.
 
 ### Phase 3 — auto planner
 

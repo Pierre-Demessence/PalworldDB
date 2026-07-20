@@ -335,7 +335,6 @@ thead th {
 }
 
 .rank-table td.hit,
-.pal-table td.hit,
 .worker-table td.hit {
   color: var(--reach);
   font-weight: 600;
@@ -490,29 +489,30 @@ thead th {
   }
 }
 
-/* Left pal list */
+/* Left pal list (CSS-grid rows so content-visibility can skip off-screen layout) */
 .pal-list {
   max-height: 78vh;
-  padding: 0;
+  padding: 0.5rem;
   overflow-y: auto;
 }
 
-.pal-table {
-  width: 100%;
-}
-
-.pal-table th,
-.pal-table td {
-  padding: 0.3rem 0.5rem;
-}
-
-.pal-table thead th {
+.pal-head {
   position: sticky;
-  top: 0;
+  top: -0.5rem;
   z-index: 2;
+  display: grid;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.35rem 0.5rem;
+  background: var(--panel-2);
+  border-bottom: 1px solid var(--border);
 }
 
-.pal-table th.sortable button {
+.pal-head > button {
+  justify-self: end;
+}
+
+.sort-btn {
   display: inline-flex;
   gap: 0.15rem;
   align-items: center;
@@ -523,35 +523,49 @@ thead th {
   font: inherit;
 }
 
-.pal-table th.sortable button:hover {
+.sort-btn:hover {
   color: var(--text);
 }
 
-.group-head th {
-  background: var(--panel-2);
-}
-
-.group-head button {
+.group-head {
   width: 100%;
+  margin-top: 0.35rem;
   padding: 0.4rem 0.5rem;
   color: var(--text);
   font: inherit;
   font-weight: 600;
   text-align: left;
   cursor: pointer;
-  background: none;
+  background: var(--panel-2);
   border: none;
+  border-radius: 6px;
 }
 
-.group-head button:hover {
+.group-head:hover {
   color: var(--accent);
 }
 
-.pal-cell {
-  width: 48px;
+.pal-rows {
+  display: flex;
+  flex-direction: column;
+}
+
+.pal-row {
+  display: grid;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.15rem 0.5rem;
+  border-bottom: 1px solid var(--border);
+  content-visibility: auto;
+  contain-intrinsic-size: 0 42px;
+}
+
+.pal-row:hover {
+  background: var(--panel-2);
 }
 
 .pal-grab {
+  justify-self: start;
   padding: 0;
   cursor: grab;
   background: none;
@@ -564,8 +578,23 @@ thead th {
 }
 
 .tag-cell {
+  overflow: hidden;
   font-size: 0.8rem;
   white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.pal-row .lvl,
+.pal-row .food {
+  justify-self: end;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.pal-row .lvl.hit {
+  color: var(--reach);
+  font-weight: 600;
 }
 
 /* Pal icons */
