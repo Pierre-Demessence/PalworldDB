@@ -22,6 +22,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SheepBall_icon_normal.webp",
     "partnerSkill": {
       "name": "Fluffy Shield",
       "description": "When activated, equips to the player and becomes a shield. Sometimes drops Wool when assigned to Ranch.",
@@ -51,6 +52,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_PinkCat_icon_normal.webp",
     "partnerSkill": {
       "name": "Cat Helper",
       "description": "While in party, Cattiva helps carry supplies, increasing the player's max carrying capacity by (100~200). (Does not stack)",
@@ -91,6 +93,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ChickenPal_icon_normal.webp",
     "partnerSkill": {
       "name": "Egg Layer",
       "description": "Sometimes lays an Egg when assigned to Ranch.",
@@ -120,6 +123,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Carbunclo_icon_normal.webp",
     "partnerSkill": {
       "name": "Lifmunk Recoil",
       "description": "When activated, leaps onto the player's head and uses a submachine gun to follows up player attacks. Technology11",
@@ -160,6 +164,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BluePlatypus_icon_normal.webp",
     "partnerSkill": {
       "name": "Surfing Slam",
       "description": "When activated, Fuack body surfs towards an enemy and slams into them.",
@@ -201,6 +206,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BluePlatypus_Fire_icon_normal.webp",
     "partnerSkill": {
       "name": "Fire Tackle",
       "description": "When activated, Fuack Ignis fire surfs towards an enemy and slams into them.",
@@ -241,6 +247,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_CuteFox_icon_normal.webp",
     "partnerSkill": {
       "name": "Dig Here!",
       "description": "Sometimes digs up items from the ground when assigned to Ranch.",
@@ -270,6 +277,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FlyingManta_icon_normal.webp",
     "partnerSkill": {
       "name": "Zephyr Glider",
       "description": "While in party, modifies the performance of the equipped glider. Prevents fall damage and extends the duration of high-speed gliding.",
@@ -311,6 +319,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FlyingManta_Thunder_icon_normal.webp",
     "partnerSkill": {
       "name": "Jolt Glider",
       "description": "While in party, modifies the performance of the equipped glider. Prevents fall damage and extends the duration of high-speed gliding.",
@@ -351,6 +360,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WoolFox_icon_normal.webp",
     "partnerSkill": {
       "name": "Fluffy Wool",
       "description": "While in party, increases Attack of Neutral Pals by (15~30)%. (Does not stack) Sometimes drops Wool when assigned to Ranch.",
@@ -391,6 +401,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_KendoFrog_icon_normal.webp",
     "partnerSkill": {
       "name": "Leap Stance",
       "description": "When activated, Croajiro Noct channels its loyalty and puffs up its abdomen to store energy. Climbing on top will propel the player high into the air. While airborne before landing, the player's Attack is increased by (50~86)%.",
@@ -432,6 +443,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_KendoFrog_Dark_icon_normal.webp",
     "partnerSkill": {
       "name": "Shadow Stance",
       "description": "When activated, Croajiro Noct channels its loyalty and puffs up its abdomen to store energy. Climbing on top will propel the player high into the air. While in party, improves player's and Pals' Dark damage to enemy weak points by (25~40)%. (Does not stack)",
@@ -483,6 +495,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_LeafMomonga_icon_normal.webp",
     "partnerSkill": {
       "name": "Herbil Pulse",
       "description": "While in party, Herbil uses its healing powers to restore (30~60)% of the player's Max Health when incapacitated.",
@@ -533,6 +546,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Ganesha_icon_normal.webp",
     "partnerSkill": {
       "name": "Soothing Shower",
       "description": "While in party, restores (20~40)% of the player's Health when Health falls below 30%. (Does not stack) (120-second cooldown after activation)",
@@ -574,6 +588,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_PlantSlime_icon_normal.webp",
     "partnerSkill": {
       "name": "Logging Assistance",
       "description": "While in party, improves logging efficiency by (30~50)% and reduces weight of all types of wood by (40~60)%. (Does not stack)",
@@ -624,6 +639,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SamuraiDog_icon_normal.webp",
     "partnerSkill": {
       "name": "Best Boy",
       "description": "While in party, increases the player's melee weapon damage by (10~35)%. (Does not stack)",
@@ -665,6 +681,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_CloverFairy_icon_normal.webp",
     "partnerSkill": {
       "name": "Happy Clover",
       "description": "While at a base, increases the Gathering Work Suitability Level for all other Base Pals by +1. (Does not stack)",
@@ -705,6 +722,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Hedgehog_icon_normal.webp",
     "partnerSkill": {
       "name": "Jolt Bomb",
       "description": "When activated, equips Jolthog to the player to be thrown at an enemy, causing an Electric explosion upon impact.",
@@ -745,6 +763,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Hedgehog_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Cold Bomb",
       "description": "When activated, equips Jolthog Cryst to the player to be thrown at an enemy, causing an Ice explosion upon impact.",
@@ -785,6 +804,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_NegativeKoala_icon_normal.webp",
     "partnerSkill": {
       "name": "Caffeine Inoculation",
       "description": "When activated, Depresso chugs an entire energy drink, increasing its Movement Speed and Work Speed by (100~900)%. Sometimes drops Venom Gland when assigned to Ranch.",
@@ -815,6 +835,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Penguin_icon_normal.webp",
     "partnerSkill": {
       "name": "Pengullet Launcher",
       "description": "When activated, the player equips a Rocket Launcher to fire Pengullet as ammunition. Pengullet explodes on impact and is incapacitated. Technology17",
@@ -856,6 +877,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Penguin_Electric_icon_normal.webp",
     "partnerSkill": {
       "name": "Pengullet Lux Launcher",
       "description": "When activated, the player equips Pengullet Lux to fire Rocket Launcher as ammunition. Pengullet Lux explodes on impact and is incapacitated. Technology18",
@@ -897,6 +919,7 @@
     },
     "food": 270,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_CaptainPenguin_icon_normal.webp",
     "partnerSkill": {
       "name": "Brave Sailor",
       "description": "While in party, Fire Pals drop (40~80)% more items when defeated. (Does not stack)",
@@ -927,6 +950,7 @@
     },
     "food": 270,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_CaptainPenguin_Black_icon_normal.webp",
     "partnerSkill": {
       "name": "Unyielding Storm Commander",
       "description": "While in party, improves player's and Pals' Water damage to enemy weak points by (25~40)%. (Does not stack)",
@@ -967,6 +991,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WizardOwl_icon_normal.webp",
     "partnerSkill": {
       "name": "Dark Knowledge",
       "description": "While in party, increases Attack of Dark Pals by (15~30)%. (Does not stack)",
@@ -1007,6 +1032,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Alpaca_icon_normal.webp",
     "partnerSkill": {
       "name": "Pacapaca Wool",
       "description": "Can be ridden. While in party, increases Kingpaca's Defense and Movement Speed. Sometimes drops Wool when assigned to Ranch. Technology7",
@@ -1036,6 +1062,7 @@
     },
     "food": 280,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_KingAlpaca_icon_normal.webp",
     "partnerSkill": {
       "name": "King of Muscles",
       "description": "Can be ridden. This Pal's Defense and Movement Speed increase by (5~14)% for each Melpaca in party. Technology23",
@@ -1086,6 +1113,7 @@
     },
     "food": 280,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_KingAlpaca_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Coldhearted King",
       "description": "Can be ridden. This Pal's Defense and Movement Speed increase by (5~14)% for each Melpaca in party. Technology46",
@@ -1136,6 +1164,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_DreamDemon_icon_normal.webp",
     "partnerSkill": {
       "name": "Dream Chaser",
       "description": "While in party, appears near the player. Attacks hostile enemies with Dark magic bullets. These bullets will not reduce the target's Health below 1.",
@@ -1176,6 +1205,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Monkey_icon_normal.webp",
     "partnerSkill": {
       "name": "Cheery Rifle",
       "description": "When activated, Tanzee will mercilessly fire an assault rifle at nearby enemies for a limited time. Technology12",
@@ -1216,6 +1246,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Monkey_Fire_icon_normal.webp",
     "partnerSkill": {
       "name": "Chipper Chimp Gunfire",
       "description": "When activated, Tanzee Ignis will mercilessly fire a Fire assault rifle at nearby enemies for a limited time. Technology13",
@@ -1256,6 +1287,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_NightFox_icon_normal.webp",
     "partnerSkill": {
       "name": "Kuudere",
       "description": "When activated, detects the location of nearby Pal Effigies.",
@@ -1296,6 +1328,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_LavaGirl_icon_normal.webp",
     "partnerSkill": {
       "name": "Magma Tears",
       "description": "While in party, recovers Health of the player and Party Pals by (0.1~0.5)% per second outside of combat. (Does not stack) Sometimes drops Flame Organ when assigned to Ranch.",
@@ -1336,6 +1369,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FlameBambi_icon_normal.webp",
     "partnerSkill": {
       "name": "Tiny Spark",
       "description": "While in party, increases Defense of Fire Pals by (15~30)%. (Does not stack) Sometimes drops Flame Organ when assigned to Ranch.",
@@ -1376,6 +1410,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Bastet_icon_normal.webp",
     "partnerSkill": {
       "name": "Gold Digger",
       "description": "Sometimes digs up Gold Coin when assigned to Ranch.",
@@ -1405,6 +1440,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Bastet_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Icy Whispers",
       "description": "Sometimes drops Ice Organ when assigned to Ranch.",
@@ -1434,6 +1470,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Boar_icon_normal.webp",
     "partnerSkill": {
       "name": "Hard Head",
       "description": "Can be ridden. While mounted, increases efficiency of destroying Stone by (500~2000)%. Technology6",
@@ -1514,6 +1551,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Kitsunebi_icon_normal.webp",
     "partnerSkill": {
       "name": "Huggy Fire",
       "description": "When activated, equips to the player and transforms into a flamethrower. Technology6",
@@ -1554,6 +1592,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Kitsunebi_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Huggy Frost",
       "description": "When activated, equips to the player and attacks using frigid air. Technology24",
@@ -1595,6 +1634,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_NegativeOctopus_icon_normal.webp",
     "partnerSkill": {
       "name": "Fried Squid",
       "description": "While in party, modifies the performance of the equipped glider. Enables gentle floating while gliding for an extended time.",
@@ -1625,6 +1665,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_NegativeOctopus_Neutral_icon_normal.webp",
     "partnerSkill": {
       "name": "Fried Killamari",
       "description": "While in party, modifies the performance of the equipped glider. Enables gentle floating while gliding for an extended time.",
@@ -1654,6 +1695,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_CuteMole_icon_normal.webp",
     "partnerSkill": {
       "name": "Mining Assistance",
       "description": "While in party, improves player mining efficiency by (30~60)% and reduces Stone weight by (80~100)%. (Does not stack)",
@@ -1704,6 +1746,7 @@
     },
     "food": 140,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Deer_icon_normal.webp",
     "partnerSkill": {
       "name": "Guardian of the Forest",
       "description": "Can be ridden. Can perform a double jump while mounted and increases lumbering efficiency by (220~500)%. Technology12",
@@ -1784,6 +1827,7 @@
     },
     "food": 140,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Deer_Ground_icon_normal.webp",
     "partnerSkill": {
       "name": "Guardian of the Golden Forest",
       "description": "Can be ridden. Can perform a double jump while mounted. While at a base, increases the Lumbering Work Suitability Level for all other Base Pals by +1 (Does not stack) Technology21",
@@ -1824,6 +1868,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Garm_icon_normal.webp",
     "partnerSkill": {
       "name": "Direhowl Rider",
       "description": "Can be ridden. Moves slightly faster than most mounts. Technology9",
@@ -1894,6 +1939,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BerryGoat_icon_normal.webp",
     "partnerSkill": {
       "name": "Berry Picker",
       "description": "Sometimes drops Red Berries from its back when assigned to Ranch. While in party, restores (100~200) Pal's Hunger to the Pal with the lowest Hunger every 5 minutes. (Does not stack)",
@@ -1934,6 +1980,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BerryGoat_Dark_icon_normal.webp",
     "partnerSkill": {
       "name": "Venom Picker",
       "description": "Sometimes drops Venom Gland from its back when assigned to Ranch. While in party, restores (100~200) Pal's Hunger to the Pal with the lowest Hunger every 5 minutes. (Does not stack)",
@@ -1974,6 +2021,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_MopBaby_icon_normal.webp",
     "partnerSkill": {
       "name": "Fluffy",
       "description": "While in party, increases Attack and Defense of Sweepa.",
@@ -2003,6 +2051,7 @@
     },
     "food": 300,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_MopKing_icon_normal.webp",
     "partnerSkill": {
       "name": "King of Fluff",
       "description": "Can be ridden. This Pal's Attack and Defense increase by (12~24)% for each Swee in party. Technology20",
@@ -2032,6 +2081,7 @@
     },
     "food": 280,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_TentacleTurtle_icon_normal.webp",
     "partnerSkill": {
       "name": "Spikey Carrier",
       "description": "While in party, reduces Ore weight by (80~100)%. (Does not stack)",
@@ -2073,6 +2123,7 @@
     },
     "food": 280,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_TentacleTurtle_Ground_icon_normal.webp",
     "partnerSkill": {
       "name": "Shiny Hauler",
       "description": "While in party, reduces weight of Sulfur and Coal by (80~100)%. Also improves player's and Pals' Ground damage to enemy weak points by (80~100)%. (Does not stack)",
@@ -2123,6 +2174,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WindChimes_icon_normal.webp",
     "partnerSkill": {
       "name": "Flying Trapeze",
       "description": "While in party, modifies the performance of the equipped glider. Enables slow ascension while gliding.",
@@ -2152,6 +2204,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WindChimes_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Winter Trapeze",
       "description": "While in party, modifies the performance of the equipped glider. Enables slow ascension while gliding.",
@@ -2181,6 +2234,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SweetsSheep_icon_normal.webp",
     "partnerSkill": {
       "name": "Candy Pop",
       "description": "Sometimes drops Cotton Candy when assigned to Ranch. While at a base, reduces Hunger depletion rate of Base Pals by (-10~-20)%. (Does not stack)",
@@ -2221,6 +2275,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SweetsSheep_Ground_icon_normal.webp",
     "partnerSkill": {
       "name": "Bitter Pop",
       "description": "Sometimes drops Caramel Cotton Candy when assigned to Ranch. While at a base, reduces Hunger depletion rate of Base Pals by (-15~-25)%. (Does not stack)",
@@ -2261,6 +2316,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_CowPal_icon_normal.webp",
     "partnerSkill": {
       "name": "Milk Maker",
       "description": "Sometimes drops Milk when assigned to Ranch.",
@@ -2291,6 +2347,7 @@
     },
     "food": 340,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BlueDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Waterwing Dance",
       "description": "Can be ridden to travel on water. While mounted, changes the player's attack type to Water and increases Attack by (5~20)%. Technology24",
@@ -2382,6 +2439,7 @@
     },
     "food": 340,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BlueDragon_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Icewing Dance",
       "description": "Can be ridden to travel on water. While mounted, changes the player's attack type to Ice and increases Attack by (5~20)%. Technology27",
@@ -2472,6 +2530,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ElecCat_icon_normal.webp",
     "partnerSkill": {
       "name": "Static Electricity",
       "description": "While in party, increases Attack of Electric Pals by (15~30)%. (Does not stack) Sometimes drops Electric Organ when assigned to Ranch.",
@@ -2512,6 +2571,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Kelpie_icon_normal.webp",
     "partnerSkill": {
       "name": "Aqua Spout",
       "description": "While in party, increases Attack of Water Pals by (15~30)%. (Does not stack) Sometimes drops Aquatic Pal Fluids when assigned to Ranch.",
@@ -2552,6 +2612,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Kelpie_Fire_icon_normal.webp",
     "partnerSkill": {
       "name": "Lava Spout",
       "description": "While in party, increases Attack of Fire Pals by (15~30)%. (Does not stack) Sometimes drops Flame Organ when assigned to Ranch.",
@@ -2592,6 +2653,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_PinkRabbit_icon_normal.webp",
     "partnerSkill": {
       "name": "Happy-Go-Lucky Bunny",
       "description": "While in party, increases Attack of Neutral Pals by (15~30)%. (Does not stack) While at a base, increases the Handiwork Work Suitability Level for all other Base Pals by +1. (Does not stack)",
@@ -2642,6 +2704,7 @@
     },
     "food": 100,
     "foodBars": 1,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_PinkRabbit_Grass_icon_normal.webp",
     "partnerSkill": {
       "name": "Ground 'n' Pound",
       "description": "While in party, improves player's and Pals' Grass damage to enemy weak points by (25~40)%. (Does not stack) Increases efficiency by (200~400)% when working at a Weapon Workbench, Weapon Assembly Line, or other related facilities.",
@@ -2692,6 +2755,7 @@
     },
     "food": 220,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_JellyfishFairy_icon_normal.webp",
     "partnerSkill": {
       "name": "Jelliette Drop",
       "description": "While in party, increases items obtained from fishing by (55~95)%. While Jelliette and Jellroy are in your base, Jelliette's watering speed increases by (50~120)%. (Does not stack)",
@@ -2763,6 +2827,7 @@
     },
     "food": 220,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_JellyfishGhost_icon_normal.webp",
     "partnerSkill": {
       "name": "Jellroy Drop",
       "description": "While in party, increases items obtained from salvaging by (55~95)%. While Jelliette and Jellroy are in your base, Jellroy's watering speed increases by (50~120)%. (Does not stack)",
@@ -2823,6 +2888,7 @@
     },
     "food": 230,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ClioneTwins_icon_normal.webp",
     "partnerSkill": {
       "name": "Magical Twin Powers",
       "description": "While at a base, increases the Watering Work Suitability Level for all other Base Pals by +1. (Does not stack)",
@@ -2864,6 +2930,7 @@
     },
     "food": 280,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_OctopusGirl_icon_normal.webp",
     "partnerSkill": {
       "name": "Sticky Princess",
       "description": "While in party, the capture gauge decreases (12~35)% more slowly while the bars are not overlapping during the fishing minigame. (Does not stack)",
@@ -2905,6 +2972,7 @@
     },
     "food": 280,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_OctopusGirl_Neutral_icon_normal.webp",
     "partnerSkill": {
       "name": "Cephalo-Princess",
       "description": "While in party, increases Defense of Water Pals by (15~30)%. (Does not stack)",
@@ -2945,6 +3013,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Eagle_icon_normal.webp",
     "partnerSkill": {
       "name": "Galeclaw Glider",
       "description": "While in party, modifies the performance of the equipped glider. Enables high-speed gliding and allows shooting with the right hand.",
@@ -2974,6 +3043,7 @@
     },
     "food": 450,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GhostBlackCat_icon_normal.webp",
     "partnerSkill": {
       "name": "Death-Cheating Feline",
       "description": "While in party, increases the capture rate when awarded a back bonus. (Does not stack)",
@@ -3014,6 +3084,7 @@
     },
     "food": 140,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_HawkBird_icon_normal.webp",
     "partnerSkill": {
       "name": "Travel Companion",
       "description": "Can be ridden as a flying mount. Technology15",
@@ -3084,6 +3155,7 @@
     },
     "food": 140,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_CatBat_icon_normal.webp",
     "partnerSkill": {
       "name": "Ultrasonic Sensor",
       "description": "When activated, uses ultrasonic waves to detect nearby dungeons, treasure chests, and scrap.",
@@ -3124,6 +3196,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ColorfulBird_icon_normal.webp",
     "partnerSkill": {
       "name": "Eggbomb Launcher",
       "description": "When activated, equips to the player and transforms into an egg launcher. Technology18",
@@ -3164,6 +3237,7 @@
     },
     "food": 210,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Kirin_icon_normal.webp",
     "partnerSkill": {
       "name": "Swift Deity",
       "description": "Can be ridden. While in party, improves player's and Pals' Electric damage to weak points by (25~40)%. (Does not stack) Technology14",
@@ -3204,6 +3278,7 @@
     },
     "food": 210,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Kirin_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Frigid Deity",
       "description": "Can be ridden. While mounted, changes the player's attack type to Ice and increases Attack by (5~20)%. Technology64",
@@ -3254,6 +3329,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SharkKid_icon_normal.webp",
     "partnerSkill": {
       "name": "Angry Shark",
       "description": "When activated, attacks targeted enemy with Aqua Gun. When this Pal uses Aqua Gun, it has a x(1.1~2.5) damage multiplier. While in party, increases the player's Attack by (10~20)%.",
@@ -3304,6 +3380,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SharkKid_Fire_icon_normal.webp",
     "partnerSkill": {
       "name": "Angry Shark",
       "description": "When activated, attacks targeted enemy with Spirit Fire. When this Pal uses Spirit Fire, it has a x(1.1~2.5) damage multiplier. While in party, increases the player's Attack by (10~20)%.",
@@ -3354,6 +3431,7 @@
     },
     "food": 210,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Werewolf_icon_normal.webp",
     "partnerSkill": {
       "name": "Dark Gleam Strike",
       "description": "When activated, attacks targeted enemy with Jumping Claw. When this Pal uses Jumping Claw, it has a x(1.1~2.5) damage multiplier. While in party, increases the player's melee weapon attack speed by (15~30)%. (Does not stack)",
@@ -3404,6 +3482,7 @@
     },
     "food": 210,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Werewolf_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Frozen Gleam Strike",
       "description": "When activated, attacks targeted enemy with Snow Claw. When this Pal uses Snow Claw, it has a x(1.1~2.5) damage multiplier. While in party, increases the player's melee weapon attack speed by (15~30)%. (Does not stack)",
@@ -3454,6 +3533,7 @@
     },
     "food": 210,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_DarkCrow_icon_normal.webp",
     "partnerSkill": {
       "name": "Eerie Nightstreaker",
       "description": "When activated, grants Night Vision to see in dark places. Activate again to turn off. Sometimes digs up Bone when assigned to Ranch.",
@@ -3483,6 +3563,7 @@
     },
     "food": 210,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FlameBuffalo_icon_normal.webp",
     "partnerSkill": {
       "name": "Warm Body",
       "description": "Can be ridden. While in party, the player gains Cold Resistance +2. (Does not stack) Technology15",
@@ -3563,6 +3644,7 @@
     },
     "food": 230,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FluffyBird_icon_normal.webp",
     "partnerSkill": {
       "name": "Fluffy Flutterer",
       "description": "While in party, increases the capture rate of Pals afflicted with Freeze. (Does not stack)",
@@ -3603,6 +3685,7 @@
     },
     "food": 140,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_LittleBriarRose_icon_normal.webp",
     "partnerSkill": {
       "name": "Princess Gaze",
       "description": "While in party, increases Attack of Grass Pals by (15~30)%. (Does not stack)",
@@ -3643,6 +3726,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_CuteButterfly_icon_normal.webp",
     "partnerSkill": {
       "name": "Mysterious Scales",
       "description": "When activated, attacks the targeted enemy with Poison Fog. While at a base, increases the Farming Work Suitability Level for all other Base Pals by +1. (Does not stack)",
@@ -3693,6 +3777,7 @@
     },
     "food": 170,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ElecPomeranian_icon_normal.webp",
     "partnerSkill": {
       "name": "Crackle Booster",
       "description": "While at a base, increases the Generating Electricity Work Suitability Level for all other Base Pals by +1. (Does not stack)",
@@ -3733,6 +3818,7 @@
     },
     "food": 200,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FairyDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Amicable Holy Dragon",
       "description": "Can be ridden as a flying mount. While flying, Movement Speed is increased. While in party, Dark Pals drop (40~80)% more items when defeated. (Does not stack) Technology20",
@@ -3763,6 +3849,7 @@
     },
     "food": 200,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FairyDragon_Water_icon_normal.webp",
     "partnerSkill": {
       "name": "Amicable Water Dragon",
       "description": "Can be ridden as a flying mount. While flying, Movement Speed is increased. While in party, player and party Pals take (15~30)% less Fire damage and are immune to Burn. (Does not stack) Technology32",
@@ -3793,6 +3880,7 @@
     },
     "food": 340,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BirdDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Aerial Marauder",
       "description": "Can be ridden as a flying mount. While in party, increases damage player deals to enemy weak points by (20~40)%. (Does not stack) Technology21",
@@ -3834,6 +3922,7 @@
     },
     "food": 340,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BirdDragon_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Aerial Marauder",
       "description": "Can be ridden as a flying mount. While in party, increases damage player deals to enemy weak points by (30~50)%. (Does not stack) Technology22",
@@ -3874,6 +3963,7 @@
     },
     "food": 490,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_CatVampire_icon_normal.webp",
     "partnerSkill": {
       "name": "Life Steal",
       "description": "While fighting together, grants the player and Felbat a life steal effect that restores (5~9)% of damage dealt as Health.",
@@ -3914,6 +4004,7 @@
     },
     "food": 380,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_VioletFairy_icon_normal.webp",
     "partnerSkill": {
       "name": "Purification of Gaia",
       "description": "While in party, Ground Pals drop (40~80)% more items when defeated. (Does not stack) Sometimes drops various seeds when assigned to Ranch.",
@@ -3943,6 +4034,7 @@
     },
     "food": 230,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SoldierBee_icon_normal.webp",
     "partnerSkill": {
       "name": "Worker Bee",
       "description": "While in party, increases Elizabee's Attack. Sometimes drops Honey when assigned to Ranch.",
@@ -3972,6 +4064,7 @@
     },
     "food": 340,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_QueenBee_icon_normal.webp",
     "partnerSkill": {
       "name": "Queen Bee Command",
       "description": "This Pal's Attack increases by (12~24)% for each Beegarde in party.",
@@ -4001,6 +4094,7 @@
     },
     "food": 280,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_PinkLizard_icon_normal.webp",
     "partnerSkill": {
       "name": "Heart Drain",
       "description": "While fighting together, grants the player and Lovander a life steal effect that restores (5~9)% of damage dealt as Health.",
@@ -4041,6 +4135,7 @@
     },
     "food": 300,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_NaughtyCat_icon_normal.webp",
     "partnerSkill": {
       "name": "Glaring Cat's Eye",
       "description": "Can be ridden. While in party, picking up a Pal Egg has a (50~75)% chance of receiving one extra. (Does not stack) Technology19",
@@ -4081,6 +4176,7 @@
     },
     "food": 320,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_PurpleSpider_icon_normal.webp",
     "partnerSkill": {
       "name": "Tarantriss’ Web",
       "description": "Can be ridden. Can double jump while mounted. Additionally, can shoot spider web to grapple and move at high speed. Technology20",
@@ -4162,6 +4258,7 @@
     },
     "food": 220,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_IceSeal_icon_normal.webp",
     "partnerSkill": {
       "name": "Rider of the Snowy Mountain",
       "description": "Can be ridden. Movement Speed is increased by (80~160)% while mounted on snow. Can also slide quickly down slopes. Technology26",
@@ -4213,6 +4310,7 @@
     },
     "food": 220,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_IceSeal_Ground_icon_normal.webp",
     "partnerSkill": {
       "name": "Snowy Mountain Slider",
       "description": "Can be ridden. Movement Speed is increased by (80~160)% while mounted on snow. Can also slide quickly down slopes. While it starts out slow, the top speed it can hit while sliding is no joke. Technology55",
@@ -4263,6 +4361,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_LizardMan_icon_normal.webp",
     "partnerSkill": {
       "name": "Too Cool to be Seen",
       "description": "When activated, Leezpunk and the player become invisible, making them undetectable to enemies for (10~20) seconds.",
@@ -4313,6 +4412,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_LizardMan_Fire_icon_normal.webp",
     "partnerSkill": {
       "name": "Too Cool to be Seen",
       "description": "When activated, Leezpunk Ignis and the player become invisible, making them undetectable to enemies for (10~20) seconds.",
@@ -4363,6 +4463,7 @@
     },
     "food": 230,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Gorilla_icon_normal.webp",
     "partnerSkill": {
       "name": "Full-Power Gorilla Mode",
       "description": "When activated, unleashes a primal fury that increases Gorirat's Attack by (75~300)% for a limited time.",
@@ -4392,6 +4493,7 @@
     },
     "food": 230,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Gorilla_Ground_icon_normal.webp",
     "partnerSkill": {
       "name": "Full-Power Gorilla Pound",
       "description": "While in party, increases the player's climbing speed by (50~100)%. (Does not stack)",
@@ -4432,6 +4534,7 @@
     },
     "food": 210,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Serpent_icon_normal.webp",
     "partnerSkill": {
       "name": "Swift Swimmer",
       "description": "Can be ridden to travel on water. Sometimes drops Leather when assigned to Ranch. Technology16",
@@ -4502,6 +4605,7 @@
     },
     "food": 210,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Serpent_Ground_icon_normal.webp",
     "partnerSkill": {
       "name": "Sand Swimmer",
       "description": "Can be ridden. While in party, the player's attacks inflict Muddy (2~6). (Does not stack) Technology25",
@@ -4582,6 +4686,7 @@
     },
     "food": 230,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_RobinHood_icon_normal.webp",
     "partnerSkill": {
       "name": "Grounded Archer",
       "description": "While in party, increases the player's bow damage by (10~35)%. (Does not stack)",
@@ -4623,6 +4728,7 @@
     },
     "food": 230,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_RobinHood_Ground_icon_normal.webp",
     "partnerSkill": {
       "name": "Master Archer",
       "description": "While in party, increases the player's bow charge speed by (15~30)%. (Does not stack)",
@@ -4663,6 +4769,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FlowerRabbit_icon_normal.webp",
     "partnerSkill": {
       "name": "Helper Bunny",
       "description": "While in party, appears near the player. Automatically picks up nearby items.",
@@ -4692,6 +4799,7 @@
     },
     "food": 280,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FoxMage_icon_normal.webp",
     "partnerSkill": {
       "name": "Lord Fox",
       "description": "When activated, Wixen changes the player's attack type to Fire and increases Attack by (30~50)%.",
@@ -4722,6 +4830,7 @@
     },
     "food": 280,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FoxMage_Dark_icon_normal.webp",
     "partnerSkill": {
       "name": "Black Fox Lord",
       "description": "When activated, Wixen Noct changes the player's attack type to Dark and increases Attack by (30~50)%.",
@@ -4751,6 +4860,7 @@
     },
     "food": 280,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_CatMage_icon_normal.webp",
     "partnerSkill": {
       "name": "Mystical Black Magic",
       "description": "While in party, Neutral Pals drop (40~80)% more items when defeated. Also has a (10~50)% chance to prevent Pal Sphere consumption when thrown. (Does not stack)",
@@ -4792,6 +4902,7 @@
     },
     "food": 280,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_CatMage_Fire_icon_normal.webp",
     "partnerSkill": {
       "name": "Blazing Black Magic",
       "description": "While at a base, increases the Kindling Work Suitability Level for all other Base Pals by +1. (Does not stack)",
@@ -4832,6 +4943,7 @@
     },
     "food": 460,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_HadesBird_icon_normal.webp",
     "partnerSkill": {
       "name": "Wings of Death",
       "description": "Can be ridden as a flying mount. While mounted, changes the player's attack type to Dark and increases Attack by (5~20)%. Technology25",
@@ -4883,6 +4995,7 @@
     },
     "food": 460,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_HadesBird_Electric_icon_normal.webp",
     "partnerSkill": {
       "name": "Wings of Thunder",
       "description": "Can be ridden as a flying mount. While mounted, changes the player's attack type to Electric and increases Attack by (5~20)%. Technology47",
@@ -4933,6 +5046,7 @@
     },
     "food": 560,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GrassMinotaur_icon_normal.webp",
     "partnerSkill": {
       "name": "Mother Nature's Menace",
       "description": "When activated, Elgrove changes the player's attack type to Grass and increases Attack by (30~50)%.",
@@ -4962,6 +5076,7 @@
     },
     "food": 560,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GrassMinotaur_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Father Winter's Threat",
       "description": "While in party, grants the player the ability to Freeze enemies afflicted with Soak in one strike.",
@@ -5002,6 +5117,7 @@
     },
     "food": 300,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Mutant_icon_normal.webp",
     "partnerSkill": {
       "name": "Antigravity",
       "description": "While in party, spheres home in on Pals, and carrying capacity increases by (300~600). (Does not stack)",
@@ -5052,6 +5168,7 @@
     },
     "food": 340,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FengyunDeeper_icon_normal.webp",
     "partnerSkill": {
       "name": "Wind and Clouds",
       "description": "Can be ridden. Can double jump while mounted. Technology26",
@@ -5122,6 +5239,7 @@
     },
     "food": 340,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FengyunDeeper_Electric_icon_normal.webp",
     "partnerSkill": {
       "name": "Stormcloud",
       "description": "Can be ridden. Can double jump while mounted. While in party, Water Pals drop (40~80)% more items when defeated. (Does not stack) Technology57",
@@ -5193,6 +5311,7 @@
     },
     "food": 270,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FlowerDinosaur_icon_normal.webp",
     "partnerSkill": {
       "name": "Fragrant Dragon",
       "description": "Can be ridden. While in party, increase Defense of Dragon Pals by (15~30)%. (Does not stack) Technology24",
@@ -5234,6 +5353,7 @@
     },
     "food": 270,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FlowerDinosaur_Electric_icon_normal.webp",
     "partnerSkill": {
       "name": "Thunder Dragon",
       "description": "Can be ridden. While in party, increases Defense of Electric Pals by (15~30)%. (Does not stack) Technology34",
@@ -5274,6 +5394,7 @@
     },
     "food": 380,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Ronin_icon_normal.webp",
     "partnerSkill": {
       "name": "Brandish Blade",
       "description": "When activated, attacks targeted enemy with Iaigiri. When this Pal uses Iaigiri, it has a x(1.1~2.5) damage multiplier.",
@@ -5315,6 +5436,7 @@
     },
     "food": 380,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Ronin_Dark_icon_normal.webp",
     "partnerSkill": {
       "name": "Void Blade",
       "description": "When activated, attacks targeted enemy with Iaigiri. When this Pal uses Iaigiri, it has a x(1.1~2.5) damage multiplier. While in party, increases the player's melee weapon damage by (30~65)% but only when not in combat. (Does not stack)",
@@ -5366,6 +5488,7 @@
     },
     "food": 310,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_IceCrocodile_icon_normal.webp",
     "partnerSkill": {
       "name": "Icy Maw",
       "description": "While in party, reduces the weight of ingredient and food by (30~60)%. When paired with another Ice Pal, their Rot Speed also reduces by (-30~-80)%. (Does not stack)",
@@ -5417,6 +5540,7 @@
     },
     "food": 400,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GrassMammoth_icon_normal.webp",
     "partnerSkill": {
       "name": "Gaia Crusher",
       "description": "Can be ridden. While mounted, increases logging efficiency by (220~500)% and mining efficiency by (500~2000)%. Technology28",
@@ -5548,6 +5672,7 @@
     },
     "food": 400,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GrassMammoth_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Ice Crusher",
       "description": "Can be ridden. While mounted, increases logging efficiency by (220~500)% and mining efficiency by (500~2000)%. Technology41",
@@ -5678,6 +5803,7 @@
     },
     "food": 140,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_StuffedShark_icon_normal.webp",
     "partnerSkill": {
       "name": "Water Gun",
       "description": "When activated, Finsider changes the player's attack type to Water and increases Attack by (30~50)%.",
@@ -5708,6 +5834,7 @@
     },
     "food": 140,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_StuffedShark_Fire_icon_normal.webp",
     "partnerSkill": {
       "name": "Ember Chamber",
       "description": "While in party, Finsider Ignis helps carry supplies, reducing the weight of weapons in your inventory by (60~100)%. Also improves player's and Pals' Fire damage to enemy weak points by (25~40)%. (Does not stack)",
@@ -5758,6 +5885,7 @@
     },
     "food": 450,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FlowerDoll_icon_normal.webp",
     "partnerSkill": {
       "name": "Blessing of the Flower Spirit",
       "description": "When activated, soothing blossoms restore the player's Health by (75~85)%. While at a base, increases the Planting Work Suitability Level for all other Base Pals by +1. (Does not stack)",
@@ -5809,6 +5937,7 @@
     },
     "food": 450,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FlowerDoll_Fire_icon_normal.webp",
     "partnerSkill": {
       "name": "Passion of the Flower Spirit",
       "description": "When activated, soothing blossoms restore the player's Health by (80~90)%. While in party, player and party Pals take (15~30)% less Grass damage, and are immune to Ivy-Covered. (Does not stack)",
@@ -5849,6 +5978,7 @@
     },
     "food": 530,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_PandaGirl_icon_normal.webp",
     "partnerSkill": {
       "name": "Selfless Discipline",
       "description": "This Pal's Attack and Defense increase by (2~6)% for each other Grass Pal in your party.",
@@ -5879,6 +6009,7 @@
     },
     "food": 380,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Baphomet_icon_normal.webp",
     "partnerSkill": {
       "name": "Flameclaw Hunter",
       "description": "When activated, attacks the targeted enemy with Hellfire Claw. When this Pal uses Hellfire Claw, it has a x(1.1~2.5) damage multiplier.",
@@ -5919,6 +6050,7 @@
     },
     "food": 380,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Baphomet_Dark_icon_normal.webp",
     "partnerSkill": {
       "name": "Darkclaw Hunter",
       "description": "When activated, attacks the targeted enemy with Nightmare Claw. When this Pal uses Nightmare Claw, it has a x(1.1~2.5) damage multiplier.",
@@ -5959,6 +6091,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_RaijinDaughter_icon_normal.webp",
     "partnerSkill": {
       "name": "Lady of Lightning",
       "description": "While in party, appears near the player. Attacks hostile enemies with Electric bolts. These bolts will not reduce the target's Health below 1.",
@@ -6000,6 +6133,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_RaijinDaughter_Water_icon_normal.webp",
     "partnerSkill": {
       "name": "Lady of Dark Lightning",
       "description": "While in party, appears near the player. Attacks hostile enemies with Dark bolts. These bolts will not reduce the target's Health below 1.",
@@ -6040,6 +6174,7 @@
     },
     "food": 280,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FireKirin_icon_normal.webp",
     "partnerSkill": {
       "name": "Red Hare",
       "description": "Can be ridden. While mounted, changes the player's attack type to Fire and increases Attack by (5~20)%. Technology29",
@@ -6091,6 +6226,7 @@
     },
     "food": 280,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FireKirin_Dark_icon_normal.webp",
     "partnerSkill": {
       "name": "Black Hare",
       "description": "Can be ridden. While mounted, changes the player's attack type toDark and increases Attack by (5~20)%. Technology34",
@@ -6142,6 +6278,7 @@
     },
     "food": 480,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_LazyDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Hungry Missile",
       "description": "Can be ridden. Can rapidly fire a missile launcher while mounted. Technology45",
@@ -6183,6 +6320,7 @@
     },
     "food": 480,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_LazyDragon_Electric_icon_normal.webp",
     "partnerSkill": {
       "name": "Missile Party",
       "description": "Can be ridden. Can rapidly fire a missile launcher while mounted. Technology48",
@@ -6223,6 +6361,7 @@
     },
     "food": 300,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_IceFox_icon_normal.webp",
     "partnerSkill": {
       "name": "Aurora Guide",
       "description": "While in party, increases Attack of Ice Pals by (15~30)%. (Does not stack) Sometimes drops Ice Organ when assigned to Ranch.",
@@ -6263,6 +6402,7 @@
     },
     "food": 340,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ThunderBird_icon_normal.webp",
     "partnerSkill": {
       "name": "Thunderous",
       "description": "Can be ridden as a flying mount. While mounted, changes the player's attack type to Electric and increases Attack by (5~20)%. This Pal's Movement Speed increases by (5~25)% for each other Electric Pal in your party. (Excluding Beakon) Technology29",
@@ -6323,6 +6463,7 @@
     },
     "food": 340,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ThunderBird_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Coldsnap",
       "description": "Can be ridden as a flying mount. While mounted, changes the player's attack type to Ice and increases Attack by (5~20)%. This Pal's Movement Speed increases by (5~25)% for each other Ice Pal in your party. (Excluding Beakon Cryst) Technology71",
@@ -6384,6 +6525,7 @@
     },
     "food": 480,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GhostAnglerfish_icon_normal.webp",
     "partnerSkill": {
       "name": "Master of Darkness",
       "description": "Can be ridden to travel on water. This Pal's Movement Speed increases by (5~25)% for each other Dark or Water Pal in your party. (Excluding Ghangler) Technology31",
@@ -6425,6 +6567,7 @@
     },
     "food": 480,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GhostAnglerfish_Fire_icon_normal.webp",
     "partnerSkill": {
       "name": "Abyssal Celebrity Chef",
       "description": "Can be ridden to travel on water. This Pal's Movement Speed increases by (5~25)% for each other Fire or Water Pal in your party. (Excluding Ghangler Ignis) Technology42",
@@ -6465,6 +6608,7 @@
     },
     "food": 280,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ThunderDog_icon_normal.webp",
     "partnerSkill": {
       "name": "Lightning Shepherd",
       "description": "Can be ridden. Can perform a double jump while mounted. This Pal's Movement Speed increases by (5~25)% for each other Electric Pal in your party. (Excluding Rayhound) Technology30",
@@ -6505,6 +6649,7 @@
     },
     "food": 280,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ThunderDog_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Snow Shepherd",
       "description": "Can be ridden. Can perform a double jump while mounted. While in party, increases Defense of Ice Pals by (15~30)%. (Does not stack) Technology32",
@@ -6586,6 +6731,7 @@
     },
     "food": 410,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_DarkScorpion_icon_normal.webp",
     "partnerSkill": {
       "name": "Steel Scorpion",
       "description": "While in party, player's Defense increases by (5~10)%, and Electric Pals drop (40~80)% more items when defeated. (Does not stack)",
@@ -6626,6 +6772,7 @@
     },
     "food": 410,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_DarkScorpion_Ground_icon_normal.webp",
     "partnerSkill": {
       "name": "Golden Scorpion",
       "description": "While in party, player's Defense increases by (5~10)%, and Electric Pals drop (40~80)% more items when defeated. (Does not stack)",
@@ -6666,6 +6813,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_CactusDoll_icon_normal.webp",
     "partnerSkill": {
       "name": "Hug Me Please",
       "description": "While in party, increases player's and Pals' damage to enemies afflicted with Ivy-Covered by (50~65)%. (Does not stack)",
@@ -6707,6 +6855,7 @@
     },
     "food": 150,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_CactusDoll_Dark_icon_normal.webp",
     "partnerSkill": {
       "name": "Hug You So Much",
       "description": "While in party, the player's attacks inflict Ivy-Covered (2~6). (Does not stack)",
@@ -6747,6 +6896,7 @@
     },
     "food": 280,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_IceDeer_icon_normal.webp",
     "partnerSkill": {
       "name": "Cool Body",
       "description": "Can be ridden. While in party, the player gains Heat Resistance +2. (Does not stack) Technology31",
@@ -6827,6 +6977,7 @@
     },
     "food": 280,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GrassPanda_icon_normal.webp",
     "partnerSkill": {
       "name": "Grenadier Panda",
       "description": "Can be ridden. Can rapidly fire a grenade launcher while mounted. Technology32",
@@ -6867,6 +7018,7 @@
     },
     "food": 280,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GrassPanda_Electric_icon_normal.webp",
     "partnerSkill": {
       "name": "Grenadier Panda",
       "description": "Can be ridden. Can rapidly fire a grenade launcher while mounted. Technology34",
@@ -6908,6 +7060,7 @@
     },
     "food": 230,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WeaselDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Wriggling Weasel",
       "description": "Can be ridden. While mounted, changes the player's attack type to Dragon and increases Attack by (5~20)%. Technology11",
@@ -6959,6 +7112,7 @@
     },
     "food": 230,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WeaselDragon_Fire_icon_normal.webp",
     "partnerSkill": {
       "name": "Sparkling Weasel",
       "description": "Can be ridden. While mounted, changes the player's attack type to Fire and increases Attack by (5~20)%. Technology40",
@@ -7009,6 +7163,7 @@
     },
     "food": 480,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_RedArmorBird_icon_normal.webp",
     "partnerSkill": {
       "name": "Flame Wing",
       "description": "Can be ridden as a flying mount. While mounted, changes the player's attack type to Fire and increases Attack by (5~20)%. Technology33",
@@ -7060,6 +7215,7 @@
     },
     "food": 530,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_VolcanoDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Magma Overload",
       "description": "Can be ridden as a mount. This Pal's Attack increases by (4~8)% for each other Fire or Ground Pal in your party. Technology36",
@@ -7101,6 +7257,7 @@
     },
     "food": 530,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_VolcanoDragon_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Ice Overload",
       "description": "Can be ridden. While in party, improves player's and Pals' Ice damage to enemy weak points by (25~40)%. (Does not stack) Technology70",
@@ -7141,6 +7298,7 @@
     },
     "food": 410,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_TropicalOstrich_icon_normal.webp",
     "partnerSkill": {
       "name": "Samba Step",
       "description": "Can be ridden. Movement Speed is increased by (155~240)% while mounted on grass. Technology35",
@@ -7181,6 +7339,7 @@
     },
     "food": 350,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_DrillGame_icon_normal.webp",
     "partnerSkill": {
       "name": "Drill Crusher",
       "description": "When activated, enters the Shell Spin state. Follows the player while spinning, increasing ore mining efficiency by (800~2000)%.",
@@ -7231,6 +7390,7 @@
     },
     "food": 410,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SakuraSaurus_icon_normal.webp",
     "partnerSkill": {
       "name": "Love's First Blossom",
       "description": "Can be ridden. While in party, Pal Eggs you pick up have a (35~45)% chance of becoming an Alpha Pal Egg. (Does not stack) Technology33",
@@ -7272,6 +7432,7 @@
     },
     "food": 410,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SakuraSaurus_Water_icon_normal.webp",
     "partnerSkill": {
       "name": "Purity's Full Bloom",
       "description": "Can be ridden. While in party, Pal Eggs you pick up have a (45~55)% chance of becoming an Alpha Pal Egg. (Does not stack) Technology44",
@@ -7313,6 +7474,7 @@
     },
     "food": 230,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_LazyCatfish_icon_normal.webp",
     "partnerSkill": {
       "name": "Soil Improver",
       "description": "While in party, increases Attack of Ground Pals by (15~30)%. (Does not stack) Sometimes drops High Quality Pal Oil when assigned to Ranch.",
@@ -7354,6 +7516,7 @@
     },
     "food": 230,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_LazyCatfish_Gold_icon_normal.webp",
     "partnerSkill": {
       "name": "Golden Harvest",
       "description": "While in party, increases amount of Gold Coin dropped by enemies by +(100~200)%. Sometimes drops High Quality Pal Oil when assigned to Ranch, with a small chance to drop Gold Coin. (Does not stack)",
@@ -7395,6 +7558,7 @@
     },
     "food": 460,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Plesiosaur_icon_normal.webp",
     "partnerSkill": {
       "name": "Balmy Weather",
       "description": "Can be ridden. While in your base, increases the egg production speed of Pals assigned to Breeding Farm by (20~50)%. (Does not stack) Technology36",
@@ -7435,6 +7599,7 @@
     },
     "food": 380,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_AmaterasuWolf_icon_normal.webp",
     "partnerSkill": {
       "name": "Wolf of the Sun",
       "description": "Can be ridden. While in party, player and party Pals take (15~30)% less Ice damage and are immune to Freeze. (Does not stack) Technology57",
@@ -7505,6 +7670,7 @@
     },
     "food": 380,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_AmaterasuWolf_Dark_icon_normal.webp",
     "partnerSkill": {
       "name": "Gloomhowl",
       "description": "Can be ridden. While in party, player and party Pals take (15~30)% less Dark damage and are immune to Blind. (Does not stack) Technology59",
@@ -7575,6 +7741,7 @@
     },
     "food": 410,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Manticore_icon_normal.webp",
     "partnerSkill": {
       "name": "Hellflame Lion",
       "description": "Can be ridden. While in party, Grass Pals drop (40~80)% more items when defeated. (Does not stack) Technology33",
@@ -7605,6 +7772,7 @@
     },
     "food": 410,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Manticore_Dark_icon_normal.webp",
     "partnerSkill": {
       "name": "Darkflame Lion",
       "description": "Can be ridden. While in party, Neutral Pals drop (40~80)% more items when defeated. (Does not stack) Technology35",
@@ -7635,6 +7803,7 @@
     },
     "food": 400,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_HerculesBeetle_icon_normal.webp",
     "partnerSkill": {
       "name": "Cast-Iron Shell",
       "description": "While in your party, generates a barrier around the player after 5 melee hits are landed within (5~9) seconds. (Does not stack)",
@@ -7675,6 +7844,7 @@
     },
     "food": 400,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_HerculesBeetle_Ground_icon_normal.webp",
     "partnerSkill": {
       "name": "Fullmetal Shell",
       "description": "While in your party, generates a barrier around the player after 5 melee hits are landed within (5~9) seconds. (Does not stack)",
@@ -7715,6 +7885,7 @@
     },
     "food": 300,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SnowPeafowl_icon_normal.webp",
     "partnerSkill": {
       "name": "Peacock Pounce",
       "description": "While in party, Frostplume's icy aura sharpens focus, increasing the player's reload speeds by (20~50)%. (Does not stack)",
@@ -7756,6 +7927,7 @@
     },
     "food": 600,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_DarkFlameFox_icon_normal.webp",
     "partnerSkill": {
       "name": "Phantasmal Arcana",
       "description": "While in party, when the player attacks an enemy afflicted with Burn, the enemy creates flames around itself, dealing continuous damage equal to (15~30)% of the player's attack damage to enemies that come into contact with them. (Does not stack.)",
@@ -7796,6 +7968,7 @@
     },
     "food": 350,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WhiteMoth_icon_normal.webp",
     "partnerSkill": {
       "name": "Silk Shroud",
       "description": "When activated, attacks targeted enemy with Blizzard Spike. When this Pal uses Blizzard Spike, it has a x(1.1~2.5) damage multiplier. Sometimes makes High Quality Cloth when assigned to Ranch.",
@@ -7836,6 +8009,7 @@
     },
     "food": 350,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WhiteMoth_Neutral_icon_normal.webp",
     "partnerSkill": {
       "name": "Gilded Shroud",
       "description": "While in party, increases Defense of Neutral Pals by (15~30)%. (Does not stack) Sometimes makes High Quality Cloth when assigned to Ranch.",
@@ -7876,6 +8050,7 @@
     },
     "food": 380,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GhostBeast_icon_normal.webp",
     "partnerSkill": {
       "name": "Messenger of Death",
       "description": "Can be ridden. While in party, all Party Pals' Active Skill cooldowns are reduced by (30~60)% whenever you defeat an enemy. (Does not stack) Technology37",
@@ -7916,6 +8091,7 @@
     },
     "food": 450,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_MushroomDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Rampant Spores",
       "description": "Can be ridden. Sometimes drops Mushroom or Cavern Mushroom when assigned to Ranch. Technology39",
@@ -7946,6 +8122,7 @@
     },
     "food": 450,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_MushroomDragon_Dark_icon_normal.webp",
     "partnerSkill": {
       "name": "Roiling Spores",
       "description": "Can be ridden. While at a base, its mysterious spores slow the rate at which the SAN value of allies at the base decreases by (10~15)%. Technology39",
@@ -7986,6 +8163,7 @@
     },
     "food": 270,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_IceWitch_icon_normal.webp",
     "partnerSkill": {
       "name": "Witch's Icy Veil",
       "description": "When activated, Icelyn changes the player's attack type to Ice and increases Attack by (30~50)%.",
@@ -8016,6 +8194,7 @@
     },
     "food": 450,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_MummyPal_icon_normal.webp",
     "partnerSkill": {
       "name": "Resurrection",
       "description": "While fighting together, when Gildra is incapacitated, it revives with its Hunger reduced to 0.",
@@ -8057,6 +8236,7 @@
     },
     "food": 550,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Umihebi_icon_normal.webp",
     "partnerSkill": {
       "name": "Stormbringer Sea Dragon",
       "description": "Can be ridden to travel on water. While in party, increases player's and Pals' damage to enemies afflicted with Soak by (50~65)%. (Does not stack) Technology40",
@@ -8138,6 +8318,7 @@
     },
     "food": 550,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Umihebi_Fire_icon_normal.webp",
     "partnerSkill": {
       "name": "Stormbringer Lava Dragon",
       "description": "Can be ridden. While in party, nullifies lava damage and increases player's and Pals' damage to enemies afflicted with Burn by (50~65)%. (Does not stack) Technology59",
@@ -8228,6 +8409,7 @@
     },
     "food": 460,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Suzaku_icon_normal.webp",
     "partnerSkill": {
       "name": "Wings of Flame",
       "description": "Can be ridden as a flying mount. This Pal's Movement Speed increases by (5~25)% for each other Fire Pal in your party. (Excluding Suzaku) Technology43",
@@ -8268,6 +8450,7 @@
     },
     "food": 460,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Suzaku_Water_icon_normal.webp",
     "partnerSkill": {
       "name": "Wings of Water",
       "description": "Can be ridden as a flying mount. This Pal's Movement Speed increases by (5~25)% for each other Water Pal in your party. (Excluding Suzaku Aqua) Technology44",
@@ -8308,6 +8491,7 @@
     },
     "food": 230,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FeatherOstrich_icon_normal.webp",
     "partnerSkill": {
       "name": "Sand Sprint",
       "description": "Can be ridden. Movement Speed is increased by (50~100)% while mounted on sand. Technology28",
@@ -8348,6 +8532,7 @@
     },
     "food": 450,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SkyDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Sky Dragon Affection",
       "description": "Can be ridden as a flying mount. While in party, increases Attack of Dragon Pals by (15~30)%. (Does not stack) Technology38",
@@ -8389,6 +8574,7 @@
     },
     "food": 450,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SkyDragon_Grass_icon_normal.webp",
     "partnerSkill": {
       "name": "Grass Dragon Affection",
       "description": "Can be ridden as a flying mount. While mounted, changes the player's attack type to Grass and increases Attack by (5~20)%. Technology45",
@@ -8439,6 +8625,7 @@
     },
     "food": 300,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_LeafPrincess_icon_normal.webp",
     "partnerSkill": {
       "name": "Floral Boost",
       "description": "While at a base, Lullu fills farms with good spirits, increasing the growth rate of the crops by (50~70)%.",
@@ -8479,6 +8666,7 @@
     },
     "food": 340,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SmallArmadillo_icon_normal.webp",
     "partnerSkill": {
       "name": "Sandball Soccer",
       "description": "While in party, increases Defense of Ground Pals by (15~30)%. (Does not stack)",
@@ -8519,6 +8707,7 @@
     },
     "food": 270,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GuardianDog_icon_normal.webp",
     "partnerSkill": {
       "name": "Birds of a Feather",
       "description": "Can be ridden. While fighting together, (15~30)% increased chance of encountering pals with the same Passive Skill as this Pal. (Excludes certain Passive Skills) Technology41",
@@ -8559,6 +8748,7 @@
     },
     "food": 340,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SwordCutlassfish_icon_normal.webp",
     "partnerSkill": {
       "name": "Fish Fillet",
       "description": "When activated, Skutlass becomes the player's katana (Attack: (2600~3900)). If it does not revert to its normal form quickly, Skutlass will become incapacitated. It will also become incapacitated if Iaigiri is used.",
@@ -8600,6 +8790,7 @@
     },
     "food": 340,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SwordCutlassfish_Fire_icon_normal.webp",
     "partnerSkill": {
       "name": "Seared Fish Fillet",
       "description": "When activated, Skutlass Ignis becomes the player's katana (Attack: (2900~4200)). If it does not revert to its normal form quickly, Skutlass Ignis will become incapacitated. It will also become incapacitated if Iaigiri is used.",
@@ -8641,6 +8832,7 @@
     },
     "food": 490,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_VolcanicMonster_icon_normal.webp",
     "partnerSkill": {
       "name": "Ore-Loving Beast",
       "description": "Can be ridden. While in party, reduces weight of all types of ore by (30~60)%. (Does not stack) Technology42",
@@ -8682,6 +8874,7 @@
     },
     "food": 490,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_VolcanicMonster_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Ice-Loving Beast",
       "description": "Can be ridden. While in party, reduces weight of all types of ore by (35~65)%. (Does not stack) Technology43",
@@ -8722,6 +8915,7 @@
     },
     "food": 440,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_NightBlueHorse_icon_normal.webp",
     "partnerSkill": {
       "name": "Night Dancer",
       "description": "Can be ridden. Boosts jumping ability while mounted. This Pal's movement speed increases by +(50~100)% at night. Technology57",
@@ -8812,6 +9006,7 @@
     },
     "food": 440,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_NightBlueHorse_Neutral_icon_normal.webp",
     "partnerSkill": {
       "name": "Light Dancer",
       "description": "Can be ridden. Boosts Jump Power while mounted. This Pal's Movement Speed increases by (5~25)% for each other Neutral Pal in your party. (Excluding Starryon Primo) Technology77",
@@ -8862,6 +9057,7 @@
     },
     "food": 580,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_RockBeast_icon_normal.webp",
     "partnerSkill": {
       "name": "Power Stone",
       "description": "While in party, increases player's and Pals' damage to enemies afflicted with Muddy by (50~65)%. (Does not stack)",
@@ -8902,6 +9098,7 @@
     },
     "food": 580,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_RockBeast_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Power Crystal",
       "description": "While in party, player and party Pals take (15~30)% less Dragon damage. (Does not stack)",
@@ -8942,6 +9139,7 @@
     },
     "food": 480,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WhiteTiger_icon_normal.webp",
     "partnerSkill": {
       "name": "Dragon Hunter",
       "description": "While in party, Dragon Pals drop (40~80)% more items when defeated. (Does not stack)",
@@ -8971,6 +9169,7 @@
     },
     "food": 480,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WhiteTiger_Ground_icon_normal.webp",
     "partnerSkill": {
       "name": "Explosive Strength",
       "description": "While in party, when attacking enemy weak point, increases the power of the next weak point attack by (30~60)%. (Does not stack)",
@@ -9011,6 +9210,7 @@
     },
     "food": 380,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SmallYeti_icon_normal.webp",
     "partnerSkill": {
       "name": "Invisible Eye",
       "description": "While in party, reduces the chance of being detected by enemies. (Does not stack)",
@@ -9051,6 +9251,7 @@
     },
     "food": 460,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Yeti_icon_normal.webp",
     "partnerSkill": {
       "name": "Guardian of the Snowy Mountain",
       "description": "Can be ridden. While at a base, increases the Transporting Work Suitability Level for all other Base Pals by +1. (Does not stack) Technology45",
@@ -9091,6 +9292,7 @@
     },
     "food": 460,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Yeti_Grass_icon_normal.webp",
     "partnerSkill": {
       "name": "Guardian of the South",
       "description": "Can be ridden. While in party, player and party Pals take (15~30)% less Ground damage and are immune to Muddy status. (Does not stack) Technology51",
@@ -9121,6 +9323,7 @@
     },
     "food": 480,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_CandleGhost_icon_normal.webp",
     "partnerSkill": {
       "name": "Grave Robber",
       "description": "While in party, player and party Pals take (15~30)% less Neutral damage. (Does not stack) Sometimes digs up Bone when assigned to Ranch.",
@@ -9161,6 +9364,7 @@
     },
     "food": 530,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_VenusFlytrap_icon_normal.webp",
     "partnerSkill": {
       "name": "Entangling Tongue",
       "description": "While in party, when the player performs a dodge roll or dodge step, Carnibora creates a whirlwind that deals damage to enemies it touches (Grass / Power: (40~80)). (Does not stack)",
@@ -9201,6 +9405,7 @@
     },
     "food": 600,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_KingBahamut_icon_normal.webp",
     "partnerSkill": {
       "name": "Magma Kaiser",
       "description": "Can be ridden. While in party, increases the Attack and Defense of the Pal fighting alongside you by (5~10)% whenever you defeat an enemy. This effect lasts 20 seconds and stacks up to five times. Technology46",
@@ -9242,6 +9447,7 @@
     },
     "food": 600,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_KingBahamut_Dragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Dragon Kaiser",
       "description": "Can be ridden. While in party, improves player's and Pals' Dragon damage to enemy weak points by (25~40)%. (Does not stack) Technology55",
@@ -9283,6 +9489,7 @@
     },
     "food": 550,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GrassGolem_icon_normal.webp",
     "partnerSkill": {
       "name": "Forest Laser",
       "description": "Can be ridden. When activated, Dualith fires a powerful Grass laser from its right hand. Technology48",
@@ -9324,6 +9531,7 @@
     },
     "food": 550,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GrassGolem_Dark_icon_normal.webp",
     "partnerSkill": {
       "name": "Corruption Laser",
       "description": "Can be ridden. When activated, Dualith Noct fires a powerful Dark laser from its right hand. Technology69",
@@ -9364,6 +9572,7 @@
     },
     "food": 540,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Anubis_icon_normal.webp",
     "partnerSkill": {
       "name": "Guardian of the Desert",
       "description": "When activated, Anubis changes the player's attack type to Ground and increases Attack by (30~50)%. Occasionally evades attacks with a flash sidestep during battle.",
@@ -9393,6 +9602,7 @@
     },
     "food": 530,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Sekhmet_icon_normal.webp",
     "partnerSkill": {
       "name": "Desert Empress",
       "description": "While at base, boosts Anubis's work speed by (20~40)%. Increases efficiency by (30~60)% if Sekhmet is also working at a Workbench, Workshop, or other related facilities. (Does not stack)",
@@ -9444,6 +9654,7 @@
     },
     "food": 380,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ScorpionMan_icon_normal.webp",
     "partnerSkill": {
       "name": "Phantom Venom",
       "description": "While in party, increases player's and Pals' damage to enemies afflicted with Poison by (50~65)%. (Does not stack)",
@@ -9495,6 +9706,7 @@
     },
     "food": 380,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ScorpionMan_Electric_icon_normal.webp",
     "partnerSkill": {
       "name": "Scorpion Longwave",
       "description": "When activated, Prixter Lux changes the player's attack type to Electric and increases Attack by (30~50)%.",
@@ -9524,6 +9736,7 @@
     },
     "food": 580,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_CubeTurtle_icon_normal.webp",
     "partnerSkill": {
       "name": "Masonry Archelon",
       "description": "Can be ridden While at a base, increases the Mining Work Suitability Level for all other Base Pals by +1. (Does not stack) Technology48",
@@ -9564,6 +9777,7 @@
     },
     "food": 550,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_CubeTurtle_Neutral_icon_normal.webp",
     "partnerSkill": {
       "name": "Stone-Chaser Archelon",
       "description": "Can be ridden. While in party, increases the durability of all weapons and armor by (80~100)%. (Does not stack) Technology75",
@@ -9654,6 +9868,7 @@
     },
     "food": 560,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BadCatgirl_icon_normal.webp",
     "partnerSkill": {
       "name": "Shot-Nyan Mode",
       "description": "When activated, Nyafia will fire a shotgun at nearby enemies for a limited time. While in party, increases the player's shotgun damage by (10~35)%. (Does not stack) Technology52",
@@ -9704,6 +9919,7 @@
     },
     "food": 230,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_MimicDog_icon_normal.webp",
     "partnerSkill": {
       "name": "Master of Unlocking",
       "description": "While fighting together, Mimog can open treasure chests without using a key.",
@@ -9754,6 +9970,7 @@
     },
     "food": 280,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_DarkAlien_icon_normal.webp",
     "partnerSkill": {
       "name": "Unknown Invader",
       "description": "While in party, increases the damage of the last bullet fired from a full-auto weapon by (100~160)%. (Does not stack)",
@@ -9794,6 +10011,7 @@
     },
     "food": 470,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WhiteAlienDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Unknown Intruder",
       "description": "Can be ridden. While in party, increases the player's energy weapon damage by (10~35)%. (Does not stack) Technology41",
@@ -9835,6 +10053,7 @@
     },
     "food": 380,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BlueberryFairy_icon_normal.webp",
     "partnerSkill": {
       "name": "Prayer for Abundant Harvest",
       "description": "While at a base, Prunelia's prayers bless the crops, increasing their harvest by (18~35)%.",
@@ -9915,6 +10134,7 @@
     },
     "food": 510,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GhostRabbit_icon_normal.webp",
     "partnerSkill": {
       "name": "Soul Collector",
       "description": "While fighting together, Pals drop +(100~200)% more Pal Souls when defeated. (Does not stack)",
@@ -9955,6 +10175,7 @@
     },
     "food": 510,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GhostRabbit_Grass_icon_normal.webp",
     "partnerSkill": {
       "name": "Soul Binder",
       "description": "While in party, increases Defense of Grass Pals by (15~30)%. (Does not stack)",
@@ -9995,6 +10216,7 @@
     },
     "food": 170,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BlackPuppy_icon_normal.webp",
     "partnerSkill": {
       "name": "Dig, Smokie! Dig!",
       "description": "When activated, uses its sharp sense of smell to detect nearby Chromite. While fighting together, Chromite acquisition increases by +(100~200)%. Technology58",
@@ -10046,6 +10268,7 @@
     },
     "food": 170,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BlackPuppy_Ice_icon_normal.webp",
     "partnerSkill": {
       "name": "Cryo Instincts",
       "description": "While at a base, increases the Cooling Work Suitability Level for all other Base Pals by +1. (Does not stack)",
@@ -10096,6 +10319,7 @@
     },
     "food": 400,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_MysteryMask_icon_normal.webp",
     "partnerSkill": {
       "name": "Masquerade Dance",
       "description": "While in party, increases Party Pals' EXP gained by (40~80)%. (Does not stack)",
@@ -10137,6 +10361,7 @@
     },
     "food": 560,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_IceNarwhal_icon_normal.webp",
     "partnerSkill": {
       "name": "Chilled Whale Cruiser",
       "description": "Can be ridden. While in party, fishing minigames start with the capture gauge increased by (5~14)%. Additionally, while the bars overlap, capture progress increases by (5~14)%. (Does not stack) Technology42",
@@ -10228,6 +10453,7 @@
     },
     "food": 560,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_IceNarwhal_Fire_icon_normal.webp",
     "partnerSkill": {
       "name": "Cozy Whale Cruiser",
       "description": "Can be ridden. While in party, fishing minigame begins with the capture gauge (7~17)% higher than usual, and capture progress increases by (7~17)% while the bars overlap. (Does not stack) Technology71",
@@ -10318,6 +10544,7 @@
     },
     "food": 450,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GrassRabbitMan_icon_normal.webp",
     "partnerSkill": {
       "name": "Grassland Gymnast",
       "description": "While in party, grants 1 additional jump and 1 additional mid-air dash. (Does not stack)",
@@ -10347,6 +10574,7 @@
     },
     "food": 530,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GrimGirl_icon_normal.webp",
     "partnerSkill": {
       "name": "Blade of Uncontrolled Passion",
       "description": "While in party, the amount of items obtained from using the Meat Cleaver increases by (100~200)%. (Does not stack)",
@@ -10427,6 +10655,7 @@
     },
     "food": 550,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GoldenHorse_icon_normal.webp",
     "partnerSkill": {
       "name": "Sandstorm's Blessing",
       "description": "Can be ridden. While mounted, changes the player's attack type to Ground and increases Attack by (5~20)%. Technology54",
@@ -10477,6 +10706,7 @@
     },
     "food": 380,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SifuDog_icon_normal.webp",
     "partnerSkill": {
       "name": "Homeward Prayer",
       "description": "When activated, teleports to the nearest base. Cannot be used inside dungeons or similar areas.",
@@ -10517,6 +10747,7 @@
     },
     "food": 420,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SumoDog_icon_normal.webp",
     "partnerSkill": {
       "name": "Yokozuna's Presence",
       "description": "Can be ridden. While in party, player and party Pals take (15~30)% less Electric damage and are immune to Electrify. (Does not stack) Technology53",
@@ -10546,6 +10777,7 @@
     },
     "food": 550,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WhiteDeer_icon_normal.webp",
     "partnerSkill": {
       "name": "Blessing of Purification",
       "description": "Can be ridden. This Pal's Attack and Movement Speed increases by (2~6)% for each other Neutral Pal in your party. When in party, recovers Health of the player and Party Pals by (0.15~0.75)% per second. (Does not stack) Technology54",
@@ -10586,6 +10818,7 @@
     },
     "food": 550,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WhiteDeer_Dark_icon_normal.webp",
     "partnerSkill": {
       "name": "Blessing of Chaos",
       "description": "Can be ridden. While in party, the Pal fighting alongside you gradually loses Health in exchange for (40~80)% Attack increase. (Does not stack) Technology78",
@@ -10627,6 +10860,7 @@
     },
     "food": 470,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BlackMetalDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Black Ankylosaur",
       "description": "Can be ridden as a flying mount. Increases the damage dealt to ores by (1100~3300)%, and you can obtain (150~300)% more Ore while mounted. Technology39",
@@ -10717,6 +10951,7 @@
     },
     "food": 600,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WingGolem_icon_normal.webp",
     "partnerSkill": {
       "name": "Steel Guardian Mode",
       "description": "When activated, a steel resolve increases Knocklem's Attack by (50~200)% and Defense by (50~200)% for a limited time.",
@@ -10746,6 +10981,7 @@
     },
     "food": 600,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WingGolem_Fire_icon_normal.webp",
     "partnerSkill": {
       "name": "Iron Guardian Mode",
       "description": "When activated, a steel resolve increases Knocklem Ignis's Attack by (60~210)% and Defense by (60~210)% for a limited time.",
@@ -10775,6 +11011,7 @@
     },
     "food": 600,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WhiteShieldDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Aegis Shield",
       "description": "Can be ridden. While in party, reduces shield regeneration delay by (30~60)% and reduces damage taken by your shield by (65~80)%. (Does not stack) Technology60",
@@ -10825,6 +11062,7 @@
     },
     "food": 550,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BlueThunderHorse_icon_normal.webp",
     "partnerSkill": {
       "name": "Plasma Dash",
       "description": "Can be ridden. Grants Air Dash, to move at even higher speeds. Technology58",
@@ -10875,6 +11113,7 @@
     },
     "food": 230,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_LongCat_icon_normal.webp",
     "partnerSkill": {
       "name": "Big Stretch",
       "description": "While in party, reduces the effects of gravity on the player, making them more floaty while jumping and falling. (Does not stack)",
@@ -10911,6 +11150,7 @@
     },
     "food": 300,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ElecSnail_icon_normal.webp",
     "partnerSkill": {
       "name": "Charging Shell",
       "description": "While in party, the player's attacks inflict Electrify (2~6). (Does not stack)",
@@ -10952,6 +11192,7 @@
     },
     "food": 300,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ElecSnail_Ground_icon_normal.webp",
     "partnerSkill": {
       "name": "Grounding Shell",
       "description": "While in party, player and party Pals take (15~30)% less Water damage, and are immune to Soak. (Does not stack)",
@@ -10981,6 +11222,7 @@
     },
     "food": 230,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_DandelionGirl_icon_normal.webp",
     "partnerSkill": {
       "name": "Fuzzy Fairy",
       "description": "While in party, increases the capture rate of Pals afflicted with Ivy-Covered. (Does not stack)",
@@ -11021,6 +11263,7 @@
     },
     "food": 300,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BrownRabbit_icon_normal.webp",
     "partnerSkill": {
       "name": "Friend of Earth",
       "description": "While in party, increases the player's Defense by (50~65)% while sprinting. (Does not stack)",
@@ -11061,6 +11304,7 @@
     },
     "food": 230,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_HoodGhost_icon_normal.webp",
     "partnerSkill": {
       "name": "Void-Dweller",
       "description": "While in party, increases the player's damage dealt to enemies that are not in combat by (50~100)%. (Does not stack)",
@@ -11101,6 +11345,7 @@
     },
     "food": 300,
     "foodBars": 4,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ElecLizard_icon_normal.webp",
     "partnerSkill": {
       "name": "Chillswitch",
       "description": "While in party, when the player attacks an enemy afflicted with Electrify, the enemy discharges electricity, dealing damage equal to (40~60)% of the player's attack damage to nearby enemies. (Does not stack.)",
@@ -11141,6 +11386,7 @@
     },
     "food": 290,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_OniGhostGirl_icon_normal.webp",
     "partnerSkill": {
       "name": "Grinning Death",
       "description": "While in party, attacking enemies afflicted with Poison reduces their Attack by (40~80)%. (Does not stack)",
@@ -11181,6 +11427,7 @@
     },
     "food": 450,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_KingSunfish_icon_normal.webp",
     "partnerSkill": {
       "name": "Charming Fish",
       "description": "Can be ridden to travel on water. While in party, makes it easier to fish up talented Pals. (Does not stack) Technology65",
@@ -11262,6 +11509,7 @@
     },
     "food": 450,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_KingSunfish_Thunder_icon_normal.webp",
     "partnerSkill": {
       "name": "Shocking Fish",
       "description": "Can be ridden to travel on water. While mounted, changes the player's attack type to Electric and increases Attack by (5~20)%. While in party, makes it easier to fish up talented Pals. (Does not stack) Technology66",
@@ -11362,6 +11610,7 @@
     },
     "food": 400,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SleeveRabbit_icon_normal.webp",
     "partnerSkill": {
       "name": "Long-Sleeved Hurray",
       "description": "While in party, reduces the Partner Skill cooldowns for other party Pals by (10~50)%. (Does not stack)",
@@ -11403,6 +11652,7 @@
     },
     "food": 620,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GhostDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Liberated Pterosaur",
       "description": "Can be ridden as a flying mount. This Pal's Attack and Movement Speed increase by (2~6)% for each other Dragonor Dark Pal in your party. Technology68",
@@ -11433,6 +11683,7 @@
     },
     "food": 620,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_GhostDragon_Fire_icon_normal.webp",
     "partnerSkill": {
       "name": "Resentful Pterosaur",
       "description": "Can be ridden as a flying mount. This Pal's Attack and Movement Speed increase by (2~6)% or each other Dragon or Fire Pal in your party. (Excluding Eidrolon Ignis) Technology76",
@@ -11462,6 +11713,7 @@
     },
     "food": 450,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ThunderFluffyBird_icon_normal.webp",
     "partnerSkill": {
       "name": "Electro-Massage Incubation",
       "description": "Can be ridden as a flying mount. While at a base, shortens the time it takes to incubate eggs by (20~40)%. (Does not stack) Technology66",
@@ -11502,6 +11754,7 @@
     },
     "food": 450,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_RedFlowerBird_icon_normal.webp",
     "partnerSkill": {
       "name": "Flower Dance",
       "description": "While in party, extends the invincibility period during dodge rolls and dodge steps by (15~30)%. (Does not stack)",
@@ -11542,6 +11795,7 @@
     },
     "food": 600,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FoxExorcist_icon_normal.webp",
     "partnerSkill": {
       "name": "Burning Future",
       "description": "While in party, when the player attacks an enemy afflicted with Burn, the enemy explodes, dealing damage equal to (40~60)% of the player's attack damage to nearby enemies. (Does not stack.)",
@@ -11583,6 +11837,7 @@
     },
     "food": 620,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_LotusDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Glorious Mist",
       "description": "Can be ridden. While in party, the player's attacks inflict Soak (2~6). (Does not stack) Technology72",
@@ -11623,6 +11878,7 @@
     },
     "food": 600,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ClownRabbit_icon_normal.webp",
     "partnerSkill": {
       "name": "Trick-Loving Fluffle",
       "description": "While in party, when the player's Health falls below 50%, Dupin generates an explosion around the player (Fire / Power: (100~200) / Burn buildup: 777). Additionally, while the player's Health is below 50%, the player's Attack is increased by (30~50)%. (Does not stack)",
@@ -11673,6 +11929,7 @@
     },
     "food": 560,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ThiefBird_icon_normal.webp",
     "partnerSkill": {
       "name": "Dark-Nester",
       "description": "Can be ridden as a flying mount. While in party, increases player's and Pals' damage to enemies afflicted with Blind by (50~65)%. (Does not stack) Technology72",
@@ -11713,6 +11970,7 @@
     },
     "food": 340,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SnakeGirl_icon_normal.webp",
     "partnerSkill": {
       "name": "Snake's Sagacity",
       "description": "While in party, the player's attacks inflict Blind (2~6). (Does not stack)",
@@ -11753,6 +12011,7 @@
     },
     "food": 530,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_MushroomLady_icon_normal.webp",
     "partnerSkill": {
       "name": "Charming Spore",
       "description": "While at a base, increases the Medicine Production Work Suitability Level for all other Base Pals by +1. (Does not stack)",
@@ -11794,6 +12053,7 @@
     },
     "food": 530,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_LanternButler_icon_normal.webp",
     "partnerSkill": {
       "name": "Lantern Enchantment",
       "description": "While in party, the player's arrows explode on contact, dealing additional damage equal to (15~30)% of the player's attack damage. (Does not stack)",
@@ -11834,6 +12094,7 @@
     },
     "food": 380,
     "foodBars": 5,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_MoonChild_icon_normal.webp",
     "partnerSkill": {
       "name": "Hidden Dark Energy",
       "description": "While in party, increases Defense of Dark Pals by (15~30)%. (Does not stack)",
@@ -11875,6 +12136,7 @@
     },
     "food": 680,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_MonochromeQueen_icon_normal.webp",
     "partnerSkill": {
       "name": "Untainted Maiden",
       "description": "While in party, increases the player's Attack by (30~80)% if all Pals in party are different species. (Does not stack)",
@@ -11915,6 +12177,7 @@
     },
     "food": 560,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_KabukiMan_icon_normal.webp",
     "partnerSkill": {
       "name": "Stage Combat",
       "description": "While in party, the player's attacks inflict Burn (2~6). (Does not stack)",
@@ -11956,6 +12219,7 @@
     },
     "food": 600,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_DomeArmorDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Indestructible Fortress",
       "description": "Can be ridden. While in party, player and party Pals take (60~80)% less damage from explosive attacks, and are immune to Stun. (Does not stack) Technology79",
@@ -11985,6 +12249,7 @@
     },
     "food": 410,
     "foodBars": 6,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ElecPanda_icon_normal.webp",
     "partnerSkill": {
       "name": "Yellow Tank",
       "description": "Can be ridden. Can rapidly fire a minigun while mounted. Technology40",
@@ -12025,6 +12290,7 @@
     },
     "food": 540,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_LilyQueen_icon_normal.webp",
     "partnerSkill": {
       "name": "Harvest Goddess",
       "description": "When activated, the queen's soothing graces restore the Health of the player and Party Pals by (80~90)%.",
@@ -12065,6 +12331,7 @@
     },
     "food": 540,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_LilyQueen_Dark_icon_normal.webp",
     "partnerSkill": {
       "name": "Goddess of the Tranquil Light",
       "description": "When activated, the queen's soothing graces restore the Health of the player and Party Pals by (85~95)%.",
@@ -12106,6 +12373,7 @@
     },
     "food": 620,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_ThunderDragonMan_icon_normal.webp",
     "partnerSkill": {
       "name": "Ferocious Thunder Dragon",
       "description": "While in party, hitting an enemy with a bullet increases the Attack and Defense of the Pal fighting alongside you by (1~5)% for 5 seconds. This effect stacks up to 30 times. (Does not stack.)",
@@ -12146,6 +12414,7 @@
     },
     "food": 600,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Horus_icon_normal.webp",
     "partnerSkill": {
       "name": "Scorching Predator",
       "description": "Can be ridden as a flying mount. While in party, Ice Pals drop (40~80)% more items when defeated. (Does not stack) Technology60",
@@ -12175,6 +12444,7 @@
     },
     "food": 600,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Horus_Water_icon_normal.webp",
     "partnerSkill": {
       "name": "Tidal Predator",
       "description": "Can be ridden as a flying mount. While in party, Fire Pals drop (40~80)% more items when defeated. (Does not stack) Technology60",
@@ -12204,6 +12474,7 @@
     },
     "food": 530,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BlackGriffon_icon_normal.webp",
     "partnerSkill": {
       "name": "Modified DNA",
       "description": "Can be ridden as a flying mount. While flying, Movement Speed is increased. Enhances Dark attacks by (15~30)% while mounted. Technology47",
@@ -12245,6 +12516,7 @@
     },
     "food": 680,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_MoonQueen_icon_normal.webp",
     "partnerSkill": {
       "name": "Celestial Darkness",
       "description": "Can be ridden as a flying mount. While mounted, enhances Neutral and Dark attacks by (15~30)%. Technology53",
@@ -12295,6 +12567,7 @@
     },
     "food": 730,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SnowTigerBeastman_icon_normal.webp",
     "partnerSkill": {
       "name": "Blizzard Crash",
       "description": "Can be ridden. While mounted, delivers crushing blows with a hammer forged from Ice. Technology73",
@@ -12336,6 +12609,7 @@
     },
     "food": 620,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BlueSkyDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Azure Sovereign",
       "description": "Can be ridden as a flying mount. This Pal's Attack increases by (4~8)% for each other Dragon Pal in your party. Technology77",
@@ -12376,6 +12650,7 @@
     },
     "food": 630,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_Mothman_icon_normal.webp",
     "partnerSkill": {
       "name": "Spore Stalwart",
       "description": "While in party, when the player attacks an enemy afflicted with Ivy-Covered, the enemy explodes, dealing additional damage equal to (40~60)% of the player's attack damage. (Does not stack) Also grants immunity to the World Tree's Explosive Spores to both the player and their Pals.",
@@ -12427,6 +12702,7 @@
     },
     "food": 630,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_FlowerPrince_icon_normal.webp",
     "partnerSkill": {
       "name": "Mist Stalwart",
       "description": "When activated, the player's attacks inflict Poison (2~6). While in party, grants the player and party Pals immunity to Poison, and nullifies the effects of toxic gas in the World Tree area. (Does not stack)",
@@ -12456,6 +12732,7 @@
     },
     "food": 530,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_NightLady_icon_normal.webp",
     "partnerSkill": {
       "name": "Nightmare Iris",
       "description": "When activated, attacks targeted enemy with Nightmare Ray. When this Pal uses Nightmare Ray, it has a x(1.1~2.5) damage multiplier.",
@@ -12496,6 +12773,7 @@
     },
     "food": 530,
     "foodBars": 7,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_NightLady_Dark_icon_normal.webp",
     "partnerSkill": {
       "name": "Nightmare Stare",
       "description": "When activated, attacks targeted enemy with Nightmare Bloom. When this Pal uses Nightmare Bloom, it has a x(1.1~2.5) damage multiplier.",
@@ -12537,6 +12815,7 @@
     },
     "food": 570,
     "foodBars": 8,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_DarkMechaDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Meteor Wings",
       "description": "Can be ridden as a flying mount. While in party, damage done by Partner Skills of weapon-wielding Pals increases by (20~50)%. (Does not stack) Technology66",
@@ -12617,6 +12896,7 @@
     },
     "food": 710,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_LegendDeer_icon_normal.webp",
     "partnerSkill": {
       "name": "Sacred Barrier",
       "description": "Can be ridden. While mounted, it generates a barrier that blocks all attacks. Can triple jump while mounted. Technology70",
@@ -12657,6 +12937,7 @@
     },
     "food": 600,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_SaintCentaur_icon_normal.webp",
     "partnerSkill": {
       "name": "Holy Knight of the Firmament",
       "description": "Can be ridden. Can triple jump while mounted. Activate Spear Thrust to have Necromus stay by your side and attack enemies in tandem. Technology61",
@@ -12727,6 +13008,7 @@
     },
     "food": 600,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_BlackCentaur_icon_normal.webp",
     "partnerSkill": {
       "name": "Dark Knight of the Abyss",
       "description": "Can be ridden. Can double jump while mounted. When Twin Spears skill is activated, a Paladius in your party will appear and attack alongside you. Technology61",
@@ -12797,6 +13079,7 @@
     },
     "food": 620,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_IceHorse_icon_normal.webp",
     "partnerSkill": {
       "name": "Icy Steed",
       "description": "Can be ridden as a flying mount. While mounted, changes the player's attack type to Ice, inflict Freeze (2~6), increases Attack by (10~40)%. Technology62",
@@ -12857,6 +13140,7 @@
     },
     "food": 620,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_IceHorse_Dark_icon_normal.webp",
     "partnerSkill": {
       "name": "Black Steed",
       "description": "Can be ridden as a flying mount. While mounted, changes the player's attack type to Dark, inflict Blind (2~6), increases Attack by (10~40)%. Technology62",
@@ -12917,6 +13201,7 @@
     },
     "food": 620,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_PoseidonOrca_icon_normal.webp",
     "partnerSkill": {
       "name": "Sentinel of the Great Sea",
       "description": "While in party, it follows up the player's attacks with Water spear strikes. Can be ridden to travel on water. While mounted, it can leap high into the air over water. Technology64",
@@ -12997,6 +13282,7 @@
     },
     "food": 600,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_JetDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "Aerial Missile",
       "description": "Can be ridden as a flying mount. Can rapidly fire a missile launcher while mounted. Technology79",
@@ -13037,6 +13323,7 @@
     },
     "food": 600,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_KingWhale_icon_normal.webp",
     "partnerSkill": {
       "name": "Resonant Guardian",
       "description": "Can be ridden as a flying mount. Only 1 can be summoned to a base. While at a base, it constantly patrols the skies and bombards intruders from high above.",
@@ -13075,6 +13362,7 @@
     },
     "food": 600,
     "foodBars": 9,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/T_WorldTreeDragon_icon_normal.webp",
     "partnerSkill": {
       "name": "-",
       "description": "This Pal's abilities are still being investigated.",
@@ -13104,6 +13392,7 @@
     },
     "food": 180,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster001_icon_normal.webp",
     "partnerSkill": {
       "name": "Slime Body",
       "description": "Can be ridden. Can jump high into the air while mounted.",
@@ -13133,6 +13422,7 @@
     },
     "food": 210,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster001_Blue_icon_normal.webp",
     "partnerSkill": {
       "name": "Slime Body",
       "description": "Can be ridden. Can jump high into the air while mounted.",
@@ -13162,6 +13452,7 @@
     },
     "food": 240,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster001_Red_icon_normal.webp",
     "partnerSkill": {
       "name": "Slime Body",
       "description": "Can be ridden. Can jump high into the air while mounted.",
@@ -13191,6 +13482,7 @@
     },
     "food": 270,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster001_Purple_icon_normal.webp",
     "partnerSkill": {
       "name": "Slime Body",
       "description": "Can be ridden. Can jump high into the air while mounted.",
@@ -13220,6 +13512,7 @@
     },
     "food": 300,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster001_Pink_icon_normal.webp",
     "partnerSkill": {
       "name": "Slime Body",
       "description": "Can be ridden. Can jump high into the air while mounted.",
@@ -13249,6 +13542,7 @@
     },
     "food": 330,
     "foodBars": 3,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster001_Rainbow_icon_normal.webp",
     "partnerSkill": {
       "name": "Slime Body",
       "description": "Can be ridden. Can jump high into the air while mounted.",
@@ -13278,6 +13572,7 @@
     },
     "food": 180,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster002_icon_normal.webp",
     "partnerSkill": {
       "name": "Enchant",
       "description": "While in party, Dark Pals drop (40~80)% more items when defeated. (Does not stack)",
@@ -13307,6 +13602,7 @@
     },
     "food": 220,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster003_icon_normal.webp",
     "partnerSkill": {
       "name": "Bat Backup",
       "description": "While in party, appears near the player. Automatically picks up nearby items.",
@@ -13336,6 +13632,7 @@
     },
     "food": 220,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaMonster003_Purple_icon_normal.webp",
     "partnerSkill": {
       "name": "Bat Backup",
       "description": "While in party, appears near the player. Automatically picks up nearby items.",
@@ -13365,6 +13662,7 @@
     },
     "food": 240,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaBoss001_icon_normal.webp",
     "partnerSkill": {
       "name": "Mad Eye Lunge",
       "description": "When activated, Eye of Cthulhu charges and attacks targeted enemy.",
@@ -13405,6 +13703,7 @@
     },
     "food": 220,
     "foodBars": 2,
+    "icon": "https://cdn.paldb.cc/image/Pal/Texture/PalIcon/Normal/Yakushima/T_YakushimaBoss001_Small_icon_normal.webp",
     "partnerSkill": {
       "name": "Demonic Sight",
       "description": "While in party, increases Attack of Dark Pals by (15~30)%. (Does not stack)",

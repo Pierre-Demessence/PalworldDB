@@ -28,6 +28,8 @@ export interface Pal {
   food: number;
   /** Food-meter bar count (1-10), secondary display metric. */
   foodBars: number;
+  /** paldb pal icon URL (from the page's og:image), if parsed. */
+  icon?: string;
   /** Partner skill (absent for the rare pal with none parsed). */
   partnerSkill?: PartnerSkill;
 }

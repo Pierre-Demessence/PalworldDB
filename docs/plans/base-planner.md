@@ -193,6 +193,29 @@ shows naive counts plus this feasibility flag; auto planner optimizes over it.
   auto-placed (auto-placing conflicts with a *manual* planner); revisit for the
   auto planner.
 
+### Phase 2.5 — planner UX overhaul
+
+- [x] Scrape each pal's icon (`og:image`) into `pals.json`; add `Pal.icon`.
+- [x] `PalIcon` component — circular 64×64 pal image.
+- [x] Replace the add-pal dropdowns with a left-hand pal list (Multi-Job style)
+  showing icon + name + per-selected-job suitability, split into sections so the
+  **+1 buff pals** and **utility pals** are easy to find separately from workers.
+- [x] Base slots as a 64×64 grid — empty or filled with the pal icon.
+- [x] Drag-and-drop a pal from the list into a slot (keep click-to-add as a
+  fallback); remove from a slot on click.
+
+### Phase 2.6 — planner layout pass
+
+- [x] Merge job-select + min into one game-style 2×6 "work needed" table
+  (`[icon] [name] <amount>`, 0 = not wanted) on the right.
+- [x] Fold max-pals into the "Slots N / M" header with inc/dec arrows.
+- [x] Empty slots rendered as a circle with a `+`.
+- [x] Left pal list as a wider sortable table: work icons in a clickable header
+  row (sort by column), no per-row pal name/work-icons; +1 and Utility groups
+  first and collapsible (collapsed by default), Workers expanded.
+- [x] Left table reflects placed +1 buff pals (levels rise live) and colors job
+  levels green at ≥10; planner page widened (`app-wide` 1400px). E2E-verified.
+
 ### Phase 3 — auto planner
 
 - [ ] Optimization over the shared config (lowest-food feasible set).

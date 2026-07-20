@@ -66,6 +66,7 @@ interface Pal {
   work: Record<string, number>;
   food: number;
   foodBars: number;
+  icon?: string;
   partnerSkill?: PartnerSkill;
 }
 
@@ -197,6 +198,12 @@ function parseFood(html: string): { food: number; foodBars: number } {
   return { food, foodBars };
 }
 
+/** The pal's icon URL from the page's og:image meta tag. */
+function parseIcon(html: string): string | undefined {
+  const $ = load(html);
+  return $('meta[property="og:image"]').attr('content')?.trim() || undefined;
+}
+
 /**
  * Parse the pal's Partner Skill card: the name, its collapsed description, and the
  * machine-readable effect keys with their per-level values (levels 1..5 = 0★..4★).
@@ -263,11 +270,12 @@ async function main(): Promise<void> {
     const html = await fetchCached(`${BASE}${pal.slug}`, join(CACHE_DIR, 'pal', `${pal.slug}.html`));
     const { food, foodBars } = parseFood(html);
     const partnerSkill = parsePartnerSkill(html);
+    const icon = parseIcon(html);
     if (food === 0)
       console.warn(`  ! no Food stat parsed for ${pal.slug}`);
     if ((index + 1) % 25 === 0)
       console.log(`  fetched ${index + 1}/${base.length}`);
-    return { ...pal, food, foodBars, partnerSkill } satisfies Pal;
+    return { ...pal, food, foodBars, icon, partnerSkill } satisfies Pal;
   });
 
   mkdirSync(dirname(OUT), { recursive: true });

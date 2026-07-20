@@ -1,4 +1,4 @@
-import type { ChangeEvent, ReactElement } from 'react';
+import type { DragEvent, ReactElement } from 'react';
 import type { PlannerConfig } from '@/domain/basePlanner';
 import type { Pal } from '@/domain/types';
 import type { WorkName } from '@/domain/works';
@@ -6,9 +6,11 @@ import type { WorkName } from '@/domain/works';
 import { useMemo, useState } from 'react';
 
 import { PalDetail } from '@/components/PalDetail';
+import { PalIcon } from '@/components/PalIcon';
 import { WorkIcon } from '@/components/WorkIcon';
 import { pals } from '@/data/pals';
 import { planBase } from '@/domain/basePlanner';
+import { maxSuitability } from '@/domain/condensation';
 import { baseEffects, workBuff } from '@/domain/partnerSkills';
 import { WORK_LABELS, WORK_NAMES } from '@/domain/works';
 
@@ -21,16 +23,31 @@ const CATEGORY_LABELS: Record<string, string> = {
   'breeding-speed': 'Breeding speed',
 };
 
-const bySlug = new Map(pals.map(pal => [pal.slug, pal]));
-const utilityPals = pals.filter(pal => baseEffects(pal).some(effect => effect.category !== 'work-boost'));
+type SortKey = WorkName | 'food';
 
-/** Short human tag for a pal's partner skill, shown in the roster. */
+const bySlug = new Map(pals.map(pal => [pal.slug, pal]));
+const maxSuit = new Map(pals.map(pal => [pal.slug, maxSuitability(pal.work)]));
+const buffPalsAll = pals.filter(pal => workBuff(pal) !== null);
+const utilityPalsAll = pals
+  .filter(pal => workBuff(pal) === null && baseEffects(pal).some(effect => effect.category !== 'work-boost'))
+  .sort((a, b) => a.name.localeCompare(b.name));
+const buffSlugs = new Set(buffPalsAll.map(pal => pal.slug));
+const utilitySlugs = new Set(utilityPalsAll.map(pal => pal.slug));
+
+/** Display suitability at 4★ (no buff), from the precomputed condensation map. */
+function displayLevel(pal: Pal, work: WorkName): number {
+  if (pal.work[work] < 1)
+    return 0;
+  return Math.min(10, maxSuit.get(pal.slug)?.[work] ?? 0);
+}
+
+/** Short human tag for a pal's partner skill. */
 function skillTag(pal: Pal): string {
   const buff = workBuff(pal);
   if (buff)
     return `+1 ${WORK_LABELS[buff]}`;
   const util = baseEffects(pal).find(effect => effect.category !== 'work-boost');
-  return util ? CATEGORY_LABELS[util.category] ?? util.category : '—';
+  return util ? CATEGORY_LABELS[util.category] ?? util.category : '';
 }
 
 export function BasePlanner(): ReactElement {
@@ -38,6 +55,8 @@ export function BasePlanner(): ReactElement {
   const [jobMins, setJobMins] = useState<Partial<Record<WorkName, number>>>({});
   const [placed, setPlaced] = useState<Pal[]>([]);
   const [detail, setDetail] = useState<Pal | null>(null);
+  const [sort, setSort] = useState<{ key: SortKey; dir: 'asc' | 'desc' } | null>(null);
+  const [collapsed, setCollapsed] = useState<Record<string, boolean>>({ buffs: true, utility: true, workers: false });
 
   const selectedJobs = useMemo(() => WORK_NAMES.filter(work => jobMins[work] !== undefined), [jobMins]);
 
@@ -47,173 +66,260 @@ export function BasePlanner(): ReactElement {
   );
   const result = useMemo(() => planBase(config, placed), [config, placed]);
 
-  const workerPool = useMemo(() => {
-    const pool = selectedJobs.length === 0
-      ? pals
-      : pals.filter(pal => selectedJobs.some(work => pal.work[work] >= 1));
-    return [...pool].sort((a, b) => a.name.localeCompare(b.name));
+  const buffPals = useMemo(
+    () => [...buffPalsAll].sort((a, b) => {
+      const aSel = selectedJobs.includes(workBuff(a) as WorkName) ? 0 : 1;
+      const bSel = selectedJobs.includes(workBuff(b) as WorkName) ? 0 : 1;
+      return aSel - bSel || a.name.localeCompare(b.name);
+    }),
+    [selectedJobs],
+  );
+
+  const workerPals = useMemo(() => {
+    if (selectedJobs.length === 0)
+      return [];
+    return pals
+      .filter(pal => !buffSlugs.has(pal.slug) && !utilitySlugs.has(pal.slug) && selectedJobs.some(work => pal.work[work] >= 1))
+      .sort((a, b) => a.name.localeCompare(b.name));
   }, [selectedJobs]);
 
-  const toggleJob = (work: WorkName): void => {
+  const buffedSet = new Set(result.buffedJobs);
+  /** 4★ level including the base's active +1 (from placed buff pals), capped at 10. */
+  const levelOf = (pal: Pal, work: WorkName): number => {
+    const base = displayLevel(pal, work);
+    return base === 0 ? 0 : Math.min(10, base + (buffedSet.has(work) ? 1 : 0));
+  };
+
+  const sortGroup = (list: Pal[], groupId: string): Pal[] => {
+    if (sort) {
+      const value = (pal: Pal): number => (sort.key === 'food' ? pal.food : levelOf(pal, sort.key));
+      const dir = sort.dir === 'desc' ? -1 : 1;
+      return [...list].sort((a, b) => dir * (value(a) - value(b)) || a.name.localeCompare(b.name));
+    }
+    if (groupId === 'workers' && selectedJobs.length > 0) {
+      const best = (pal: Pal): number => Math.max(...selectedJobs.map(work => levelOf(pal, work)));
+      return [...list].sort((a, b) => best(b) - best(a) || a.name.localeCompare(b.name));
+    }
+    return list;
+  };
+
+  const clickSort = (key: SortKey): void => {
+    setSort(prev => (prev?.key === key ? { key, dir: prev.dir === 'desc' ? 'asc' : 'desc' } : { key, dir: 'desc' }));
+  };
+
+  const sortArrow = (key: SortKey): string => (sort?.key === key ? (sort.dir === 'desc' ? ' ▼' : ' ▲') : '');
+
+  const setAmount = (work: WorkName, amount: number): void => {
     setJobMins((prev) => {
       const next = { ...prev };
-      if (next[work] === undefined)
-        next[work] = 1;
-      else
+      const clamped = Math.min(maxPals, amount);
+      if (clamped <= 0)
         delete next[work];
+      else
+        next[work] = clamped;
       return next;
     });
+    if (Math.min(maxPals, amount) <= 0)
+      setSort(prev => (prev?.key === work ? null : prev));
   };
 
-  const setMin = (work: WorkName, min: number): void => {
-    setJobMins(prev => ({ ...prev, [work]: Math.max(1, Math.min(maxPals, min)) }));
-  };
-
-  const addPal = (event: ChangeEvent<HTMLSelectElement>): void => {
-    const pal = bySlug.get(event.target.value);
-    if (pal)
-      setPlaced(prev => [...prev, pal]);
-    event.target.value = '';
+  const addPal = (pal: Pal): void => {
+    setPlaced(prev => (prev.length < maxPals ? [...prev, pal] : prev));
   };
 
   const removeAt = (index: number): void => {
     setPlaced(prev => prev.filter((_, i) => i !== index));
   };
 
+  const onSlotDrop = (event: DragEvent): void => {
+    event.preventDefault();
+    const pal = bySlug.get(event.dataTransfer.getData('text/plain'));
+    if (pal)
+      addPal(pal);
+  };
+
+  const slotCount = Math.max(maxPals, placed.length);
+  const atCapacity = placed.length >= maxPals;
+  const colSpan = 2 + selectedJobs.length + 1;
+
+  const groups: { id: string; title: string; pals: Pal[]; tag: boolean }[] = [
+    { id: 'buffs', title: '+1 Job buffs', pals: buffPals, tag: true },
+    { id: 'utility', title: 'Utility pals', pals: utilityPalsAll, tag: true },
+    { id: 'workers', title: 'Workers', pals: workerPals, tag: false },
+  ];
+
+  const renderPalRow = (pal: Pal, tag: boolean): ReactElement => (
+    <tr key={pal.slug}>
+      <td className="pal-cell">
+        <button
+          type="button"
+          className="pal-grab"
+          draggable={!atCapacity}
+          onDragStart={event => event.dataTransfer.setData('text/plain', pal.slug)}
+          onClick={() => addPal(pal)}
+          disabled={atCapacity}
+          title={atCapacity ? 'Base is full' : `Add ${pal.name}`}
+          aria-label={pal.name}
+        >
+          <PalIcon pal={pal} size={36} alt="" />
+        </button>
+      </td>
+      <td className="tag-cell muted">{tag ? skillTag(pal) : ''}</td>
+      {selectedJobs.map((work) => {
+        const value = levelOf(pal, work);
+        return (
+          <td key={work} className={value >= 10 ? 'num hit' : 'num'}>{value > 0 ? value : '·'}</td>
+        );
+      })}
+      <td className="num">{pal.food}</td>
+    </tr>
+  );
+
   return (
     <>
       <header className="app-header">
         <h1>Base Planner</h1>
         <p className="subtitle">
-          Pick the jobs your base needs, place pals into slots, and see food, coverage, and
-          partner-skill buffs. Suitabilities assume full 4★ condensation.
+          Set how many workers each job needs, then drag pals into the slots. Coverage assumes full
+          4★ condensation; the +1 job buffs apply only when that buff pal is placed.
         </p>
-
-        <div className="controls">
-          <label className="control">
-            <span>Max pals</span>
-            <input
-              type="number"
-              min={1}
-              max={50}
-              value={maxPals}
-              onChange={event => setMaxPals(Math.min(50, Math.max(1, Number(event.target.value) || 1)))}
-            />
-          </label>
-        </div>
-
-        <div className="chips">
-          {WORK_NAMES.map(work => (
-            <button
-              key={work}
-              type="button"
-              className={jobMins[work] !== undefined ? 'chip active' : 'chip'}
-              aria-pressed={jobMins[work] !== undefined}
-              onClick={() => toggleJob(work)}
-            >
-              <WorkIcon work={work} />
-              {WORK_LABELS[work]}
-            </button>
-          ))}
-        </div>
-
-        {selectedJobs.length > 0 && (
-          <div className="job-mins">
-            {selectedJobs.map(work => (
-              <div key={work} className="job-min">
-                <WorkIcon work={work} />
-                <span className="job-min-label">{WORK_LABELS[work]}</span>
-                <div className="stepper">
-                  <button type="button" onClick={() => setMin(work, (jobMins[work] ?? 1) - 1)} aria-label={`Fewer ${WORK_LABELS[work]}`}>−</button>
-                  <span className="num">{jobMins[work]}</span>
-                  <button type="button" onClick={() => setMin(work, (jobMins[work] ?? 1) + 1)} aria-label={`More ${WORK_LABELS[work]}`}>+</button>
-                </div>
-              </div>
-            ))}
-          </div>
-        )}
       </header>
 
-      <section className="panel roster-panel">
-        <div className="roster-pickers">
-          <label className="control">
-            <span>Add worker</span>
-            <select defaultValue="" onChange={addPal}>
-              <option value="" disabled>Select a pal…</option>
-              {workerPool.map(pal => (
-                <option key={pal.slug} value={pal.slug}>{pal.name}</option>
-              ))}
-            </select>
-          </label>
-          <label className="control">
-            <span>Add utility pal</span>
-            <select defaultValue="" onChange={addPal}>
-              <option value="" disabled>Select a pal…</option>
-              {utilityPals.map(pal => (
-                <option key={pal.slug} value={pal.slug}>
-                  {pal.name}
-                  {' — '}
-                  {skillTag(pal)}
-                </option>
-              ))}
-            </select>
-          </label>
-          <span className={result.overCapacity ? 'slots over' : 'slots'}>
-            {result.slotsUsed}
-            {' / '}
-            {maxPals}
-            {' slots'}
-          </span>
-        </div>
-
-        {placed.length === 0
-          ? <p className="empty">No pals placed yet. Add workers or utility pals above.</p>
-          : (
-              <ul className="roster">
-                {placed.map((pal, index) => (
-                  <li key={`${pal.slug}-${index}`} className="roster-item">
-                    <button type="button" className="link-button" onClick={() => setDetail(pal)}>{pal.name}</button>
-                    <span className="muted">{skillTag(pal)}</span>
-                    <span className="num roster-food">{pal.food}</span>
-                    <button type="button" className="remove" onClick={() => removeAt(index)} aria-label={`Remove ${pal.name}`}>✕</button>
-                  </li>
+      <div className="planner-layout">
+        <section className="panel pal-list">
+          <table className="pal-table">
+            <thead>
+              <tr>
+                <th aria-label="Pal" />
+                <th aria-label="Partner skill" />
+                {selectedJobs.map(work => (
+                  <th key={work} className="num sortable">
+                    <button type="button" onClick={() => clickSort(work)} aria-label={`Sort by ${WORK_LABELS[work]}`} title={`Sort by ${WORK_LABELS[work]}`}>
+                      <WorkIcon work={work} />
+                      {sortArrow(work)}
+                    </button>
+                  </th>
                 ))}
-              </ul>
-            )}
-      </section>
+                <th className="num sortable">
+                  <button type="button" onClick={() => clickSort('food')} title="Sort by Food">
+                    Food
+                    {sortArrow('food')}
+                  </button>
+                </th>
+              </tr>
+            </thead>
+            {groups.map(group => (
+              <tbody key={group.id}>
+                <tr className="group-head">
+                  <th colSpan={colSpan}>
+                    <button type="button" onClick={() => setCollapsed(prev => ({ ...prev, [group.id]: !prev[group.id] }))}>
+                      {collapsed[group.id] ? '▸' : '▾'}
+                      {' '}
+                      {group.title}
+                      {' '}
+                      <span className="muted">
+                        (
+                        {group.pals.length}
+                        )
+                      </span>
+                    </button>
+                  </th>
+                </tr>
+                {!collapsed[group.id] && (
+                  group.id === 'workers' && selectedJobs.length === 0
+                    ? (
+                        <tr>
+                          <td colSpan={colSpan} className="empty">Set a job amount to list workers.</td>
+                        </tr>
+                      )
+                    : sortGroup(group.pals, group.id).map(pal => renderPalRow(pal, group.tag))
+                )}
+              </tbody>
+            ))}
+          </table>
+        </section>
 
-      <section className="panel calculator">
-        <div className="summary">
-          <div className="calc-result">
-            <div className="muted">Food (raw → adjusted)</div>
-            <div className="big">
-              {result.rawFood}
-              {result.hungerReductionPct > 0 && (
-                <>
-                  {' → '}
-                  {result.adjustedFood}
-                  <span className="muted">
-                    {' (−'}
-                    {result.hungerReductionPct}
-                    % hunger)
-                  </span>
-                </>
-              )}
+        <aside className="planner-side">
+          <div className="work-needed">
+            {WORK_NAMES.map((work) => {
+              const amount = jobMins[work] ?? 0;
+              return (
+                <div key={work} className={amount > 0 ? 'wn-cell active' : 'wn-cell'}>
+                  <WorkIcon work={work} />
+                  <span className="wn-label">{WORK_LABELS[work]}</span>
+                  <div className="stepper">
+                    <button type="button" onClick={() => setAmount(work, amount - 1)} aria-label={`Fewer ${WORK_LABELS[work]}`}>−</button>
+                    <span className="num">{amount}</span>
+                    <button type="button" onClick={() => setAmount(work, amount + 1)} aria-label={`More ${WORK_LABELS[work]}`}>+</button>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          <div className="slots-head">
+            <span>Slots</span>
+            <div className="stepper">
+              <button type="button" onClick={() => setMaxPals(prev => Math.max(1, prev - 1))} aria-label="Fewer slots">−</button>
+              <span className={result.overCapacity ? 'num over' : 'num'}>
+                {result.slotsUsed}
+                {' / '}
+                {maxPals}
+              </span>
+              <button type="button" onClick={() => setMaxPals(prev => Math.min(50, prev + 1))} aria-label="More slots">+</button>
             </div>
           </div>
-          <div className="calc-result">
-            <div className="muted">Coverage</div>
-            <div className={result.feasible && selectedJobs.length > 0 ? 'big ok' : 'big'}>
-              {selectedJobs.length === 0
-                ? 'No jobs selected'
-                : result.feasible ? 'All jobs covered' : `${result.unmetJobs.length} job(s) short`}
+
+          <div className="slots" onDragOver={event => event.preventDefault()} onDrop={onSlotDrop}>
+            {Array.from({ length: slotCount }, (_, index) => {
+              const pal = placed[index];
+              if (!pal)
+                return <div key={`empty-${index}`} className="slot slot-empty"><span aria-hidden="true">+</span></div>;
+              return (
+                <div key={`${pal.slug}-${index}`} className={index >= maxPals ? 'slot filled over' : 'slot filled'}>
+                  <button type="button" className="slot-pal" onClick={() => setDetail(pal)} title={pal.name}>
+                    <PalIcon pal={pal} size={64} />
+                  </button>
+                  <button type="button" className="slot-remove" onClick={() => removeAt(index)} aria-label={`Remove ${pal.name}`}>✕</button>
+                </div>
+              );
+            })}
+          </div>
+
+          <div className="summary">
+            <div className="calc-result">
+              <div className="muted">Food (raw → adjusted)</div>
+              <div className="big">
+                {result.rawFood}
+                {result.hungerReductionPct > 0 && (
+                  <>
+                    {' → '}
+                    {result.adjustedFood}
+                    <span className="muted">
+                      {' (−'}
+                      {result.hungerReductionPct}
+                      %)
+                    </span>
+                  </>
+                )}
+              </div>
+            </div>
+            <div className="calc-result">
+              <div className="muted">Coverage</div>
+              <div className={result.feasible && selectedJobs.length > 0 ? 'big ok' : 'big'}>
+                {selectedJobs.length === 0
+                  ? 'No jobs'
+                  : result.feasible ? 'All covered' : `${result.unmetJobs.length} short`}
+              </div>
             </div>
           </div>
-        </div>
+        </aside>
+      </div>
 
-        {selectedJobs.length > 0 && (
+      {selectedJobs.length > 0 && (
+        <section className="panel results">
           <table className="worker-table">
-            <caption>Per-job coverage at Lv 10 (values are 4★ + active buffs)</caption>
+            <caption>Per-job coverage at Lv 10 (4★ + active buffs)</caption>
             <thead>
               <tr>
                 <th scope="col">Job</th>
@@ -248,60 +354,61 @@ export function BasePlanner(): ReactElement {
               ))}
             </tbody>
           </table>
-        )}
 
-        {(result.overCapacity || result.unmetJobs.length > 0 || result.duplicates.length > 0) && (
-          <ul className="warnings">
-            {result.overCapacity && (
-              <li>
-                Roster has
-                {' '}
-                {result.slotsUsed}
-                {' pals but max is '}
-                {maxPals}
-                .
-              </li>
-            )}
-            {result.unmetJobs.length > 0 && (
-              <li>
-                Not enough distinct Lv-10 pals for:
-                {' '}
-                {result.unmetJobs.map(work => WORK_LABELS[work]).join(', ')}
-                .
-              </li>
-            )}
-            {result.duplicates.map(dup => (
-              <li key={dup.skillName}>
-                “
-                {dup.skillName}
-                ” is on
-                {' '}
-                {dup.count}
-                {' pals but does not stack — '}
-                {dup.count - 1}
-                {' wasted.'}
-              </li>
-            ))}
-          </ul>
-        )}
-        {result.utilities.length > 0 && (
-          <div className="utilities">
-            <h3>Active utility buffs</h3>
-            <ul>
-              {result.utilities.map((util, index) => (
-                <li key={`${util.skillName}-${util.category}-${index}`}>
-                  <strong>{CATEGORY_LABELS[util.category] ?? util.category}</strong>
-                  {': '}
-                  {util.value > 0 ? `+${util.value}` : util.value}
-                  % (
-                  {util.palName}
-                  )
+          {(result.overCapacity || result.unmetJobs.length > 0 || result.duplicates.length > 0) && (
+            <ul className="warnings">
+              {result.overCapacity && (
+                <li>
+                  Roster has
+                  {' '}
+                  {result.slotsUsed}
+                  {' pals but max is '}
+                  {maxPals}
+                  .
+                </li>
+              )}
+              {result.unmetJobs.length > 0 && (
+                <li>
+                  Not enough distinct Lv-10 pals for:
+                  {' '}
+                  {result.unmetJobs.map(work => WORK_LABELS[work]).join(', ')}
+                  .
+                </li>
+              )}
+              {result.duplicates.map(dup => (
+                <li key={dup.skillName}>
+                  “
+                  {dup.skillName}
+                  ” is on
+                  {' '}
+                  {dup.count}
+                  {' pals but does not stack — '}
+                  {dup.count - 1}
+                  {' wasted.'}
                 </li>
               ))}
             </ul>
-          </div>
-        )}
-      </section>
+          )}
+
+          {result.utilities.length > 0 && (
+            <div className="utilities">
+              <h3>Active utility buffs</h3>
+              <ul>
+                {result.utilities.map((util, index) => (
+                  <li key={`${util.skillName}-${util.category}-${index}`}>
+                    <strong>{CATEGORY_LABELS[util.category] ?? util.category}</strong>
+                    {': '}
+                    {util.value > 0 ? `+${util.value}` : util.value}
+                    % (
+                    {util.palName}
+                    )
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </section>
+      )}
 
       {detail && <PalDetail pal={detail} onClose={() => setDetail(null)} />}
     </>

@@ -16,6 +16,7 @@
    - the numeric **Food** stat — first `.d-flex.justify-content-between` row whose
      label is `Food` and whose value cell is numeric
    - the **food-meter bar** count — number of `img[src*="T_Icon_foodamount_on"]`
+   - the **pal icon** URL — the page's `meta[property="og:image"]` content
    - the **partner skill** — the `h5.card-title` name (`Partner Skill: <name>`),
      its collapsed description, and every effect key/value from the adjacent
      values table (`table.table` with a `level`/`value` header; levels 1..5 map

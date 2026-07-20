@@ -44,7 +44,7 @@ export function App(): ReactElement {
   const route = useHashRoute();
 
   return (
-    <main className="app">
+    <main className={route === 'planner' ? 'app app-wide' : 'app'}>
       <nav className="topnav">
         <span className="brand">PalworldDB</span>
         <a href="#/" className={route === 'worker' ? 'active' : undefined}>Best Worker</a>
