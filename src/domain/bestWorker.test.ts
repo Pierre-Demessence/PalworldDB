@@ -3,7 +3,7 @@ import type { Pal } from './types';
 import type { WorkMap } from './works';
 
 import { describe, expect, it } from 'vitest';
-import { bestWorker, rankMultiWorkers, rankWorkers } from './bestWorker';
+import { bestWorker, rankMultiWorkers, rankOverall, rankWorkers } from './bestWorker';
 import { WORK_NAMES } from './works';
 
 function work(partial: Partial<WorkMap>): WorkMap {
@@ -140,5 +140,30 @@ describe('rankMultiWorkers', () => {
     const [row] = rankMultiWorkers(one, ['Mining', 'Handiwork'], false);
     expect(row.reachesAll).toBe(true);
     expect(row.minStars).toBe(3);
+  });
+});
+
+describe('rankOverall', () => {
+  it('scores a single-skill pal capped at 10', () => {
+    const [row] = rankOverall([pal('M', 100, { Mining: 9 })], false);
+    expect(row.score).toBe(10); // 4★ Mining = 13, capped at 10
+    expect(row.minStars).toBe(1); // base 9 → 10 after 1 star
+  });
+
+  it('ranks highest total first and all-zero last', () => {
+    const list = [
+      pal('Zero', 50, {}),
+      pal('Mono', 100, { Mining: 9 }),
+      pal('Versa', 200, { Mining: 9, Handiwork: 9, Gathering: 9 }),
+    ];
+    const names = rankOverall(list, false).map(r => r.pal.name);
+    expect(names[0]).toBe('Versa');
+    expect(names.at(-1)).toBe('Zero');
+    expect(rankOverall([pal('Zero', 50, {})], false)[0].score).toBe(0);
+  });
+
+  it('breaks score ties by lowest food', () => {
+    const list = [pal('Hungry', 500, { Mining: 9 }), pal('Light', 100, { Mining: 9 })];
+    expect(rankOverall(list, false).map(r => r.pal.name)).toEqual(['Light', 'Hungry']);
   });
 });

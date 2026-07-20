@@ -20,7 +20,7 @@ design into `docs/plans/`.
   tie-breaker after Food in the worker ranking.
 - [x] **Multi-job selection** — pick several jobs and find pals that hit Lv 10 across
   all of them at once (own page), ranked by lowest Food then fewest stars.
-- [ ] **Best overall pal** — rank all pals by the sum of their work suitabilities
+- [x] **Best overall pal** — rank all pals by the sum of their work suitabilities
   (each capped at 10), using the same tie-breaks as the worker ranking (lowest Food,
   then fewest stars). A "jack of all trades" ranking.
 - [ ] **Search / filter** — by name or element, plus "reaches 10 in any job"; and

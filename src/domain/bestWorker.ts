@@ -1,7 +1,8 @@
 import type { Pal } from './types';
-import type { WorkName } from './works';
+import type { WorkMap, WorkName } from './works';
 
 import { suitabilitiesByRank } from './condensation';
+import { WORK_NAMES } from './works';
 
 /** Cumulative pals to fuse to reach each star (0★..4★): 4/8/12/24 per rank-up. */
 const FUSE_COST = [0, 4, 12, 24, 48] as const;
@@ -161,4 +162,51 @@ export function rankMultiWorkers(pals: Pal[], works: WorkName[], buff: boolean):
       return a.minStars - b.minStars;
     return a.pal.name.localeCompare(b.pal.name);
   });
+}
+
+export interface OverallRanking {
+  pal: Pal;
+  /** Sum of the pal's work suitabilities at 4★ (+buff), each capped at 10. */
+  score: number;
+  /** Fewest stars to reach that score. */
+  minStars: number;
+  fuseCost: number;
+}
+
+/**
+ * Rank all pals by total work capability — the sum of their suitabilities at full
+ * condensation (each capped at 10; buff adds +1 to owned works). A "jack of all
+ * trades" ranking. Sorted by score desc, then lowest Food, then fewest stars.
+ */
+export function rankOverall(pals: Pal[], buff: boolean): OverallRanking[] {
+  const bonus = buff ? 1 : 0;
+
+  const scoreOf = (pal: Pal, snapshot: WorkMap): number =>
+    WORK_NAMES.reduce(
+      (sum, work) => sum + (pal.work[work] >= 1 ? Math.min(10, snapshot[work] + bonus) : 0),
+      0,
+    );
+
+  return pals
+    .map((pal) => {
+      const ranks = suitabilitiesByRank(pal.work);
+      const score = scoreOf(pal, ranks[ranks.length - 1]);
+      let minStars = ranks.length - 1;
+      for (let star = 0; star < ranks.length; star += 1) {
+        if (scoreOf(pal, ranks[star]) >= score) {
+          minStars = star;
+          break;
+        }
+      }
+      return { pal, score, minStars, fuseCost: FUSE_COST[minStars] };
+    })
+    .sort((a, b) => {
+      if (a.score !== b.score)
+        return b.score - a.score;
+      if (a.pal.food !== b.pal.food)
+        return a.pal.food - b.pal.food;
+      if (a.minStars !== b.minStars)
+        return a.minStars - b.minStars;
+      return a.pal.name.localeCompare(b.pal.name);
+    });
 }

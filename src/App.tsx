@@ -4,9 +4,10 @@ import { useEffect, useState } from 'react';
 
 import { CakeCalculator } from '@/components/CakeCalculator';
 import { MultiJobCalculator } from '@/components/MultiJobCalculator';
+import { OverallCalculator } from '@/components/OverallCalculator';
 import { WorkerCalculator } from '@/components/WorkerCalculator';
 
-type Route = 'worker' | 'multi' | 'cakes';
+type Route = 'worker' | 'multi' | 'overall' | 'cakes';
 
 function useHashRoute(): Route {
   const [hash, setHash] = useState(() => window.location.hash);
@@ -19,6 +20,8 @@ function useHashRoute(): Route {
     return 'cakes';
   if (hash.startsWith('#/multi'))
     return 'multi';
+  if (hash.startsWith('#/overall'))
+    return 'overall';
   return 'worker';
 }
 
@@ -27,6 +30,8 @@ function pageFor(route: Route): ReactElement {
     return <CakeCalculator />;
   if (route === 'multi')
     return <MultiJobCalculator />;
+  if (route === 'overall')
+    return <OverallCalculator />;
   return <WorkerCalculator />;
 }
 
@@ -39,6 +44,7 @@ export function App(): ReactElement {
         <span className="brand">PalworldDB</span>
         <a href="#/" className={route === 'worker' ? 'active' : undefined}>Best Worker</a>
         <a href="#/multi" className={route === 'multi' ? 'active' : undefined}>Multi-Job</a>
+        <a href="#/overall" className={route === 'overall' ? 'active' : undefined}>Overall</a>
         <a href="#/cakes" className={route === 'cakes' ? 'active' : undefined}>Cake Calculator</a>
       </nav>
 
