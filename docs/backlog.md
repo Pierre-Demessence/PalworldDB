@@ -38,21 +38,19 @@ target pal.
 **Mechanics (from Pierre):**
 
 - 2 pals in a Breeding Farm + 1 cake → 1 egg.
-- A specific (better) cake type → 2 eggs per cycle instead of 1. _[TODO: confirm which cake]_
-- **Grintale** in the team → 50–75% chance (scales with Grintale's rank) to get 2 eggs
-  when collecting. _[TODO: exact % per Grintale rank 0–4]_
+- **Vegetable Cake** → 2 eggs per cycle (guaranteed); normal Cake → 1.
+- **Grintale** in the team → double-egg chance by rank: **50 / 55 / 60 / 65 / 75%** (0★–4★).
 - Fusing counts per rank-up: **4 / 8 / 12 / 24** pals → **48 total** for 0★→4★.
 
-**Config (planned):**
+**Status: [x] implemented (v1)** — `src/domain/breeding.ts` + `CakeCalculator`.
+Model: expected eggs/cake = baseEggs (1 or 2) × (1 + Grintale chance);
+cakes = ceil(pals ÷ eggs/cake). 1 egg assumed = 1 usable same-species pal.
 
-- Pals needed (default **48** = full rank-up; adjustable for partial goals).
-- Cake type (1 vs 2 eggs), Grintale present + rank, expected eggs-per-cake.
-- Output: approximate cakes needed (and optionally the ingredient totals per cake).
-  _[TODO: cake recipe / ingredient list]_
+**Resolved decisions:**
 
-**Open questions to resolve before building:**
+1. Vegetable Cake yields 2 eggs (guaranteed).
+2. Grintale double-egg chance per rank: 50 / 55 / 60 / 65 / 75%.
+3. Yes — 1 egg = 1 usable pal of the target species (no gender/hatch modeling).
+4. Ingredient totals: deferred (not in v1).
 
-1. Which cake recipe yields 2 eggs instead of 1?
-2. Exact Grintale double-egg chance per rank (0–4)?
-3. Is 1 egg always 1 pal of the target species (same-species breeding → same species)?
-4. Should cake ingredient totals (flour, milk, eggs, honey, berries) be included?
+**Possible follow-ups:** cake ingredient totals; per-pal integration (use that pal's min-stars as the pals-needed default).

@@ -2,16 +2,20 @@
 
 - `src/`
   - `main.tsx` — React entry; mounts `<App/>` into `#root`; imports `index.css`.
-  - `App.tsx` — top-level UI: job selector, buff/reachers toggles, two panels.
+  - `App.tsx` — hash-routed shell + top nav (`#/` Best Worker, `#/cakes` Cake Calculator).
   - `index.css` — global dark theme.
   - `components/`
+    - `WorkerCalculator.tsx` — the best-worker page (job selector, toggles, both tables, detail modal).
     - `OverviewTable.tsx` — best worker per job (click a row to select that job).
-    - `WorkerTable.tsx` — ranked pals for the selected job.
+    - `WorkerTable.tsx` — ranked pals for the selected job (base / 4★ / reach / To-10 / food).
+    - `PalDetail.tsx` — modal: a pal's suitabilities across ranks 0★–4★ + condensation path.
+    - `CakeCalculator.tsx` — breeding "cakes needed to rank up" page.
   - `domain/` — pure, unit-tested logic (no React):
     - `works.ts` — the 12 works, key order, tie-break priority, display labels.
     - `types.ts` — the `Pal` interface.
-    - `condensation.ts` — Pal Condensation rules → suitabilities per rank (`suitabilitiesByRank`, `maxSuitability`).
-    - `bestWorker.ts` — `rankWorkers` / `bestWorker` (reach-10 filter + lowest-Food sort).
+    - `condensation.ts` — Pal Condensation rules → per-rank suitabilities (`suitabilitiesByRank`, `maxSuitability`, `condensationPath`).
+    - `bestWorker.ts` — `rankWorkers` / `bestWorker` (reach-10 filter, lowest-Food + fewest-stars sort, min-stars/fuse-cost).
+    - `breeding.ts` — `estimateCakes` (cakes needed to breed enough pals to condense).
     - `*.test.ts` — Vitest specs.
   - `data/`
     - `pals.json` — scraped dataset (generated, committed).

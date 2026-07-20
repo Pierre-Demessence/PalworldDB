@@ -33,6 +33,33 @@ a {
   padding: 1.5rem 1rem 4rem;
 }
 
+.topnav {
+  display: flex;
+  gap: 1rem;
+  align-items: baseline;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.topnav .brand {
+  font-weight: 700;
+}
+
+.topnav a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.topnav a:hover {
+  color: var(--text);
+}
+
+.topnav a.active {
+  color: var(--accent);
+  font-weight: 600;
+}
+
 .app-header h1 {
   margin: 0 0 0.25rem;
   font-size: 1.5rem;
@@ -259,4 +286,72 @@ thead th {
 
 .path li {
   margin: 0.15rem 0;
+}
+
+.calculator {
+  margin-top: 1rem;
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+.calculator h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.25rem;
+}
+
+.calc-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  margin: 0.75rem 0;
+}
+
+.calc-controls input[type='number'] {
+  width: 5rem;
+  padding: 0.35rem 0.5rem;
+  color: var(--text);
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.preset {
+  padding: 0.35rem 0.6rem;
+  color: var(--text);
+  cursor: pointer;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.preset:hover {
+  border-color: var(--accent);
+}
+
+.preset.active {
+  color: #fff;
+  background: #22303f;
+  border-color: var(--accent);
+}
+
+.calc-result {
+  padding: 0.75rem 1rem;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.calc-result .big {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.calc-result .muted {
+  margin: 0.25rem 0 0;
 }
