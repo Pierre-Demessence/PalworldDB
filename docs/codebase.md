@@ -10,6 +10,8 @@
     - `WorkerTable.tsx` — ranked pals for the selected job (base / 4★ / reach / To-10 / food).
     - `PalDetail.tsx` — modal: a pal's suitabilities across ranks 0★–4★ + condensation path.
     - `CakeCalculator.tsx` — breeding "cakes needed to rank up" page.
+    - `WorkIcon.tsx` — the paldb work-suitability icon for a work (from `src/assets/works/`).
+    - `WorkSelect.tsx` — custom icon dropdown for picking a job.
   - `domain/` — pure, unit-tested logic (no React):
     - `works.ts` — the 12 works, key order, tie-break priority, display labels.
     - `types.ts` — the `Pal` interface.

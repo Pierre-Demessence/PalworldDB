@@ -7,6 +7,8 @@ import { useMemo } from 'react';
 import { rankWorkers } from '@/domain/bestWorker';
 import { WORK_LABELS } from '@/domain/works';
 
+import { WorkIcon } from './WorkIcon';
+
 interface Props {
   pals: Pal[];
   work: WorkName;
@@ -24,6 +26,7 @@ export function WorkerTable({ pals, work, buff, onlyReachers, onSelectPal }: Pro
       <caption>
         Pals that can perform
         {' '}
+        <WorkIcon work={work} />
         <strong>{WORK_LABELS[work]}</strong>
         , best worker first
       </caption>

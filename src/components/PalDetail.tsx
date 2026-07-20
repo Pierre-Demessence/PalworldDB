@@ -6,6 +6,8 @@ import { useEffect, useMemo } from 'react';
 import { condensationPath, suitabilitiesByRank } from '@/domain/condensation';
 import { WORK_LABELS, WORK_NAMES } from '@/domain/works';
 
+import { WorkIcon } from './WorkIcon';
+
 interface Props {
   pal: Pal;
   onClose: () => void;
@@ -70,7 +72,10 @@ export function PalDetail({ pal, onClose }: Props): ReactElement {
                 <tbody>
                   {ownedWorks.map(work => (
                     <tr key={work}>
-                      <th scope="row">{WORK_LABELS[work]}</th>
+                      <th scope="row">
+                        <WorkIcon work={work} />
+                        {WORK_LABELS[work]}
+                      </th>
                       {ranks.map((rank, star) => (
                         <td key={STAR_LABELS[star]} className={rank[work] >= 10 ? 'num hit' : 'num'}>
                           {rank[work]}
@@ -90,9 +95,14 @@ export function PalDetail({ pal, onClose }: Props): ReactElement {
                 <li key={gain.star}>
                   <strong>{`${gain.star}★`}</strong>
                   {' '}
-                  {gain.star === 4
-                    ? `+1 to all (${gain.works.map(work => WORK_LABELS[work]).join(', ')})`
-                    : gain.works.map(work => WORK_LABELS[work]).join(', ')}
+                  {gain.star === 4 ? '+1 to all: ' : ''}
+                  {gain.works.map((work, index) => (
+                    <span key={work} className="path-work">
+                      {index > 0 ? ', ' : ''}
+                      <WorkIcon work={work} />
+                      {WORK_LABELS[work]}
+                    </span>
+                  ))}
                 </li>
               ))}
             </ul>

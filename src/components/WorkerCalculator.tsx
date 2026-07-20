@@ -7,8 +7,8 @@ import { useState } from 'react';
 import { OverviewTable } from '@/components/OverviewTable';
 import { PalDetail } from '@/components/PalDetail';
 import { WorkerTable } from '@/components/WorkerTable';
+import { WorkSelect } from '@/components/WorkSelect';
 import { pals } from '@/data/pals';
-import { WORK_LABELS, WORK_NAMES } from '@/domain/works';
 
 export function WorkerCalculator(): ReactElement {
   const [selectedWork, setSelectedWork] = useState<WorkName>('Mining');
@@ -36,14 +36,7 @@ export function WorkerCalculator(): ReactElement {
         <div className="controls">
           <label className="control">
             <span>Job</span>
-            <select
-              value={selectedWork}
-              onChange={event => setSelectedWork(event.target.value as WorkName)}
-            >
-              {WORK_NAMES.map(work => (
-                <option key={work} value={work}>{WORK_LABELS[work]}</option>
-              ))}
-            </select>
+            <WorkSelect value={selectedWork} onChange={setSelectedWork} />
           </label>
 
           <label className="control checkbox">

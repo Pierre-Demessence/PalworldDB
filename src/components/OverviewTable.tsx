@@ -7,6 +7,8 @@ import { useMemo } from 'react';
 import { bestWorker } from '@/domain/bestWorker';
 import { WORK_LABELS, WORK_NAMES } from '@/domain/works';
 
+import { WorkIcon } from './WorkIcon';
+
 interface Props {
   pals: Pal[];
   buff: boolean;
@@ -40,7 +42,10 @@ export function OverviewTable({ pals, buff, selectedWork, onSelect, onSelectPal 
             onClick={() => onSelect(work)}
           >
             <th scope="row">
-              <button type="button" className="link-button">{WORK_LABELS[work]}</button>
+              <button type="button" className="link-button">
+                <WorkIcon work={work} />
+                {WORK_LABELS[work]}
+              </button>
             </th>
             <td>
               {best
