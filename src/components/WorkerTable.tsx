@@ -33,6 +33,7 @@ export function WorkerTable({ pals, work, buff, onlyReachers }: Props): ReactEle
           <th scope="col" className="num">Base</th>
           <th scope="col" className="num">4★</th>
           <th scope="col" className="num">Reach</th>
+          <th scope="col" className="num" title="Fewest condensation stars (and pals to fuse) to reach Lv 10">To 10</th>
           <th scope="col" className="num">Food</th>
         </tr>
       </thead>
@@ -51,12 +52,28 @@ export function WorkerTable({ pals, work, buff, onlyReachers }: Props): ReactEle
               {ranking.reachableLevel}
               {ranking.reachesTen ? ' ✓' : ''}
             </td>
+            <td className="num">
+              {ranking.reachesTen
+                ? (
+                    <>
+                      {ranking.minStars}
+                      ★
+                      {' '}
+                      <span className="muted">
+                        (
+                        {ranking.fuseCost}
+                        )
+                      </span>
+                    </>
+                  )
+                : '—'}
+            </td>
             <td className="num">{ranking.pal.food}</td>
           </tr>
         ))}
         {rows.length === 0 && (
           <tr>
-            <td colSpan={6} className="empty">No pals reach level 10 for this job.</td>
+            <td colSpan={7} className="empty">No pals reach level 10 for this job.</td>
           </tr>
         )}
       </tbody>

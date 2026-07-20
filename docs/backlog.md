@@ -15,8 +15,9 @@ design into `docs/plans/`.
   plus food, food bars, and a paldb link. (Natural home for the 5-rank table.)
 - [ ] **Condensation path** — show which star adds each point (e.g. "★1 Farming,
   ★2 Handiwork, ★3 Lumbering, ★4 all"), so it's clear *why* a pal reaches 10.
-- [ ] **Minimum stars to reach 10** — instead of always assuming full 4★, compute the
-  fewest stars needed, and therefore the fuse-pal cost (4 / 8 / 12 / 24).
+- [x] **Minimum stars to reach 10** — instead of always assuming full 4★, compute the
+  fewest stars needed, and therefore the fuse-pal cost (4 / 8 / 12 / 24). Also used as a
+  tie-breaker after Food in the worker ranking.
 - [ ] **Multi-job selection** — pick several jobs and find the best low-food pal per
   job, or pals that hit Lv10 across multiple chosen jobs at once.
 - [ ] **Search / filter** — by name or element, plus "reaches 10 in any job"; and

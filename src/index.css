@@ -169,3 +169,8 @@ thead th {
   color: var(--muted);
   text-align: center;
 }
+
+.muted {
+  color: var(--muted);
+  font-size: 0.82em;
+}

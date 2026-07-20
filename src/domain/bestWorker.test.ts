@@ -75,3 +75,32 @@ describe('bestWorker', () => {
     expect(bestWorker(weak, 'Mining', false)).toBeNull();
   });
 });
+
+describe('minStars & fuseCost', () => {
+  it('reports fewest stars (and fuse cost) to reach 10', () => {
+    const set = [pal('Eight', 300, { Mining: 8 }), pal('Nine', 300, { Mining: 9 })];
+    const byName = new Map(rankWorkers(set, 'Mining', false).map(r => [r.pal.name, r]));
+    // single-skill ranks: base8 -> 8,9,10,... (2 stars); base9 -> 9,10,... (1 star)
+    expect(byName.get('Eight')?.minStars).toBe(2);
+    expect(byName.get('Eight')?.fuseCost).toBe(12);
+    expect(byName.get('Nine')?.minStars).toBe(1);
+    expect(byName.get('Nine')?.fuseCost).toBe(4);
+  });
+
+  it('the +1 buff can drop the requirement to 0 stars', () => {
+    const [row] = rankWorkers([pal('Nine', 100, { Mining: 9 })], 'Mining', true);
+    expect(row.minStars).toBe(0);
+    expect(row.fuseCost).toBe(0);
+  });
+
+  it('non-reachers have null minStars / fuseCost', () => {
+    const [row] = rankWorkers([pal('Weak', 100, { Mining: 3 })], 'Mining', false);
+    expect(row.minStars).toBeNull();
+    expect(row.fuseCost).toBeNull();
+  });
+
+  it('breaks equal-Food reacher ties by fewest stars to reach 10', () => {
+    const tie = [pal('TwoStar', 300, { Mining: 8 }), pal('OneStar', 300, { Mining: 9 })];
+    expect(rankWorkers(tie, 'Mining', false).map(r => r.pal.name)).toEqual(['OneStar', 'TwoStar']);
+  });
+});
