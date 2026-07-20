@@ -6,6 +6,7 @@ import { useEffect, useMemo } from 'react';
 import { condensationPath, suitabilitiesByRank } from '@/domain/condensation';
 import { WORK_LABELS, WORK_NAMES } from '@/domain/works';
 
+import { PalIcon } from './PalIcon';
 import { WorkIcon } from './WorkIcon';
 
 interface Props {
@@ -39,10 +40,13 @@ export function PalDetail({ pal, onClose }: Props): ReactElement {
         onClick={event => event.stopPropagation()}
       >
         <header className="modal-header">
-          <h2>
-            {pal.name}
-            {pal.dex ? <span className="muted">{` #${pal.dex}`}</span> : null}
-          </h2>
+          <div className="modal-title">
+            <PalIcon pal={pal} size={48} alt="" />
+            <h2>
+              {pal.name}
+              {pal.dex ? <span className="muted">{` #${pal.dex}`}</span> : null}
+            </h2>
+          </div>
           <button type="button" className="close" aria-label="Close" onClick={onClose}>×</button>
         </header>
 

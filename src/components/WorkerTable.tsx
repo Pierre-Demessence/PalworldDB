@@ -7,6 +7,7 @@ import { useMemo } from 'react';
 import { rankWorkers } from '@/domain/bestWorker';
 import { WORK_LABELS } from '@/domain/works';
 
+import { PalNameCell } from './PalNameCell';
 import { WorkIcon } from './WorkIcon';
 
 interface Props {
@@ -46,19 +47,7 @@ export function WorkerTable({ pals, work, buff, onlyReachers, onSelectPal }: Pro
           <tr key={ranking.pal.slug} className={ranking.reachesTen ? 'reaches' : 'short'}>
             <td className="num">{index + 1}</td>
             <td>
-              <button type="button" className="link-button" onClick={() => onSelectPal(ranking.pal)}>
-                {ranking.pal.name}
-              </button>
-              {' '}
-              <a
-                className="ext"
-                href={`https://paldb.cc/en/${ranking.pal.slug}`}
-                target="_blank"
-                rel="noreferrer"
-                aria-label={`${ranking.pal.name} on paldb`}
-              >
-                ↗
-              </a>
+              <PalNameCell pal={ranking.pal} onSelect={onSelectPal} />
             </td>
             <td className="num">{ranking.baseLevel}</td>
             <td className="num">{ranking.condensedLevel}</td>

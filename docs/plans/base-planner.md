@@ -227,6 +227,12 @@ shows naive counts plus this feasibility flag; auto planner optimizes over it.
 - [ ] Optimization over the shared config (lowest-food feasible set).
 - [ ] Wire into the planner page (manual/auto toggle).
 
+### Enhancements (done)
+
+- [x] Pal icons across Best Worker, Multi-Job, Overall, and the detail modal
+  (shared `PalNameCell`); planner +1 pals show a job-icon badge, utility pals a
+  hover tooltip (tag text removed).
+
 ## Definition of done (per phase)
 
 - [ ] lint + test + build green.

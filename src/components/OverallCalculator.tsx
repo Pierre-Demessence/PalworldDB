@@ -4,6 +4,7 @@ import type { Pal } from '@/domain/types';
 import { useMemo, useState } from 'react';
 
 import { PalDetail } from '@/components/PalDetail';
+import { PalNameCell } from '@/components/PalNameCell';
 import { pals } from '@/data/pals';
 import { rankOverall } from '@/domain/bestWorker';
 
@@ -47,19 +48,7 @@ export function OverallCalculator(): ReactElement {
               <tr key={ranking.pal.slug}>
                 <td className="num">{index + 1}</td>
                 <td>
-                  <button type="button" className="link-button" onClick={() => setSelectedPal(ranking.pal)}>
-                    {ranking.pal.name}
-                  </button>
-                  {' '}
-                  <a
-                    className="ext"
-                    href={`https://paldb.cc/en/${ranking.pal.slug}`}
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label={`${ranking.pal.name} on paldb`}
-                  >
-                    ↗
-                  </a>
+                  <PalNameCell pal={ranking.pal} onSelect={setSelectedPal} />
                 </td>
                 <td className="num">{ranking.score}</td>
                 <td className="num">

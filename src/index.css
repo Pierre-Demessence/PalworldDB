@@ -609,6 +609,40 @@ thead th {
   display: inline-block;
 }
 
+.pal-name {
+  display: inline-flex;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.modal-title {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.pal-portrait {
+  position: relative;
+  display: inline-flex;
+}
+
+.pal-badge {
+  position: absolute;
+  right: -3px;
+  bottom: -3px;
+  display: inline-flex;
+  padding: 1px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+}
+
+.pal-badge .work-icon {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+}
+
 /* Right column: work-needed table */
 .work-needed {
   display: grid;

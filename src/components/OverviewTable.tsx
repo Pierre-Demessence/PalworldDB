@@ -7,6 +7,7 @@ import { useMemo } from 'react';
 import { bestWorker } from '@/domain/bestWorker';
 import { WORK_LABELS, WORK_NAMES } from '@/domain/works';
 
+import { PalNameCell } from './PalNameCell';
 import { WorkIcon } from './WorkIcon';
 
 interface Props {
@@ -49,18 +50,7 @@ export function OverviewTable({ pals, buff, selectedWork, onSelect, onSelectPal 
             </th>
             <td>
               {best
-                ? (
-                    <button
-                      type="button"
-                      className="link-button"
-                      onClick={(event) => {
-                        event.stopPropagation();
-                        onSelectPal(best.pal);
-                      }}
-                    >
-                      {best.pal.name}
-                    </button>
-                  )
+                ? <PalNameCell pal={best.pal} onSelect={onSelectPal} ext={false} />
                 : '—'}
             </td>
             <td className="num">{best ? best.reachableLevel : '—'}</td>

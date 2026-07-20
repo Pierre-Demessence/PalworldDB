@@ -15,6 +15,7 @@
     - `BasePlanner.tsx` — manual base planner: pick jobs + min counts, place pals into slots, see food / per-job coverage / active partner-skill buffs.
     - `WorkIcon.tsx` — the paldb work-suitability icon for a work (from `src/assets/works/`).
     - `PalIcon.tsx` — circular pal icon (from the scraped paldb `og:image`).
+    - `PalNameCell.tsx` — pal icon + name (opens detail) + optional paldb link, for table cells.
     - `WorkSelect.tsx` — custom icon dropdown for picking a job.
   - `domain/` — pure, unit-tested logic (no React):
     - `works.ts` — the 12 works, key order, tie-break priority, display labels.

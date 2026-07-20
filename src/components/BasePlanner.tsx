@@ -150,43 +150,51 @@ export function BasePlanner(): ReactElement {
   const atCapacity = placed.length >= maxPals;
   const gridCols = `44px minmax(80px, 1fr) repeat(${selectedJobs.length}, 40px) 64px`;
 
-  const groups: { id: string; title: string; pals: Pal[]; tag: boolean }[] = [
-    { id: 'buffs', title: '+1 Job buffs', pals: buffPals, tag: true },
-    { id: 'utility', title: 'Utility pals', pals: utilityPalsAll, tag: true },
-    { id: 'workers', title: 'Workers', pals: workerPals, tag: false },
+  const groups: { id: string; title: string; pals: Pal[] }[] = [
+    { id: 'buffs', title: '+1 Job buffs', pals: buffPals },
+    { id: 'utility', title: 'Utility pals', pals: utilityPalsAll },
+    { id: 'workers', title: 'Workers', pals: workerPals },
   ];
 
-  const renderPalRow = (pal: Pal, tag: boolean): ReactElement => (
-    <div key={pal.slug} className="pal-row" style={{ gridTemplateColumns: gridCols }}>
-      <button
-        type="button"
-        className="pal-grab"
-        draggable={!atCapacity}
-        onDragStart={event => event.dataTransfer.setData('text/plain', pal.slug)}
-        onClick={() => addPal(pal)}
-        disabled={atCapacity}
-        title={atCapacity ? 'Base is full' : `Add ${pal.name}`}
-        aria-label={pal.name}
-      >
-        <PalIcon pal={pal} size={36} alt="" />
-      </button>
-      <span className="tag-cell muted">{tag ? skillTag(pal) : ''}</span>
-      {selectedJobs.map((work) => {
-        const value = levelOf(pal, work);
-        return (
-          <span key={work} className={value >= 10 ? 'lvl hit' : 'lvl'}>{value > 0 ? value : '·'}</span>
-        );
-      })}
-      <span className="food">{pal.food}</span>
-    </div>
-  );
+  const renderPalRow = (pal: Pal): ReactElement => {
+    const buffJob = workBuff(pal);
+    const tag = skillTag(pal);
+    const title = atCapacity ? 'Base is full' : (tag ? `${pal.name} — ${tag}` : `Add ${pal.name}`);
+    return (
+      <div key={pal.slug} className="pal-row" style={{ gridTemplateColumns: gridCols }}>
+        <button
+          type="button"
+          className="pal-grab"
+          draggable={!atCapacity}
+          onDragStart={event => event.dataTransfer.setData('text/plain', pal.slug)}
+          onClick={() => addPal(pal)}
+          disabled={atCapacity}
+          title={title}
+          aria-label={tag ? `${pal.name}, ${tag}` : pal.name}
+        >
+          <span className="pal-portrait">
+            <PalIcon pal={pal} size={36} alt="" />
+            {buffJob && <span className="pal-badge"><WorkIcon work={buffJob} /></span>}
+          </span>
+        </button>
+        <span className="tag-cell" />
+        {selectedJobs.map((work) => {
+          const value = levelOf(pal, work);
+          return (
+            <span key={work} className={value >= 10 ? 'lvl hit' : 'lvl'}>{value > 0 ? value : '·'}</span>
+          );
+        })}
+        <span className="food">{pal.food}</span>
+      </div>
+    );
+  };
 
   // Row elements are memoized so collapsing/expanding one group does not force React
   // to re-reconcile the other groups' rows (the Workers group can hold ~77 rows).
   const rowsByGroup = useMemo<Record<string, ReactElement[]>>(() => ({
-    buffs: sortGroup(buffPals, 'buffs').map(pal => renderPalRow(pal, true)),
-    utility: sortGroup(utilityPalsAll, 'utility').map(pal => renderPalRow(pal, true)),
-    workers: sortGroup(workerPals, 'workers').map(pal => renderPalRow(pal, false)),
+    buffs: sortGroup(buffPals, 'buffs').map(pal => renderPalRow(pal)),
+    utility: sortGroup(utilityPalsAll, 'utility').map(pal => renderPalRow(pal)),
+    workers: sortGroup(workerPals, 'workers').map(pal => renderPalRow(pal)),
   }), [buffPals, workerPals, sort, buffedKey, atCapacity, selectedJobs]);
 
   return (
