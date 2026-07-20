@@ -10,8 +10,8 @@ import { WORK_LABELS, WORK_NAMES } from '@/domain/works';
 
 export function App(): ReactElement {
   const [selectedWork, setSelectedWork] = useState<WorkName>('Mining');
-  const [buff, setBuff] = useState(false);
-  const [onlyReachers, setOnlyReachers] = useState(true);
+  const [buff, setBuff] = useState(true);
+  const [onlyReachers, setOnlyReachers] = useState(false);
 
   return (
     <main className="app">

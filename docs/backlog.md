@@ -6,7 +6,7 @@ design into `docs/plans/`.
 
 ## Quick wins / config
 
-- [ ] Default the **"+1 base-buff pal present"** toggle to **ON**, and default
+- [x] Default the **"+1 base-buff pal present"** toggle to **ON**, and default
   **"Only show pals that reach 10"** to **OFF**.
 
 ## Calculator features
